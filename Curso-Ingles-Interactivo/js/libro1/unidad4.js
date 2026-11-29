@@ -496,78 +496,1607 @@ U.pages.push({
   ]
 });
 
-/* ---------- Como en tu eWorkbook: 4A y 4B ---------- */
+/* ---------- Como en tu eWorkbook: 4A ---------- */
 U.pages.push({
-  id: 'u4-wb-4ab', lesson: 'eWorkbook', skill: '4A y 4B · WB p.140–141', title: 'Como en tu eWorkbook: 4A y 4B',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de tu eWorkbook (Workbook p.140–141). La Unidad 4 aún no la haces en la plataforma: practica aquí primero y después hazla allá.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. Preposiciones de tiempo', note: 'Como WB 4A, ejercicios 1 y 2.', items: [
-      { id: 'u4-w01', k: 'blank', q: '___ Friday nights, I watch movies with my family.', a: ['On'], why: 'Día + parte del día: on Friday nights.' },
-      { id: 'u4-w02', k: 'blank', q: 'The store is open ___ 9 a.m. to 6 p.m.', a: ['from'], why: 'Inicio y fin: from … to.' },
-      { id: 'u4-w03', k: 'blank', q: 'The school is closed ___ December.', a: ['in'], why: 'Con meses: in.' },
-      { id: 'u4-w04', k: 'blank', q: "I don't go out much ___ the winter.", a: ['in'], why: 'Con estaciones: in the winter.' },
-      { id: 'u4-w05', k: 'blank', q: 'We relax ___ the weekend.', a: ['on'], why: 'on the weekend.' },
-      { id: 'u4-w06', k: 'blank', q: "I'm always tired ___ Monday mornings.", a: ['on'], why: 'on Monday mornings.' },
-      { id: 'u4-w07', k: 'blank', q: 'I go to bed ___ midnight.', a: ['at'], why: 'at midnight.' },
-      { id: 'u4-w08', k: 'blank', q: 'The pool is open from May ___ October.', a: ['to'], why: 'from May to October.' }
-    ]},
-    { title: 'B. La rutina diaria', note: 'Como WB 4A, ejercicios 3 y 4: ordena las letras de cada palabra.', items: [
-      { id: 'u4-w09', k: 'write', instr: 'Ordena las letras:', q: 'E K A W · P U', a: ['wake up'], why: 'wake up = despertarse.' },
-      { id: 'u4-w10', k: 'write', instr: 'Ordena las letras:', q: 'T E G · S E D D E R S', a: ['get dressed'], why: 'get dressed = vestirse.' },
-      { id: 'u4-w11', k: 'write', instr: 'Ordena las letras:', q: 'K A T E · A · W E R S H O', a: ['take a shower'], why: 'take a shower = bañarse.' },
-      { id: 'u4-w12', k: 'write', instr: 'Ordena las letras:', q: 'V E H A · C U N H L', a: ['have lunch'], why: 'have lunch = almorzar.' },
-      { id: 'u4-w13', k: 'write', instr: 'Ordena las letras:', q: 'T E G · O M E H', a: ['get home'], why: 'get home = llegar a casa.' },
-      { id: 'u4-w14', k: 'mc', q: 'I ___ at 6:00, but I stay in bed until 6:15.', o: ['wake up', 'get up', 'go to sleep'], a: 'wake up', why: 'wake up = abrir los ojos; get up = levantarse.' }
-    ]},
-    { title: 'C. El clima y las estaciones', note: 'Como WB 4B, ejercicios 3 y 4.', items: [
-      { id: 'u4-w15', k: 'mc', q: "Take an umbrella. It's ___.", o: ['raining', 'sunny', 'snowy'], a: 'raining', why: 'Paraguas: está lloviendo.' },
-      { id: 'u4-w16', k: 'mc', q: "I can't see the street. It's very ___.", o: ['foggy', 'windy', 'hot'], a: 'foggy', why: 'No se ve nada: hay neblina, foggy.' },
-      { id: 'u4-w17', k: 'mc', q: "There are no clouds. It's ___.", o: ['sunny', 'cloudy', 'rainy'], a: 'sunny', why: 'Sin nubes: sunny.' },
-      { id: 'u4-w18', k: 'mc', q: "My hat is flying away! It's very ___.", o: ['windy', 'foggy', 'icy'], a: 'windy', why: 'Mucho viento: windy.' },
-      { id: 'u4-w19', k: 'write', instr: 'Ordena las letras para formar una estación:', q: 'N I T E R W', a: ['winter'], why: 'winter = invierno.' },
-      { id: 'u4-w20', k: 'write', instr: 'Ordena las letras para formar una estación:', q: 'P I N G S R', a: ['spring'], why: 'spring = primavera.' },
-      { id: 'u4-w21', k: 'write', instr: 'Ordena las letras para formar una estación:', q: 'M U S E R M', a: ['summer'], why: 'summer = verano.' },
-      { id: 'u4-w22', k: 'write', instr: 'Ordena las letras para formar una estación (inglés de EE. UU.):', q: 'L L A F', a: ['fall'], why: 'fall = otoño.' }
-    ]},
-    { title: 'D. Escucha la idea principal', note: 'Como WB 4B, ejercicios 1 y 2.', items: [
-      { id: 'u4-w23', k: 'listen', instr: '¿De qué estación habla? Escríbela en inglés.', say: "The trees are green, there are a lot of flowers, and it's warm.", a: ['spring', 'the spring'], why: 'Flores y calor suave: spring.' },
-      { id: 'u4-w24', k: 'listen', instr: '¿Qué clima hace? Escribe una palabra.', say: "Don't go out without an umbrella. It's very wet today, and it's raining a lot.", a: ['rainy', 'raining', 'wet'], show: 'rainy', why: 'wet, raining: es un día lluvioso.' }
-    ]}
-  ]
+ "id": "u4-ewb-4a",
+ "lesson": "eWorkbook",
+ "skill": "4A · Language",
+ "title": "Como en tu eWorkbook: 4A",
+ "html": "<p class=\"lead\">Las mismas actividades de tu plataforma (<i>Level 1 eWorkbook</i>, Unit 4), en el mismo orden y con el mismo tipo de respuesta, pero con oraciones nuevas. Esta unidad aún no la has hecho en la plataforma.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: completa con el cuadro",
+   "note": "Como en la plataforma: completa con las preposiciones del cuadro.",
+   "bank": [
+    "at",
+    "from",
+    "In",
+    "in",
+    "On",
+    "on",
+    "to"
+   ],
+   "items": [
+    {
+     "id": "u4-ew001",
+     "k": "drop",
+     "q": "___ Saturday mornings, I usually play soccer.",
+     "o": [
+      "at",
+      "from",
+      "In",
+      "in",
+      "On",
+      "on",
+      "to"
+     ],
+     "a": "On",
+     "why": "on + día."
+    },
+    {
+     "id": "u4-ew002",
+     "k": "drop",
+     "q": "The store is open ___ 9 a.m. to 7 p.m.",
+     "o": [
+      "at",
+      "from",
+      "In",
+      "in",
+      "On",
+      "on",
+      "to"
+     ],
+     "a": "from",
+     "why": "from … to."
+    },
+    {
+     "id": "u4-ew003",
+     "k": "drop",
+     "q": "My birthday is ___ March.",
+     "o": [
+      "at",
+      "from",
+      "In",
+      "in",
+      "On",
+      "on",
+      "to"
+     ],
+     "a": "in",
+     "why": "in + mes."
+    },
+    {
+     "id": "u4-ew004",
+     "k": "drop",
+     "q": "___ the summer, we go to the beach.",
+     "o": [
+      "at",
+      "from",
+      "In",
+      "in",
+      "On",
+      "on",
+      "to"
+     ],
+     "a": "In",
+     "why": "in + estación."
+    },
+    {
+     "id": "u4-ew005",
+     "k": "drop",
+     "q": "I have English class ___ Tuesday.",
+     "o": [
+      "at",
+      "from",
+      "In",
+      "in",
+      "On",
+      "on",
+      "to"
+     ],
+     "a": "on",
+     "why": "on + día."
+    },
+    {
+     "id": "u4-ew006",
+     "k": "drop",
+     "q": "We have dinner ___ seven o'clock.",
+     "o": [
+      "at",
+      "from",
+      "In",
+      "in",
+      "On",
+      "on",
+      "to"
+     ],
+     "a": "at",
+     "why": "at + hora."
+    },
+    {
+     "id": "u4-ew007",
+     "k": "drop",
+     "q": "I work from Monday ___ Friday.",
+     "o": [
+      "at",
+      "from",
+      "In",
+      "in",
+      "On",
+      "on",
+      "to"
+     ],
+     "a": "to",
+     "why": "from … to."
+    },
+    {
+     "id": "u4-ew008",
+     "k": "drop",
+     "q": "Do you go out ___ the weekend?",
+     "o": [
+      "at",
+      "from",
+      "In",
+      "in",
+      "On",
+      "on",
+      "to"
+     ],
+     "a": "on",
+     "why": "on the weekend (inglés americano)."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: el día de Lucía",
+   "note": "Como en la plataforma: completa el texto con at, in, on, from o to.",
+   "items": [
+    {
+     "id": "u4-ew009",
+     "k": "blank",
+     "q": "I usually get up ___ 6 a.m.",
+     "a": [
+      "at"
+     ],
+     "why": "at + hora."
+    },
+    {
+     "id": "u4-ew010",
+     "k": "blank",
+     "q": "But ___ the dry season, it's light early, so I get up at 5:30.",
+     "a": [
+      "in"
+     ],
+     "why": "in + estación."
+    },
+    {
+     "id": "u4-ew011",
+     "k": "blank",
+     "q": "I have breakfast ___ the morning with my mom.",
+     "a": [
+      "in"
+     ],
+     "why": "in the morning."
+    },
+    {
+     "id": "u4-ew012",
+     "k": "blank",
+     "q": "I work ___ 8 a.m. to 4 p.m.",
+     "a": [
+      "from"
+     ],
+     "why": "from … to."
+    },
+    {
+     "id": "u4-ew013",
+     "k": "blank",
+     "q": "I work from Monday ___ Friday.",
+     "a": [
+      "to"
+     ],
+     "why": "from … to."
+    },
+    {
+     "id": "u4-ew014",
+     "k": "blank",
+     "q": "___ Fridays, I go out with my friends.",
+     "a": [
+      "On"
+     ],
+     "why": "on + día."
+    },
+    {
+     "id": "u4-ew015",
+     "k": "blank",
+     "q": "We usually go to a café ___ night.",
+     "a": [
+      "at"
+     ],
+     "why": "at night."
+    },
+    {
+     "id": "u4-ew016",
+     "k": "blank",
+     "q": "My favorite day is my birthday. It's ___ May 12th.",
+     "a": [
+      "on"
+     ],
+     "why": "on + fecha."
+    },
+    {
+     "id": "u4-ew017",
+     "k": "blank",
+     "q": "___ the weekend, I relax at home.",
+     "a": [
+      "On"
+     ],
+     "why": "On the weekend."
+    },
+    {
+     "id": "u4-ew018",
+     "k": "blank",
+     "q": "I go to bed ___ 10 p.m.",
+     "a": [
+      "at"
+     ],
+     "why": "at + hora."
+    }
+   ]
+  },
+  {
+   "title": "3 · Pronunciation: el acento",
+   "note": "En la plataforma grabas tu voz. Aquí escucha: ¿qué palabra lleva acento? Después repite.",
+   "items": [
+    {
+     "id": "u4-ew019",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "I get up at six.",
+     "q": "I get up at six.",
+     "o": [
+      "get",
+      "at",
+      "six"
+     ],
+     "a": "six",
+     "why": "La hora es la información importante."
+    },
+    {
+     "id": "u4-ew020",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "We have lunch on Sunday.",
+     "q": "We have lunch on Sunday.",
+     "o": [
+      "lunch",
+      "on",
+      "we"
+     ],
+     "a": "lunch",
+     "why": "lunch y Sunday llevan acento."
+    },
+    {
+     "id": "u4-ew021",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "She works in the morning.",
+     "q": "She works in the morning.",
+     "o": [
+      "she",
+      "works",
+      "the"
+     ],
+     "a": "works",
+     "why": "works y morning llevan acento."
+    }
+   ]
+  },
+  {
+   "title": "4 · Vocabulary: un día normal",
+   "note": "Como en la plataforma: ordena las actividades de un día normal.",
+   "items": [
+    {
+     "id": "u4-ew022",
+     "k": "order",
+     "lines": true,
+     "q": "Parte 1",
+     "w": [
+      "get up",
+      "have breakfast",
+      "go to work",
+      "finish work"
+     ],
+     "why": "En la mañana y la tarde."
+    },
+    {
+     "id": "u4-ew023",
+     "k": "order",
+     "lines": true,
+     "q": "Parte 2",
+     "w": [
+      "get home",
+      "have dinner",
+      "go to bed",
+      "go to sleep"
+     ],
+     "why": "En la noche."
+    }
+   ]
+  },
+  {
+   "title": "5 · Vocabulary: ordena las letras",
+   "note": "Como en la plataforma: ordena las letras para escribir la actividad.",
+   "items": [
+    {
+     "id": "u4-ew024",
+     "k": "blank",
+     "q": "I (TEG SDDEERS) ___ after breakfast.",
+     "a": [
+      "get dressed"
+     ],
+     "why": "get dressed = vestirse."
+    },
+    {
+     "id": "u4-ew025",
+     "k": "blank",
+     "q": "I (KATE A HOWERS) ___ in the morning.",
+     "a": [
+      "take a shower"
+     ],
+     "why": "take a shower = bañarse."
+    },
+    {
+     "id": "u4-ew026",
+     "k": "blank",
+     "q": "Do you (OG OT CHLOOS) ___ by bus?",
+     "a": [
+      "go to school"
+     ],
+     "why": "go to school."
+    },
+    {
+     "id": "u4-ew027",
+     "k": "blank",
+     "q": "I (VEHA CUNLH) ___ at one o'clock.",
+     "a": [
+      "have lunch"
+     ],
+     "why": "have lunch = almorzar."
+    },
+    {
+     "id": "u4-ew028",
+     "k": "blank",
+     "q": "My dad (STE PU) ___ at five.",
+     "a": [
+      "gets up"
+     ],
+     "why": "get up → gets up."
+    },
+    {
+     "id": "u4-ew029",
+     "k": "blank",
+     "q": "We (TEG MOHE) ___ at six.",
+     "a": [
+      "get home"
+     ],
+     "why": "get home = llegar a casa."
+    },
+    {
+     "id": "u4-ew030",
+     "k": "blank",
+     "q": "I (KEWA PU) ___ at 6:30.",
+     "a": [
+      "wake up"
+     ],
+     "why": "wake up = despertarse."
+    },
+    {
+     "id": "u4-ew031",
+     "k": "blank",
+     "q": "They (OG OT DBE) ___ late.",
+     "a": [
+      "go to bed"
+     ],
+     "why": "go to bed = acostarse."
+    }
+   ]
+  }
+ ]
 });
 
-/* ---------- Como en tu eWorkbook: 4C y 4D ---------- */
+/* ---------- Como en tu eWorkbook: 4B ---------- */
 U.pages.push({
-  id: 'u4-wb-4cd', lesson: 'eWorkbook', skill: '4C y 4D · WB p.142–143', title: 'Como en tu eWorkbook: 4C y 4D',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de WB 4C y 4D (p.142–143): presente continuo, pronombres y frases para describir fotos.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. Elige la forma correcta', note: 'Como WB 4C, ejercicio 1.', items: [
-      { id: 'u4-w25', k: 'mc', q: '"Where\'s Ana?" "She ___ her mom right now."', o: ["'s helping", 'helps', 'help'], a: "'s helping", why: 'right now: is + -ing.' },
-      { id: 'u4-w26', k: 'mc', q: '"Are you eating lunch now?" "No, I ___."', o: ["'m not", "don't", "isn't"], a: "'m not", why: 'Respuesta corta con I: No, I\'m not.' },
-      { id: 'u4-w27', k: 'mc', q: '___ they having a good time?', o: ['Are', 'Do', 'Is'], a: 'Are', why: 'they → Are + -ing.' },
-      { id: 'u4-w28', k: 'mc', q: 'We ___ a great time in Xela!', o: ["'re having", 'having', 'is having'], a: "'re having", why: 'We → are having.' },
-      { id: 'u4-w29', k: 'mc', q: '"Is it raining?" "No, it ___."', o: ["'s not", "doesn't", "not"], a: "'s not", why: "No, it's not. (o No, it isn't.)" }
-    ]},
-    { title: 'B. Ordena las palabras', note: 'Como WB 4C, ejercicio 2.', items: [
-      { id: 'u4-w30', k: 'write', instr: 'Ordena las palabras:', q: 'are / we / the bus / waiting for', a: ['We are waiting for the bus', "We're waiting for the bus"], show: "We're waiting for the bus.", why: 'Sujeto + are + -ing.' },
-      { id: 'u4-w31', k: 'write', instr: 'Ordena las palabras:', q: "today / working / isn't / she", a: ["She isn't working today"], show: "She isn't working today.", why: "Sujeto + isn't + -ing + today." },
-      { id: 'u4-w32', k: 'write', instr: 'Ordena para formar la pregunta:', q: 'you / are / a good time / having', a: ['Are you having a good time'], show: 'Are you having a good time?', why: 'Are + sujeto + -ing.' },
-      { id: 'u4-w33', k: 'write', instr: 'Ordena para formar la pregunta:', q: 'snowing / it / is / right now', a: ['Is it snowing right now'], show: 'Is it snowing right now?', why: 'Is + it + -ing.' }
-    ]},
-    { title: 'C. ¿Qué están haciendo?', note: 'Como WB 4C, ejercicio 4: escribe la oración en presente continuo.', items: [
-      { id: 'u4-w34', k: 'write', instr: 'Escribe la oración:', q: 'Luis / play / soccer', a: ['Luis is playing soccer', "Luis's playing soccer"], show: 'Luis is playing soccer.', why: 'Luis → is playing.' },
-      { id: 'u4-w35', k: 'write', instr: 'Escribe la oración:', q: 'my parents / cook / dinner', a: ['My parents are cooking dinner', "My parents're cooking dinner"], show: 'My parents are cooking dinner.', why: 'They → are cooking.' },
-      { id: 'u4-w36', k: 'write', instr: 'Escribe la oración:', q: 'I / not / work / today', a: ["I'm not working today", 'I am not working today'], show: "I'm not working today.", why: "I → 'm not + working." }
-    ]},
-    { title: 'D. Pronombres y frases para fotos', note: 'Como WB 4D, ejercicios 1 y 3.', items: [
-      { id: 'u4-w37', k: 'mc', q: "This is my friend Carla. ___'s from Cobán.", o: ['She', 'He', 'It'], a: 'She', why: 'Carla es mujer: she.' },
-      { id: 'u4-w38', k: 'mc', q: "We're at Lake Atitlán. ___'s beautiful!", o: ['It', 'They', 'She'], a: 'It', why: 'Un lugar: it.' },
-      { id: 'u4-w39', k: 'mc', q: "My classmates are in the park. ___'re playing soccer.", o: ['They', 'We', 'It'], a: 'They', why: 'Varias personas: they.' },
-      { id: 'u4-w40', k: 'blank', q: "___ this photo, we're having lunch.", a: ['In'], why: 'In this photo, …' },
-      { id: 'u4-w41', k: 'blank', q: "Here's a photo ___ my classroom.", a: ['of'], why: 'a photo of…' },
-      { id: 'u4-w42', k: 'blank', q: 'In the second photo, you ___ see my teacher.', a: ['can'], why: 'you can see…' }
-    ]}
-  ]
+ "id": "u4-ewb-4b",
+ "lesson": "eWorkbook",
+ "skill": "4B · Skills",
+ "title": "Como en tu eWorkbook: 4B",
+ "html": "<p class=\"lead\">Dos amigos hablan del clima de Xela. Escucha la idea principal.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Listening: ¿qué clima oyes?",
+   "note": "Como en la plataforma: escucha y marca los tipos de clima que oyes.",
+   "audio": {
+    "label": "Weather in Xela",
+    "say": [
+     "How's the weather in Xela?",
+     "It changes a lot! In the morning, it's often sunny, but it's cold.",
+     "In the afternoon, it sometimes rains, and it can be windy.",
+     "Do you like it?",
+     "I love the sunny mornings, but I don't like the rain.",
+     "It's never snowing, right?",
+     "No, it doesn't snow. But in December, it's very cold at night!"
+    ]
+   },
+   "items": [
+    {
+     "id": "u4-ew032",
+     "k": "check",
+     "q": "Which types of weather do you hear?",
+     "o": [
+      "sunny",
+      "cloudy",
+      "raining",
+      "foggy",
+      "windy"
+     ],
+     "a": [
+      "sunny",
+      "raining",
+      "windy"
+     ],
+     "why": "sunny, rains, windy."
+    }
+   ]
+  },
+  {
+   "title": "2 · Listening: ¿verdadero o falso?",
+   "note": "Como en la plataforma: escucha otra vez y elige.",
+   "items": [
+    {
+     "id": "u4-ew033",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The weather in Xela is always the same.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "\"It changes a lot!\""
+    },
+    {
+     "id": "u4-ew034",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "It's often sunny in the morning.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "Lo dice al principio."
+    },
+    {
+     "id": "u4-ew035",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "It sometimes rains in the afternoon.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "\"it sometimes rains\"."
+    },
+    {
+     "id": "u4-ew036",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The speaker doesn't like the rain.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "\"I don't like the rain.\""
+    },
+    {
+     "id": "u4-ew037",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "It snows in December.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "\"it doesn't snow\"."
+    }
+   ]
+  },
+  {
+   "title": "3 · Listening: las palabras del clima",
+   "note": "Como en la plataforma: completa las palabras del clima. La primera letra ya está.",
+   "items": [
+    {
+     "id": "u4-ew038",
+     "k": "blank",
+     "q": "Take your sunglasses. It's s___.",
+     "a": [
+      "unny",
+      "sunny"
+     ],
+     "show": "sunny",
+     "why": "sunny = soleado."
+    },
+    {
+     "id": "u4-ew039",
+     "k": "blank",
+     "q": "Take an umbrella. It's r___.",
+     "a": [
+      "aining",
+      "raining"
+     ],
+     "show": "raining",
+     "why": "raining = lloviendo."
+    },
+    {
+     "id": "u4-ew040",
+     "k": "blank",
+     "q": "I can't see the volcano. It's f___.",
+     "a": [
+      "oggy",
+      "foggy"
+     ],
+     "show": "foggy",
+     "why": "foggy = con neblina."
+    },
+    {
+     "id": "u4-ew041",
+     "k": "blank",
+     "q": "There's no sun today. It's c___.",
+     "a": [
+      "loudy",
+      "cloudy"
+     ],
+     "show": "cloudy",
+     "why": "cloudy = nublado."
+    },
+    {
+     "id": "u4-ew042",
+     "k": "blank",
+     "q": "Hold your hat! It's very w___.",
+     "a": [
+      "indy",
+      "windy"
+     ],
+     "show": "windy",
+     "why": "windy = con viento."
+    },
+    {
+     "id": "u4-ew043",
+     "k": "blank",
+     "q": "Look! In Canada it's s___. Everything is white.",
+     "a": [
+      "nowing",
+      "snowing"
+     ],
+     "show": "snowing",
+     "why": "snowing = nevando."
+    }
+   ]
+  },
+  {
+   "title": "4 · Listening: las estaciones",
+   "note": "Como en la plataforma: ordena las letras para escribir la estación.",
+   "items": [
+    {
+     "id": "u4-ew044",
+     "k": "blank",
+     "q": "MERSUM → ___",
+     "a": [
+      "summer"
+     ],
+     "why": "summer = verano."
+    },
+    {
+     "id": "u4-ew045",
+     "k": "blank",
+     "q": "TERWIN → ___",
+     "a": [
+      "winter"
+     ],
+     "why": "winter = invierno."
+    },
+    {
+     "id": "u4-ew046",
+     "k": "blank",
+     "q": "LAFL → ___",
+     "a": [
+      "fall"
+     ],
+     "why": "fall = otoño."
+    },
+    {
+     "id": "u4-ew047",
+     "k": "blank",
+     "q": "GRIPSN → ___",
+     "a": [
+      "spring"
+     ],
+     "why": "spring = primavera."
+    }
+   ]
+  },
+  {
+   "title": "5 · Listening: el acento de la oración",
+   "note": "En la plataforma subrayas las palabras con acento. Aquí escucha y elige el grupo de palabras con acento. Después repite.",
+   "items": [
+    {
+     "id": "u4-ew048",
+     "k": "mc",
+     "say": "What's the weather like today?",
+     "q": "What's the weather like today?",
+     "o": [
+      "weather · like · today",
+      "what's · the · like",
+      "the · today · what"
+     ],
+     "a": "weather · like · today",
+     "why": "Las palabras con significado."
+    },
+    {
+     "id": "u4-ew049",
+     "k": "mc",
+     "say": "It's very hot in April.",
+     "q": "It's very hot in April.",
+     "o": [
+      "very · hot · April",
+      "it's · in · very",
+      "in · April · it"
+     ],
+     "a": "very · hot · April",
+     "why": "very, hot, April."
+    },
+    {
+     "id": "u4-ew050",
+     "k": "mc",
+     "say": "We have two seasons here.",
+     "q": "We have two seasons here.",
+     "o": [
+      "two · seasons · here",
+      "we · have · two",
+      "have · here · we"
+     ],
+     "a": "two · seasons · here",
+     "why": "Número y sustantivo."
+    },
+    {
+     "id": "u4-ew051",
+     "k": "mc",
+     "say": "It rains a lot in June.",
+     "q": "It rains a lot in June.",
+     "o": [
+      "rains · lot · June",
+      "it · a · in",
+      "a · June · it"
+     ],
+     "a": "rains · lot · June",
+     "why": "Verbo, lot y mes."
+    },
+    {
+     "id": "u4-ew052",
+     "k": "mc",
+     "say": "I don't like the cold.",
+     "q": "I don't like the cold.",
+     "o": [
+      "don't · like · cold",
+      "I · the · like",
+      "the · cold · I"
+     ],
+     "a": "don't · like · cold",
+     "why": "El negativo lleva acento."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: 4C ---------- */
+U.pages.push({
+ "id": "u4-ewb-4c",
+ "lesson": "eWorkbook",
+ "skill": "4C · Language",
+ "title": "Como en tu eWorkbook: 4C",
+ "html": "<p class=\"lead\">El presente continuo y cómo se unen las palabras al hablar, como en tu plataforma.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: elige la opción correcta",
+   "note": "Como en la plataforma: elige la forma del presente continuo.",
+   "items": [
+    {
+     "id": "u4-ew053",
+     "k": "mc",
+     "q": "I ___ a great time in Antigua!",
+     "o": [
+      "'m having",
+      "having",
+      "has"
+     ],
+     "a": "'m having",
+     "why": "I + am + -ing."
+    },
+    {
+     "id": "u4-ew054",
+     "k": "mc",
+     "q": "\"Where's Pedro?\" \"He ___ his dad right now.\"",
+     "o": [
+      "'s helping",
+      "helps",
+      "are helping"
+     ],
+     "a": "'s helping",
+     "why": "he + is + -ing."
+    },
+    {
+     "id": "u4-ew055",
+     "k": "mc",
+     "q": "Look! It ___.",
+     "o": [
+      "'s raining",
+      "rains",
+      "raining"
+     ],
+     "a": "'s raining",
+     "why": "Ahora mismo: is + -ing."
+    },
+    {
+     "id": "u4-ew056",
+     "k": "mc",
+     "q": "We ___ TV at the moment.",
+     "o": [
+      "aren't watching",
+      "don't watch",
+      "isn't watching"
+     ],
+     "a": "aren't watching",
+     "why": "we + aren't + -ing."
+    },
+    {
+     "id": "u4-ew057",
+     "k": "mc",
+     "q": "___ you studying right now?",
+     "o": [
+      "Are",
+      "Do",
+      "Is"
+     ],
+     "a": "Are",
+     "why": "Pregunta: Are you + -ing?"
+    },
+    {
+     "id": "u4-ew058",
+     "k": "mc",
+     "q": "My parents ___ in Cobán this week.",
+     "o": [
+      "are staying",
+      "is staying",
+      "stay"
+     ],
+     "a": "are staying",
+     "why": "Temporal: are + -ing."
+    },
+    {
+     "id": "u4-ew059",
+     "k": "mc",
+     "q": "\"Is Ana working today?\" \"No, she ___.\"",
+     "o": [
+      "isn't",
+      "doesn't",
+      "aren't"
+     ],
+     "a": "isn't",
+     "why": "Respuesta corta: No, she isn't."
+    },
+    {
+     "id": "u4-ew060",
+     "k": "mc",
+     "q": "What ___ you doing?",
+     "o": [
+      "are",
+      "do",
+      "is"
+     ],
+     "a": "are",
+     "why": "What are you doing?"
+    },
+    {
+     "id": "u4-ew061",
+     "k": "mc",
+     "q": "The kids ___ in the park.",
+     "o": [
+      "are playing",
+      "is playing",
+      "playing"
+     ],
+     "a": "are playing",
+     "why": "they + are + -ing."
+    },
+    {
+     "id": "u4-ew062",
+     "k": "mc",
+     "q": "I ___ to music. I'm reading.",
+     "o": [
+      "'m not listening",
+      "don't listening",
+      "isn't listening"
+     ],
+     "a": "'m not listening",
+     "why": "I'm not + -ing."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: ordena las palabras",
+   "note": "Como en la plataforma: toca las palabras en orden.",
+   "items": [
+    {
+     "id": "u4-ew063",
+     "k": "order",
+     "w": [
+      "We",
+      "are",
+      "sitting",
+      "in the park",
+      "now",
+      "."
+     ],
+     "why": "are + -ing."
+    },
+    {
+     "id": "u4-ew064",
+     "k": "order",
+     "w": [
+      "They",
+      "aren't",
+      "working",
+      "this week",
+      "."
+     ],
+     "why": "aren't + -ing."
+    },
+    {
+     "id": "u4-ew065",
+     "k": "order",
+     "w": [
+      "Is",
+      "she",
+      "cooking",
+      "dinner",
+      "?"
+     ],
+     "why": "Pregunta: Is + she + -ing."
+    },
+    {
+     "id": "u4-ew066",
+     "k": "order",
+     "w": [
+      "I",
+      "'m",
+      "reading",
+      "a good book",
+      "."
+     ],
+     "why": "I'm + -ing."
+    },
+    {
+     "id": "u4-ew067",
+     "k": "order",
+     "w": [
+      "What",
+      "are",
+      "you",
+      "doing",
+      "?"
+     ],
+     "why": "What + are + you + -ing."
+    },
+    {
+     "id": "u4-ew068",
+     "k": "order",
+     "w": [
+      "My brother",
+      "is",
+      "studying",
+      "in Xela",
+      "this year",
+      "."
+     ],
+     "why": "Algo temporal."
+    },
+    {
+     "id": "u4-ew069",
+     "k": "order",
+     "w": [
+      "Are",
+      "they",
+      "playing",
+      "soccer",
+      "?"
+     ],
+     "why": "Are + they + -ing."
+    },
+    {
+     "id": "u4-ew070",
+     "k": "order",
+     "w": [
+      "It",
+      "isn't",
+      "raining",
+      "today",
+      "."
+     ],
+     "why": "isn't + -ing."
+    }
+   ]
+  },
+  {
+   "title": "3 · Pronunciation: las palabras que se unen",
+   "note": "En la plataforma subrayas las palabras que se unen. Aquí escucha y elige qué palabras se unen (consonante + vocal). Después repite.",
+   "items": [
+    {
+     "id": "u4-ew071",
+     "k": "mc",
+     "say": "What are you doing?",
+     "q": "What are you doing?",
+     "o": [
+      "What are",
+      "you doing",
+      "are you"
+     ],
+     "a": "What are",
+     "why": "\"Wha-tare\": t + a."
+    },
+    {
+     "id": "u4-ew072",
+     "k": "mc",
+     "say": "I'm working at home.",
+     "q": "I'm working at home.",
+     "o": [
+      "working at",
+      "I'm working",
+      "at home"
+     ],
+     "a": "working at",
+     "why": "\"workin-gat\": g + a."
+    },
+    {
+     "id": "u4-ew073",
+     "k": "mc",
+     "say": "She's eating an apple.",
+     "q": "She's eating an apple.",
+     "o": [
+      "eating an",
+      "She's eating",
+      "apple"
+     ],
+     "a": "eating an",
+     "why": "\"eatin-gan\"."
+    },
+    {
+     "id": "u4-ew074",
+     "k": "mc",
+     "say": "Are they in Antigua?",
+     "q": "Are they in Antigua?",
+     "o": [
+      "in Antigua",
+      "Are they",
+      "they in"
+     ],
+     "a": "in Antigua",
+     "why": "\"i-nAntigua\": n + A."
+    }
+   ]
+  },
+  {
+   "title": "4 · Grammar: ¿qué están haciendo?",
+   "note": "En la plataforma describes a las personas de un dibujo. Aquí escribe la oración en presente continuo.",
+   "items": [
+    {
+     "id": "u4-ew075",
+     "k": "write",
+     "q": "Ana / read / a book",
+     "a": [
+      "Ana is reading a book",
+      "Ana's reading a book"
+     ],
+     "show": "Ana is reading a book.",
+     "why": "is + -ing."
+    },
+    {
+     "id": "u4-ew076",
+     "k": "write",
+     "q": "the children / play / soccer",
+     "a": [
+      "The children are playing soccer"
+     ],
+     "show": "The children are playing soccer.",
+     "why": "are + -ing."
+    },
+    {
+     "id": "u4-ew077",
+     "k": "write",
+     "q": "my dad / cook / dinner",
+     "a": [
+      "My dad is cooking dinner",
+      "My dad's cooking dinner"
+     ],
+     "show": "My dad is cooking dinner.",
+     "why": "is + -ing."
+    },
+    {
+     "id": "u4-ew078",
+     "k": "write",
+     "q": "Luis and Rosa / dance",
+     "a": [
+      "Luis and Rosa are dancing"
+     ],
+     "show": "Luis and Rosa are dancing.",
+     "why": "are + -ing."
+    },
+    {
+     "id": "u4-ew079",
+     "k": "write",
+     "q": "the dog / sleep",
+     "a": [
+      "The dog is sleeping",
+      "The dog's sleeping"
+     ],
+     "show": "The dog is sleeping.",
+     "why": "is + -ing."
+    },
+    {
+     "id": "u4-ew080",
+     "k": "write",
+     "q": "I / not / watch / TV",
+     "a": [
+      "I'm not watching TV",
+      "I am not watching TV"
+     ],
+     "show": "I'm not watching TV.",
+     "why": "I'm not + -ing."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: 4D ---------- */
+U.pages.push({
+ "id": "u4-ewb-4d",
+ "lesson": "eWorkbook",
+ "skill": "4D · Skills",
+ "title": "Como en tu eWorkbook: 4D",
+ "html": "<p class=\"lead\">Pablo describe una foto en un correo para su amiga Rosa.</p>\n<div class=\"email\">\n  <div class=\"ehead\"><b>To:</b> Rosa<br><b>Subject:</b> Hello from Panajachel!</div>\n  <div class=\"ebody\"><p>Hi Rosa,</p><p>How are you? I'm having a great time at the language school in Panajachel. The weather is sunny, but (1) ___ 's cold at night.</p><p>Classes start at 8 a.m., and (2) ___ finish at noon. My teacher is Sra. Ajú. (3) ___ 's very funny. In the afternoon, I go kayaking with my friend Tom. I really like (4) ___!</p><p>In this photo, Tom and I are on the lake. On the left, you can see the volcanoes. Can you see (5) ___? They're beautiful!</p><p>Do you want to meet when I get home? Call (6) ___ soon!</p><p>Love,<br>Pablo</p></div>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Writing: los pronombres",
+   "note": "Como en la plataforma: completa los espacios (1)–(6) con el pronombre correcto.",
+   "items": [
+    {
+     "id": "u4-ew081",
+     "k": "blank",
+     "q": "(1) The weather is sunny, but ___'s cold at night.",
+     "a": [
+      "it"
+     ],
+     "why": "the weather → it."
+    },
+    {
+     "id": "u4-ew082",
+     "k": "blank",
+     "q": "(2) Classes start at 8 a.m., and ___ finish at noon.",
+     "a": [
+      "they"
+     ],
+     "why": "classes → they."
+    },
+    {
+     "id": "u4-ew083",
+     "k": "blank",
+     "q": "(3) My teacher is Sra. Ajú. ___'s very funny.",
+     "a": [
+      "She"
+     ],
+     "why": "Sra. Ajú → she."
+    },
+    {
+     "id": "u4-ew084",
+     "k": "blank",
+     "q": "(4) I go kayaking with Tom. I really like ___!",
+     "a": [
+      "it",
+      "him"
+     ],
+     "show": "it",
+     "why": "kayaking → it (o Tom → him)."
+    },
+    {
+     "id": "u4-ew085",
+     "k": "blank",
+     "q": "(5) Can you see ___? They're beautiful!",
+     "a": [
+      "them"
+     ],
+     "why": "the volcanoes → them."
+    },
+    {
+     "id": "u4-ew086",
+     "k": "blank",
+     "q": "(6) Call ___ soon!",
+     "a": [
+      "me"
+     ],
+     "why": "Pablo → me."
+    }
+   ]
+  },
+  {
+   "title": "2 · Writing: el orden del correo",
+   "note": "Como en la plataforma: ordena lo que hace Pablo en su correo.",
+   "items": [
+    {
+     "id": "u4-ew087",
+     "k": "order",
+     "lines": true,
+     "w": [
+      "asks a friendly question",
+      "talks about the weather",
+      "describes his routine",
+      "describes a photo"
+     ],
+     "why": "¿Cómo estás? → clima → rutina → foto."
+    }
+   ]
+  },
+  {
+   "title": "3 · Writing: describir una foto",
+   "note": "Como en la plataforma: completa con la palabra correcta.",
+   "items": [
+    {
+     "id": "u4-ew088",
+     "k": "blank",
+     "q": "___ this photo, we're at the lake.",
+     "a": [
+      "In"
+     ],
+     "why": "In this photo."
+    },
+    {
+     "id": "u4-ew089",
+     "k": "blank",
+     "q": "This is a photo ___ my family.",
+     "a": [
+      "of"
+     ],
+     "why": "a photo of."
+    },
+    {
+     "id": "u4-ew090",
+     "k": "blank",
+     "q": "On the ___, you can see my mom. (izquierda)",
+     "a": [
+      "left"
+     ],
+     "why": "on the left."
+    },
+    {
+     "id": "u4-ew091",
+     "k": "blank",
+     "q": "My brother is ___ the right.",
+     "a": [
+      "on"
+     ],
+     "why": "on the right."
+    },
+    {
+     "id": "u4-ew092",
+     "k": "blank",
+     "q": "___ the background, there are mountains.",
+     "a": [
+      "In"
+     ],
+     "why": "In the background = al fondo."
+    },
+    {
+     "id": "u4-ew093",
+     "k": "blank",
+     "q": "This is ___ house. (mi)",
+     "a": [
+      "my"
+     ],
+     "why": "my house."
+    }
+   ]
+  },
+  {
+   "title": "4 · Writing: tu correo",
+   "note": "En la plataforma escribes un correo desde un campamento deportivo. Aquí elige la mejor opción; después escribe tu correo en tu cuaderno.",
+   "items": [
+    {
+     "id": "u4-ew094",
+     "k": "mc",
+     "q": "Mi hermano juega fútbol. ___ is very good.",
+     "o": [
+      "He",
+      "Him",
+      "His"
+     ],
+     "a": "He",
+     "why": "Sujeto: he."
+    },
+    {
+     "id": "u4-ew095",
+     "k": "mc",
+     "q": "Classes are fun. I love ___!",
+     "o": [
+      "them",
+      "they",
+      "their"
+     ],
+     "a": "them",
+     "why": "Después del verbo: them."
+    },
+    {
+     "id": "u4-ew096",
+     "k": "mc",
+     "q": "Para describir tu foto:",
+     "o": [
+      "In this photo, we are playing basketball.",
+      "This photo we play basketball.",
+      "In this photo, we playing basketball."
+     ],
+     "a": "In this photo, we are playing basketball.",
+     "why": "In this photo + presente continuo."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 4 ---------- */
+U.pages.push({
+ "id": "u4-ewb-rev",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 4",
+ "title": "Como en tu eWorkbook: Review 4",
+ "html": "<p class=\"lead\">La doctora Morales habla del sueño. Las dos actividades usan el mismo audio.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Listening: ¿de qué habla?",
+   "note": "Como en la plataforma: escucha y marca las cosas de las que habla la doctora.",
+   "audio": {
+    "label": "Podcast: Sleep",
+    "say": [
+     "Today, Dr. Morales talks about sleep. Doctor, do teenagers get enough sleep?",
+     "No. Most teenagers sleep only six or seven hours, but they need about nine hours.",
+     "Why is that?",
+     "Many teenagers use a computer or watch TV in bed. That is bad for sleep.",
+     "What can they do?",
+     "Don't eat a big dinner late at night, and don't have coffee after lunch. Take a warm bath before bed. And go to bed at the same time every day."
+    ]
+   },
+   "items": [
+    {
+     "id": "u4-ew097",
+     "k": "check",
+     "q": "What does Dr. Morales talk about? (1)",
+     "o": [
+      "teenagers",
+      "using a computer",
+      "doing yoga",
+      "watching TV"
+     ],
+     "a": [
+      "teenagers",
+      "using a computer",
+      "watching TV"
+     ],
+     "why": "No habla de yoga."
+    },
+    {
+     "id": "u4-ew098",
+     "k": "check",
+     "q": "What does Dr. Morales talk about? (2)",
+     "o": [
+      "dinner",
+      "breakfast",
+      "taking a bath",
+      "taking a shower"
+     ],
+     "a": [
+      "dinner",
+      "taking a bath"
+     ],
+     "why": "No habla del desayuno ni de la ducha."
+    }
+   ]
+  },
+  {
+   "title": "2 · Listening: ¿lo dice?",
+   "note": "Como en la plataforma: escucha otra vez. ¿La doctora dice esto? Elige Yes o No.",
+   "items": [
+    {
+     "id": "u4-ew099",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Most teenagers don't get enough sleep.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "Yes",
+     "why": "Duermen seis o siete horas."
+    },
+    {
+     "id": "u4-ew100",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Teenagers need about seven hours of sleep.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "No",
+     "why": "Necesitan unas nueve."
+    },
+    {
+     "id": "u4-ew101",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Using a computer in bed is bad for sleep.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "Yes",
+     "why": "\"That is bad for sleep.\""
+    },
+    {
+     "id": "u4-ew102",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Coffee in the morning is bad for sleep.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "No",
+     "why": "Dice: no tomar café después del almuerzo."
+    },
+    {
+     "id": "u4-ew103",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Don't eat a big dinner late at night.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "Yes",
+     "why": "Lo recomienda."
+    },
+    {
+     "id": "u4-ew104",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "A cold shower helps you sleep.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "No",
+     "why": "Recomienda un baño tibio."
+    },
+    {
+     "id": "u4-ew105",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Go to bed at the same time every day.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "Yes",
+     "why": "Lo recomienda."
+    },
+    {
+     "id": "u4-ew106",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Teenagers sleep more on weekends.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "No",
+     "why": "No lo dice."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 4 (lectura) ---------- */
+U.pages.push({
+ "id": "u4-ewb-rev-r",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 4",
+ "title": "Como en tu eWorkbook: Review 4 (lectura)",
+ "html": "<p class=\"lead\">Andrés escribe un blog sobre el clima en Guatemala y en Canadá.</p>\n<div class=\"reading paras\">\n  <div class=\"rtitle\">From Guatemala to Canada</div>\n  <p><span class=\"en\" data-n=\"A\">Hi! I'm Andrés. I'm from Guatemala, but I'm studying in Canada this year. Life here is very different!</span><span class=\"en\" data-n=\"B\">In Guatemala, we have two seasons: the dry season and the wet season. In Canada, there are four: spring, summer, fall, and winter.</span><span class=\"en\" data-n=\"C\">Right now it's January, and it's snowing! It's very cold – minus fifteen degrees. In Guatemala, it's usually warm and sunny in January.</span><span class=\"en\" data-n=\"D\">I'm wearing a big coat, a hat, and gloves every day. In Guatemala, I only wear a jacket at night.</span><span class=\"en\" data-n=\"E\">My Canadian friends are very nice. On weekends, we go ice skating. I'm not very good, but it's fun!</span></p>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Reading: los encabezados",
+   "note": "Como en la plataforma: une cada encabezado con su párrafo (A–E).",
+   "items": [
+    {
+     "id": "u4-ew107",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Two seasons or four?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": "B",
+     "why": "Habla de las estaciones."
+    },
+    {
+     "id": "u4-ew108",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Different weather, different clothes",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": "D",
+     "why": "Abrigo, gorro, guantes."
+    },
+    {
+     "id": "u4-ew109",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "A new life in another country",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": "A",
+     "why": "Se presenta."
+    },
+    {
+     "id": "u4-ew110",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Weekends with new friends",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": "E",
+     "why": "Patinaje con amigos."
+    },
+    {
+     "id": "u4-ew111",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Snow in January",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": "C",
+     "why": "\"it's snowing!\""
+    }
+   ]
+  },
+  {
+   "title": "2 · Reading: las oraciones verdaderas",
+   "note": "Como en la plataforma: marca las oraciones verdaderas.",
+   "items": [
+    {
+     "id": "u4-ew112",
+     "k": "check",
+     "q": "Which sentences are true? (1)",
+     "o": [
+      "Andrés is a student in Canada.",
+      "Canada has two seasons.",
+      "It's snowing in January."
+     ],
+     "a": [
+      "Andrés is a student in Canada.",
+      "It's snowing in January."
+     ],
+     "why": "Canadá tiene cuatro estaciones."
+    },
+    {
+     "id": "u4-ew113",
+     "k": "check",
+     "q": "Which sentences are true? (2)",
+     "o": [
+      "In Guatemala, Andrés wears a coat every day.",
+      "Andrés goes ice skating on weekends.",
+      "Andrés is very good at ice skating."
+     ],
+     "a": [
+      "Andrés goes ice skating on weekends."
+     ],
+     "why": "Solo una chaqueta de noche; no es muy bueno."
+    }
+   ]
+  },
+  {
+   "title": "3 · Reading: clima y estaciones",
+   "note": "En la plataforma marcas las palabras del clima y las estaciones. Aquí elige las que están en el blog.",
+   "items": [
+    {
+     "id": "u4-ew114",
+     "k": "check",
+     "q": "Which weather words are in the blog?",
+     "o": [
+      "snowing",
+      "cold",
+      "foggy",
+      "warm",
+      "sunny"
+     ],
+     "a": [
+      "snowing",
+      "cold",
+      "warm",
+      "sunny"
+     ],
+     "why": "foggy no aparece."
+    },
+    {
+     "id": "u4-ew115",
+     "k": "check",
+     "q": "Which seasons are in the blog?",
+     "o": [
+      "dry season",
+      "wet season",
+      "spring",
+      "fall",
+      "winter"
+     ],
+     "a": [
+      "dry season",
+      "wet season",
+      "spring",
+      "fall",
+      "winter"
+     ],
+     "why": "Están todas en el párrafo B."
+    }
+   ]
+  }
+ ]
 });
 
 /* ---------- Ejercicios del libro ---------- */

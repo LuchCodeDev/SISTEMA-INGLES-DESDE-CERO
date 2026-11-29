@@ -1,0 +1,142 @@
+/* =========================================================
+   LECTOR: libro de argollas con dos páginas
+   ========================================================= */
+.desk{
+  position:relative; min-height:0; overflow:hidden;
+  display:flex; align-items:center; justify-content:center;
+  padding:4px 10px;
+}
+.board{
+  position:relative;
+  padding:var(--board, 12px);
+  border-radius:22px;
+  background:
+    linear-gradient(135deg, rgba(255,255,255,.14), rgba(255,255,255,0) 40%, rgba(0,0,0,.12)),
+    var(--bk, #5B4BE8);
+  box-shadow:var(--shadow);
+  transition:background-color .5s;
+}
+.spread{
+  position:relative;
+  width:calc(var(--pw) * 2); height:var(--ph);
+  perspective:2800px; perspective-origin:50% 50%;
+  font-size:var(--fs, 15.5px);
+}
+.spread.single{ width:var(--pw); }
+.slot{ position:absolute; top:0; width:var(--pw); height:var(--ph); }
+.slot-l{ left:0; }
+.slot-r{ left:var(--pw); }
+.spread.single .slot-l{ display:none; }
+.spread.single .slot-r{ left:0; }
+/* cantos de hojas apiladas */
+.slot-l{ box-shadow:-3px 3px 0 -1px var(--paper-2), -6px 6px 0 -2px color-mix(in srgb, var(--paper-2) 80%, #000 6%); border-radius:16px 4px 4px 16px; }
+.slot-r{ box-shadow:3px 3px 0 -1px var(--paper-2), 6px 6px 0 -2px color-mix(in srgb, var(--paper-2) 80%, #000 6%); border-radius:4px 16px 16px 4px; }
+.spread.single .slot-r{ border-radius:6px 16px 16px 6px; }
+.slot::after, .leaf-face::after{
+  content:""; position:absolute; inset:0; pointer-events:none; opacity:0; z-index:6; border-radius:inherit;
+}
+.slot-r::after{ background:linear-gradient(to right, rgba(10,12,30,.32), rgba(10,12,30,.06) 50%, rgba(10,12,30,0)); }
+.slot-l::after{ background:linear-gradient(to left, rgba(10,12,30,.32), rgba(10,12,30,.06) 50%, rgba(10,12,30,0)); }
+.slot.cast-out::after{ animation:castOut var(--dur) var(--ease) forwards; }
+.slot.cast-in::after{ animation:castIn var(--dur) var(--ease) forwards; }
+
+/* sombra central del lomo */
+.gutter{
+  position:absolute; top:0; bottom:0; left:calc(var(--pw) - 26px); width:52px; z-index:4; pointer-events:none;
+  background:linear-gradient(90deg, rgba(10,12,30,0), rgba(10,12,30,.13) 44%, rgba(10,12,30,.22) 50%, rgba(10,12,30,.13) 56%, rgba(10,12,30,0));
+}
+.spread.single .gutter{ left:-12px; width:30px; background:linear-gradient(90deg, rgba(10,12,30,.2), rgba(10,12,30,0)); }
+
+/* argollas metálicas */
+.rings{ position:absolute; top:0; bottom:0; left:var(--pw); width:0; z-index:9; pointer-events:none; }
+.spread.single .rings{ left:0; }
+.ring{
+  position:absolute; left:-20px; width:40px; height:12px; border-radius:8px;
+  background:linear-gradient(180deg, #FAFBFD 0%, #C9CED8 30%, #8D94A3 62%, #E6E9EF 100%);
+  box-shadow:0 3px 4px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.9);
+}
+.ring::before, .ring::after{
+  content:""; position:absolute; top:1px; width:10px; height:10px; border-radius:50%;
+  background:radial-gradient(circle at 40% 40%, #555B6B, #1D2030 70%);
+  z-index:-1;
+}
+.ring::before{ left:-6px; }
+.ring::after{ right:-6px; }
+.spread.single .ring{ left:-24px; width:36px; }
+
+/* hoja que gira */
+.leaf{ position:absolute; top:0; width:var(--pw); height:var(--ph); transform-style:preserve-3d; z-index:8; }
+.leaf.to-left{ left:var(--pw); transform-origin:left center; }
+.spread.single .leaf.to-left{ left:0; }
+.leaf.to-right{ left:0; transform-origin:right center; }
+.leaf-face{ position:absolute; inset:0; -webkit-backface-visibility:hidden; backface-visibility:hidden; border-radius:inherit; }
+.leaf-back{ transform:rotateY(180deg); }
+.leaf.blank-back .leaf-back{ background:var(--paper-2); border-radius:16px 6px 6px 16px; }
+.leaf-front::after{ background:linear-gradient(to left, rgba(10,12,30,.30), rgba(10,12,30,.05) 60%, rgba(10,12,30,0)); }
+.leaf-back::after{ background:linear-gradient(to right, rgba(10,12,30,.30), rgba(10,12,30,.05) 60%, rgba(10,12,30,0)); }
+.leaf.to-right .leaf-front::after{ background:linear-gradient(to right, rgba(10,12,30,.30), rgba(10,12,30,0) 60%); }
+.leaf.to-right .leaf-back::after{ background:linear-gradient(to left, rgba(10,12,30,.30), rgba(10,12,30,0) 60%); }
+.leaf.go-next{ animation:leafNext var(--dur) var(--ease) forwards; }
+.leaf.go-prev{ animation:leafPrev var(--dur) var(--ease) forwards; }
+.leaf.go-back{ animation:leafBack var(--dur) var(--ease) forwards; }
+.leaf.go-next .leaf-front::after, .leaf.go-prev .leaf-front::after{ animation:shadeUp var(--dur) var(--ease) forwards; }
+.leaf.go-next .leaf-back::after, .leaf.go-prev .leaf-back::after{ animation:shadeDown var(--dur) var(--ease) forwards; }
+.leaf.go-back .leaf-front::after{ animation:shadeDown var(--dur) var(--ease) forwards; }
+@keyframes leafNext{ from{ transform:rotateY(0deg); } to{ transform:rotateY(-180deg); } }
+@keyframes leafPrev{ from{ transform:rotateY(0deg); } to{ transform:rotateY(180deg); } }
+@keyframes leafBack{ from{ transform:rotateY(-180deg); } to{ transform:rotateY(0deg); } }
+@keyframes shadeUp{ 0%{ opacity:0; } 50%{ opacity:1; } 100%{ opacity:.6; } }
+@keyframes shadeDown{ 0%{ opacity:.9; } 50%{ opacity:.6; } 100%{ opacity:0; } }
+@keyframes castOut{ 0%{ opacity:1; } 100%{ opacity:0; } }
+@keyframes castIn{ 0%{ opacity:0; } 70%{ opacity:.8; } 100%{ opacity:0; } }
+.spread.jump .slot{ animation:jumpIn .34s ease-out both; }
+@keyframes jumpIn{ from{ opacity:0; transform:translateY(8px); } to{ opacity:1; transform:none; } }
+
+/* pestañas de unidades en el canto derecho */
+.tabs{ position:absolute; top:calc(var(--board, 12px) + 18px); right:-40px; display:flex; flex-direction:column; gap:6px; z-index:0; }
+.tab{
+  width:46px; height:var(--tabh, 46px); border:none; cursor:pointer;
+  border-radius:0 12px 12px 0; padding:0 9px 0 0;
+  display:flex; align-items:center; justify-content:flex-end;
+  background:var(--u); color:#fff;
+  font-family:var(--font-display); font-weight:800; font-size:1rem;
+  box-shadow:var(--shadow-sm);
+  transform:translateX(-10px); transition:transform .25s var(--ease);
+}
+.tab:hover:not(:disabled){ transform:translateX(-3px); }
+.tab.current{ transform:translateX(2px); }
+.tab:disabled{ cursor:not-allowed; background:color-mix(in srgb, var(--u) 32%, var(--paper)); color:color-mix(in srgb, var(--u) 58%, var(--ink)); box-shadow:none; }
+.spread.single ~ .tabs{ display:none; }
+
+/* esquinas para pasar página */
+.corner{ position:absolute; bottom:0; z-index:10; width:64px; height:64px; padding:0; border:none; background:none; cursor:pointer; }
+.corner-next{ right:0; border-radius:0 0 16px 0; }
+.corner-prev{ left:0; border-radius:0 0 0 16px; }
+.corner::before{
+  content:""; position:absolute; bottom:0; width:0; height:0; transition:width .2s var(--ease), height .2s var(--ease);
+  box-shadow:-3px -3px 6px rgba(0,0,0,.12);
+}
+.corner-next::before{ right:0; background:linear-gradient(135deg, var(--paper-2) 50%, transparent 50%); border-radius:0 0 16px 0; }
+.corner-prev::before{ left:0; background:linear-gradient(225deg, var(--paper-2) 50%, transparent 50%); border-radius:0 0 0 16px; box-shadow:3px -3px 6px rgba(0,0,0,.12); }
+.corner:hover::before, .corner:focus-visible::before{ width:40px; height:40px; }
+.corner:disabled{ display:none; }
+
+/* barra inferior */
+.navbar{
+  display:flex; align-items:center; justify-content:center; gap:clamp(10px, 3vw, 22px);
+  padding:6px clamp(14px, 3vw, 30px) calc(10px + env(safe-area-inset-bottom, 0px));
+}
+.navbtn{
+  display:inline-flex; align-items:center; gap:8px;
+  padding:10px 18px; border-radius:14px; border:none; cursor:pointer;
+  background:var(--u-deep); color:#fff; font-weight:800; font-size:.95rem;
+  box-shadow:0 3px 0 color-mix(in srgb, var(--u-deep) 55%, #000);
+  transition:background-color .4s, transform .1s;
+}
+.navbtn:active:not(:disabled){ transform:translateY(2px); box-shadow:0 1px 0 color-mix(in srgb, var(--u-deep) 55%, #000); }
+.navbtn.ghost{ background:var(--paper); color:var(--ink); border:1.5px solid var(--line); box-shadow:none; }
+.navbtn:disabled{ opacity:.38; cursor:default; }
+.pager{ min-width:clamp(120px, 26vw, 240px); text-align:center; }
+.pager-text{ font-size:.82rem; font-weight:800; color:var(--muted); font-variant-numeric:tabular-nums; }
+.pager-track{ height:6px; margin-top:6px; border-radius:99px; background:var(--line); overflow:hidden; }
+.pager-fill{ height:100%; width:0; border-radius:99px; background:var(--u); transition:width .5s var(--ease), background-color .4s; }

@@ -77,7 +77,7 @@ U.pages.push({
 U.pages.push({
   id: 'u1-be', lesson: '1A', skill: 'Gramática', title: 'El verbo <i>to be</i> (ser / estar)',
   html: `
-<p class="lead"><b>Be</b> es el verbo más usado del inglés. Significa <b>ser</b> y <b>estar</b> al mismo tiempo, y en presente tiene tres formas: <b>am</b>, <b>is</b> y <b>are</b>.</p>
+<p class="lead"><b>Be</b> es el verbo más usado del inglés. Significa <b>ser</b> y <b>estar</b> al mismo tiempo, y en presente tiene tres formas: <b>am</b>, <b>is</b> y <b>are</b>. Está en SB p.5 (cuadro Grammar) y en Grammar practice p.76.</p>
 
 <h3>¿Para qué se usa?</h3>
 <ul class="ex-list">
@@ -178,7 +178,7 @@ U.pages.push({
 U.pages.push({
   id: 'u1-contracciones', lesson: '1A', skill: 'Pronunciación', title: 'Contracciones de <i>be</i>',
   html: `
-<p class="lead">Los hablantes nativos casi siempre dicen las formas cortas. Escúchalas y repítelas en voz alta hasta que te salgan sin pensar.</p>
+<p class="lead">Los hablantes nativos casi siempre dicen las formas cortas. Escúchalas y repítelas en voz alta hasta que te salgan sin pensar. Es el ejercicio 7 de SB p.5 (<i>Pronunciation: contractions of be</i>).</p>
 <div class="vgrid">
   <div class="vcard"><span class="en">I'm</span><span class="ph">suena: áim</span><span class="es">yo soy / estoy</span></div>
   <div class="vcard"><span class="en">you're</span><span class="ph">suena: iúr</span><span class="es">tú eres / estás</span></div>
@@ -275,7 +275,7 @@ U.pages.push({
 U.pages.push({
   id: 'u1-numeros', lesson: '1A', skill: 'Vocabulario', title: 'Números del 0 al 1,000',
   html: `
-<p class="lead">Los números te sirven para la edad, el teléfono, la dirección y los precios. Aprende de memoria del 0 al 20; el resto se forma con reglas.</p>
+<p class="lead">Los números te sirven para la edad, el teléfono, la dirección y los precios. Aprende de memoria del 0 al 20; el resto se forma con reglas. Están en SB p.5 (ejercicio 10) y en Vocabulary practice p.92.</p>
 
 <h3>Del 0 al 20</h3>
 <div class="vgrid">
@@ -398,7 +398,7 @@ U.pages.push({
 U.pages.push({
   id: 'u1-posesivos', lesson: '1C', skill: 'Gramática', title: 'Adjetivos posesivos',
   html: `
-<p class="lead">Los adjetivos posesivos van antes de un sustantivo y dicen de quién es algo: mi, tu, su, nuestro.</p>
+<p class="lead">Los adjetivos posesivos van antes de un sustantivo y dicen de quién es algo: mi, tu, su, nuestro. Están en SB p.8 (cuadro Grammar) y en Grammar practice p.77.</p>
 <div class="tbl-wrap"><table class="tbl">
   <thead><tr><th>Pronombre</th><th>Posesivo</th><th>Español</th><th>Ejemplo</th></tr></thead>
   <tbody>
@@ -483,7 +483,7 @@ U.pages.push({
 U.pages.push({
   id: 'u1-objetos', lesson: '1C', skill: 'Vocabulario', title: 'Objetos personales',
   html: `
-<p class="lead">Las cosas que llevas en tu bolso, mochila o billetera. La lección 1C compara lo que llevan hombres y mujeres en su bolso.</p>
+<p class="lead">Las cosas que llevas en tu bolso, mochila o billetera. La lección 1C compara lo que llevan hombres y mujeres en su bolso. Están en SB p.8 y en Vocabulary practice p.93.</p>
 <div class="vgrid">
   <div class="vcard"><span class="en">key</span><span class="es">llave</span></div>
   <div class="vcard"><span class="en">wallet</span><span class="es">billetera</span></div>
@@ -633,7 +633,7 @@ U.pages.push({
 U.pages.push({
   id: 'u1-alfabeto', lesson: '1D', skill: 'Habla', title: 'Deletrear: <i>How do you spell that?</i>',
   html: `
-<p class="lead">El libro te pide deletrear en 1A (ejercicio 5: <i>M-E-I-K-O</i>), en 1D (ejercicio 4: <i>M-C-R-E-A</i>) y en Communication practice 1A (<i>How do you spell it?</i>). Para hacerlo necesitas el nombre de cada letra en inglés, que suena muy distinto que en español.</p>
+<p class="lead">El libro te pide deletrear en 1A (SB p.4, ejercicio 5: <i>M-E-I-K-O</i>), en 1D (SB p.10, ejercicio 4: <i>M-C-R-E-A</i>) y en Communication practice 1A (<i>How do you spell it?</i>). Para hacerlo necesitas el nombre de cada letra en inglés, que suena muy distinto que en español.</p>
 <div class="vgrid letters">
   <div class="vcard"><span class="big en noicon" data-say="A">A</span><span class="ph">éi</span></div>
   <div class="vcard"><span class="big en noicon" data-say="B">B</span><span class="ph">bi</span></div>
@@ -779,134 +779,1928 @@ U.pages.push({
 
 /* ---------- Como en tu eWorkbook: 1A ---------- */
 U.pages.push({
-  id: 'u1-wb-1a', lesson: 'eWorkbook', skill: '1A · WB p.122', title: 'Como en tu eWorkbook: 1A',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de tu eWorkbook (Workbook p.122). Al lado de cada parte va tu última nota en la plataforma, para que sepas dónde reforzar.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. El verbo be', note: 'Como WB 1A, ejercicios 1 y 2. En la plataforma: 88% y 63%.', items: [
-      { id: 'u1-w01', k: 'mc', q: 'I ___ twenty-two years old.', o: ['am', 'is', 'are'], a: 'am', why: 'I → am.' },
-      { id: 'u1-w02', k: 'mc', q: '___ your parents from Xela?', o: ['Are', 'Is', 'Am'], a: 'Are', why: 'your parents = they → Are.' },
-      { id: 'u1-w03', k: 'mc', q: "My sister ___ at home. She's at work.", o: ["isn't", "aren't", "'m not"], a: "isn't", why: 'She (my sister) → isn\'t.' },
-      { id: 'u1-w04', k: 'blank', q: '"Is Ana your sister?" "No, she ___ my cousin."', a: ["'s", 'is'], why: 'she → is (o \'s).' },
-      { id: 'u1-w05', k: 'blank', q: '"Where are Luis and Pedro?" "They ___ here. They\'re at the gym."', a: ["aren't", 'are not', "'re not"], why: 'No están: They aren\'t here.' },
-      { id: 'u1-w06', k: 'blank', q: '___ we in the same class?', a: ['Are'], why: 'Pregunta con we: Are we…?' },
-      { id: 'u1-w07', k: 'blank', q: '"Is it cold today?" "No, it ___."', a: ["isn't", "'s not", 'is not'], why: 'Respuesta corta negativa: No, it isn\'t.' },
-      { id: 'u1-w08', k: 'blank', q: 'You ___ my best friend!', a: ["'re", 'are'], why: 'You → are (o \'re).' }
-    ]},
-    { title: 'B. Países y nacionalidades', note: 'Como WB 1A, ejercicios 4 y 5. En la plataforma: 60% en las banderas.', items: [
-      { id: 'u1-w09', k: 'write', instr: 'Escribe la nacionalidad:', q: 'Poland', a: ['Polish'], why: 'Poland → Polish.' },
-      { id: 'u1-w10', k: 'write', instr: 'Escribe la nacionalidad:', q: 'Sweden', a: ['Swedish'], why: 'Sweden → Swedish.' },
-      { id: 'u1-w11', k: 'write', instr: 'Escribe la nacionalidad:', q: 'Vietnam', a: ['Vietnamese'], why: 'Vietnam → Vietnamese.' },
-      { id: 'u1-w12', k: 'write', instr: 'Escribe la nacionalidad:', q: 'Ireland', a: ['Irish'], why: 'Ireland → Irish.' },
-      { id: 'u1-w13', k: 'write', instr: 'Escribe la nacionalidad:', q: 'the U.S.', a: ['American'], why: 'the U.S. → American.' },
-      { id: 'u1-w14', k: 'write', instr: 'Escribe la nacionalidad:', q: 'Egypt', a: ['Egyptian'], why: 'Egypt → Egyptian.' },
-      { id: 'u1-w15', k: 'blank', q: "Kenji is Japanese. He's from ___.", a: ['Japan'], why: 'Japanese → Japan.' },
-      { id: 'u1-w16', k: 'blank', q: "Our teacher is from Australia. She's ___.", a: ['Australian'], why: 'Australia → Australian.' },
-      { id: 'u1-w17', k: 'blank', q: "Marta is from Portugal. She's ___.", a: ['Portuguese'], why: 'Portugal → Portuguese.' },
-      { id: 'u1-w18', k: 'mc', instr: '¿Cuál está bien escrita?', o: ['She is Turkish.', 'She is turkish.', 'She is Turkey.'], a: 'She is Turkish.', why: 'Las nacionalidades van con mayúscula, y la nacionalidad de Turkey es Turkish.' }
-    ]},
-    { title: 'C. Números y contracciones', note: 'Como WB 1A, ejercicios 3 y 6. En la plataforma: 100% y 90%.', items: [
-      { id: 'u1-w19', k: 'write', instr: 'Escribe el número en palabras:', q: '95', a: ['ninety-five', 'ninety five'], why: '95 = ninety-five.' },
-      { id: 'u1-w20', k: 'write', instr: 'Escribe el número en palabras:', q: '708', a: ['seven hundred and eight', 'seven hundred eight'], why: '708 = seven hundred and eight.' },
-      { id: 'u1-w21', k: 'listen', instr: 'Escucha y escribe el número con cifras.', say: 'four hundred and thirty', a: ['430'], why: 'four hundred and thirty = 430.' },
-      { id: 'u1-w22', k: 'write', instr: 'Escribe la contracción:', q: 'They are', a: ["They're"], why: 'They are → They\'re.' },
-      { id: 'u1-w23', k: 'write', instr: 'Escribe la contracción:', q: 'She is not', a: ["She isn't", "She's not"], show: "She isn't / She's not", why: 'is not → isn\'t, o She is → She\'s + not.' }
-    ]}
-  ]
+ "id": "u1-ewb-1a",
+ "lesson": "eWorkbook",
+ "skill": "1A · Language",
+ "title": "Como en tu eWorkbook: 1A",
+ "html": "<p class=\"lead\">Las mismas actividades de tu plataforma (<i>Level 1 eWorkbook</i>, Unit 1), en el mismo orden y con el mismo tipo de respuesta, pero con oraciones nuevas. Cada actividad dice tu nota en la plataforma (primer intento / último) para que sepas dónde reforzar.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: el verbo be",
+   "note": "Como en la plataforma: elige la forma correcta. Tu nota en la plataforma: 100% / 88%.",
+   "items": [
+    {
+     "id": "u1-ew001",
+     "k": "mc",
+     "q": "I ___ from Antigua.",
+     "o": [
+      "am",
+      "is",
+      "are"
+     ],
+     "a": "am",
+     "why": "I → am."
+    },
+    {
+     "id": "u1-ew002",
+     "k": "mc",
+     "q": "My brother ___ a doctor.",
+     "o": [
+      "am",
+      "is",
+      "are"
+     ],
+     "a": "is",
+     "why": "He (my brother) → is."
+    },
+    {
+     "id": "u1-ew003",
+     "k": "mc",
+     "q": "___ they your friends?",
+     "o": [
+      "Am",
+      "Is",
+      "Are"
+     ],
+     "a": "Are",
+     "why": "they → Are."
+    },
+    {
+     "id": "u1-ew004",
+     "k": "mc",
+     "q": "We ___ at school today. It's Sunday.",
+     "o": [
+      "am not",
+      "isn't",
+      "aren't"
+     ],
+     "a": "aren't",
+     "why": "we → aren't."
+    },
+    {
+     "id": "u1-ew005",
+     "k": "mc",
+     "q": "You ___ my teacher.",
+     "o": [
+      "am",
+      "is",
+      "are"
+     ],
+     "a": "are",
+     "why": "you → are."
+    },
+    {
+     "id": "u1-ew006",
+     "k": "mc",
+     "q": "___ he Mexican?",
+     "o": [
+      "Am",
+      "Is",
+      "Are"
+     ],
+     "a": "Is",
+     "why": "he → Is."
+    },
+    {
+     "id": "u1-ew007",
+     "k": "mc",
+     "q": "I ___ tired.",
+     "o": [
+      "'m not",
+      "isn't",
+      "aren't"
+     ],
+     "a": "'m not",
+     "why": "I → 'm not."
+    },
+    {
+     "id": "u1-ew008",
+     "k": "mc",
+     "q": "It ___ a nice day.",
+     "o": [
+      "am",
+      "is",
+      "are"
+     ],
+     "a": "is",
+     "why": "it → is."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: completa con be",
+   "note": "Como en la plataforma: escribe la forma correcta de be. Tu nota en la plataforma: 75% / 63%.",
+   "items": [
+    {
+     "id": "u1-ew009",
+     "k": "blank",
+     "q": "\"Where's Ana?\" \"I don't know. She ___ here.\"",
+     "a": [
+      "isn't",
+      "'s not",
+      "is not"
+     ],
+     "show": "isn't",
+     "why": "Negativo: isn't."
+    },
+    {
+     "id": "u1-ew010",
+     "k": "blank",
+     "q": "\"Are you twenty-five?\" \"No, I ___ thirty.\"",
+     "a": [
+      "'m",
+      "am"
+     ],
+     "show": "'m",
+     "why": "I → 'm / am."
+    },
+    {
+     "id": "u1-ew011",
+     "k": "blank",
+     "q": "My grandparents ___ in Cobán this week.",
+     "a": [
+      "are",
+      "'re"
+     ],
+     "show": "are",
+     "why": "they → are."
+    },
+    {
+     "id": "u1-ew012",
+     "k": "blank",
+     "q": "\"Is Luis your cousin?\" \"No. He ___ my brother.\"",
+     "a": [
+      "'s",
+      "is"
+     ],
+     "show": "'s",
+     "why": "he → 's / is."
+    },
+    {
+     "id": "u1-ew013",
+     "k": "blank",
+     "q": "\"Where are the kids?\" \"They ___ at home. They're at the park.\"",
+     "a": [
+      "aren't",
+      "'re not",
+      "are not"
+     ],
+     "show": "aren't",
+     "why": "Negativo: aren't."
+    },
+    {
+     "id": "u1-ew014",
+     "k": "blank",
+     "q": "\"___ we late?\" \"No, we're early.\"",
+     "a": [
+      "Are"
+     ],
+     "why": "Pregunta con we: Are…?"
+    },
+    {
+     "id": "u1-ew015",
+     "k": "blank",
+     "q": "You ___ a student. You're a teacher!",
+     "a": [
+      "aren't",
+      "'re not",
+      "are not"
+     ],
+     "show": "aren't",
+     "why": "Negativo: aren't."
+    },
+    {
+     "id": "u1-ew016",
+     "k": "blank",
+     "q": "\"___ she Guatemalan?\" \"No, she's Mexican.\"",
+     "a": [
+      "Is"
+     ],
+     "why": "Pregunta con she: Is…?"
+    }
+   ]
+  },
+  {
+   "title": "3 · Pronunciation: las contracciones",
+   "note": "En la plataforma subrayas las contracciones y grabas tu voz. Aquí escucha, escribe la contracción y repite. Tu nota en la plataforma: 100% / 100%.",
+   "items": [
+    {
+     "id": "u1-ew017",
+     "k": "blank",
+     "say": "No, I'm twenty.",
+     "q": "\"Are you nineteen?\" \"No, ___ twenty.\" (I am)",
+     "a": [
+      "I'm"
+     ],
+     "why": "I am → I'm."
+    },
+    {
+     "id": "u1-ew018",
+     "k": "blank",
+     "say": "He's at work.",
+     "q": "\"Where's Pedro?\" \"___ at work.\" (He is)",
+     "a": [
+      "He's"
+     ],
+     "why": "He is → He's."
+    },
+    {
+     "id": "u1-ew019",
+     "k": "blank",
+     "say": "We're in the same class.",
+     "q": "___ in the same class. (We are)",
+     "a": [
+      "We're"
+     ],
+     "why": "We are → We're."
+    },
+    {
+     "id": "u1-ew020",
+     "k": "blank",
+     "say": "She's a nurse.",
+     "q": "Rosa is my aunt. ___ a nurse. (She is)",
+     "a": [
+      "She's"
+     ],
+     "why": "She is → She's."
+    },
+    {
+     "id": "u1-ew021",
+     "k": "blank",
+     "say": "They're my friends.",
+     "q": "___ my friends. (They are)",
+     "a": [
+      "They're"
+     ],
+     "why": "They are → They're."
+    },
+    {
+     "id": "u1-ew022",
+     "k": "blank",
+     "say": "You're Ana's brother.",
+     "q": "I know you. ___ Ana's brother. (You are)",
+     "a": [
+      "You're"
+     ],
+     "why": "You are → You're."
+    },
+    {
+     "id": "u1-ew023",
+     "k": "blank",
+     "say": "No, it's Japanese.",
+     "q": "\"Is your car American?\" \"No, ___ Japanese.\" (it is)",
+     "a": [
+      "it's"
+     ],
+     "why": "it is → it's."
+    }
+   ]
+  },
+  {
+   "title": "4 · Vocabulary: números",
+   "note": "Como en la plataforma: escribe el número en palabras o en cifras. Tu nota en la plataforma: 70% / 60%.",
+   "items": [
+    {
+     "id": "u1-ew024",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "64",
+     "a": [
+      "sixty-four",
+      "sixty four"
+     ],
+     "show": "sixty-four.",
+     "why": "sixty-four."
+    },
+    {
+     "id": "u1-ew025",
+     "k": "write",
+     "instr": "Escríbelo con cifras:",
+     "q": "thirty-eight",
+     "a": [
+      "38"
+     ],
+     "show": "38.",
+     "why": "38."
+    },
+    {
+     "id": "u1-ew026",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "3,000",
+     "a": [
+      "three thousand"
+     ],
+     "show": "three thousand.",
+     "why": "three thousand."
+    },
+    {
+     "id": "u1-ew027",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "17",
+     "a": [
+      "seventeen"
+     ],
+     "show": "seventeen.",
+     "why": "seventeen."
+    },
+    {
+     "id": "u1-ew028",
+     "k": "write",
+     "instr": "Escríbelo con cifras:",
+     "q": "five hundred and twenty",
+     "a": [
+      "520"
+     ],
+     "show": "520.",
+     "why": "520."
+    },
+    {
+     "id": "u1-ew029",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "909",
+     "a": [
+      "nine hundred and nine",
+      "nine hundred nine"
+     ],
+     "show": "nine hundred and nine.",
+     "why": "nine hundred and nine."
+    },
+    {
+     "id": "u1-ew030",
+     "k": "write",
+     "instr": "Escríbelo con cifras:",
+     "q": "seventy-three",
+     "a": [
+      "73"
+     ],
+     "show": "73.",
+     "why": "73."
+    },
+    {
+     "id": "u1-ew031",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "11",
+     "a": [
+      "eleven"
+     ],
+     "show": "eleven.",
+     "why": "eleven."
+    },
+    {
+     "id": "u1-ew032",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "1,000",
+     "a": [
+      "one thousand",
+      "a thousand"
+     ],
+     "show": "one thousand.",
+     "why": "one thousand."
+    },
+    {
+     "id": "u1-ew033",
+     "k": "write",
+     "instr": "Escríbelo con cifras:",
+     "q": "fourteen",
+     "a": [
+      "14"
+     ],
+     "show": "14.",
+     "why": "14."
+    }
+   ]
+  },
+  {
+   "title": "5 · Vocabulary: país y nacionalidad",
+   "note": "En la plataforma unes banderas con nacionalidades. Aquí une cada país con su nacionalidad. Tu nota en la plataforma: 100% / -.",
+   "items": [
+    {
+     "id": "u1-ew034",
+     "k": "match",
+     "pairs": [
+      [
+       "Mexico",
+       "Mexican"
+      ],
+      [
+       "Japan",
+       "Japanese"
+      ],
+      [
+       "Germany",
+       "German"
+      ]
+     ],
+     "why": "-an, -ese, irregular."
+    },
+    {
+     "id": "u1-ew035",
+     "k": "match",
+     "pairs": [
+      [
+       "Brazil",
+       "Brazilian"
+      ],
+      [
+       "Poland",
+       "Polish"
+      ],
+      [
+       "Egypt",
+       "Egyptian"
+      ]
+     ],
+     "why": "-ian, -ish."
+    }
+   ]
+  },
+  {
+   "title": "6 · Vocabulary: completa",
+   "note": "Como en la plataforma: escribe el país o la nacionalidad. Tu nota en la plataforma: 80% / 90%.",
+   "items": [
+    {
+     "id": "u1-ew036",
+     "k": "blank",
+     "q": "My uncle is from Mexico. He's ___.",
+     "a": [
+      "Mexican"
+     ],
+     "why": "Mexico → Mexican."
+    },
+    {
+     "id": "u1-ew037",
+     "k": "blank",
+     "q": "Our neighbor is from ___. She's Japanese.",
+     "a": [
+      "Japan"
+     ],
+     "why": "Japanese → Japan."
+    },
+    {
+     "id": "u1-ew038",
+     "k": "blank",
+     "q": "I'm from Brazil. I'm ___.",
+     "a": [
+      "Brazilian"
+     ],
+     "why": "Brazil → Brazilian."
+    },
+    {
+     "id": "u1-ew039",
+     "k": "blank",
+     "q": "Her teacher is from ___. He's German.",
+     "a": [
+      "Germany"
+     ],
+     "why": "German → Germany."
+    },
+    {
+     "id": "u1-ew040",
+     "k": "blank",
+     "q": "Ana is from Spain. She's ___.",
+     "a": [
+      "Spanish"
+     ],
+     "why": "Spain → Spanish."
+    },
+    {
+     "id": "u1-ew041",
+     "k": "blank",
+     "q": "My friend is from the U.K. He's ___.",
+     "a": [
+      "British"
+     ],
+     "why": "the U.K. → British."
+    },
+    {
+     "id": "u1-ew042",
+     "k": "blank",
+     "q": "They're ___. They're from China.",
+     "a": [
+      "Chinese"
+     ],
+     "why": "China → Chinese."
+    },
+    {
+     "id": "u1-ew043",
+     "k": "blank",
+     "q": "We're from Canada. We're ___.",
+     "a": [
+      "Canadian"
+     ],
+     "why": "Canada → Canadian."
+    },
+    {
+     "id": "u1-ew044",
+     "k": "blank",
+     "q": "Paolo is ___. He's from Italy.",
+     "a": [
+      "Italian"
+     ],
+     "why": "Italy → Italian."
+    },
+    {
+     "id": "u1-ew045",
+     "k": "blank",
+     "q": "Amir is from ___. He's Egyptian.",
+     "a": [
+      "Egypt"
+     ],
+     "why": "Egyptian → Egypt."
+    }
+   ]
+  }
+ ]
 });
 
-/* ---------- Como en tu eWorkbook: 1B y el repaso ---------- */
+/* ---------- Como en tu eWorkbook: 1B ---------- */
 U.pages.push({
-  id: 'u1-wb-1b', lesson: 'eWorkbook', skill: '1B y Review · WB p.123 y 126', title: 'Como en tu eWorkbook: lectura',
-  html: `
-<p class="lead">En WB 1B (p.123) y en el repaso de la unidad (WB p.126–127) lees un texto y respondes si las oraciones son <b>True</b>, <b>False</b> o <b>Doesn't say</b>, y escribes nacionalidades. En la plataforma: 63% y 30% en True / False, y 0% en las nacionalidades del blog.</p>
-<div class="note imp"><div class="nt">True, False o Doesn't say</div>
-  <p><b>True</b>: el texto lo dice. <b>False</b>: el texto dice lo contrario. <b>Doesn't say</b>: el texto no habla de eso.</p>
-  <p>Truco: busca la frase en el texto. Si no la encuentras ni encuentras lo contrario, es <b>Doesn't say</b>. No adivines con lo que tú crees.</p>
-</div>
-<div class="reading">
-  <div class="rtitle">My international apartment</div>
-  <p><span class="en">Hi! I'm Andrea, and I'm from Colombia.</span> <span class="en">I'm a student in Vancouver, Canada.</span> <span class="en">I live in a small apartment with two friends.</span> <span class="en">Kenji is from Japan.</span> <span class="en">He's nineteen, and he's a student, too.</span> <span class="en">Ewa is from Poland.</span> <span class="en">She's twenty-four, and she's a nurse.</span> <span class="en">Our apartment is small, but it's very nice.</span> <span class="en">Canada is great, but it's very cold!</span></p>
-</div>
-<div class="gloss">
-  <span><b>I live</b> vivo</span>
-  <span><b>with</b> con</span>
-  <span><b>too</b> también</span>
-  <span><b>nurse</b> enfermera</span>
-</div>
-<div data-sets></div>`,
-  sets: [
-    { title: 'A. Escribe la nacionalidad', note: 'Como WB p.126, lectura, ejercicio 1.', items: [
-      { id: 'u1-w24', k: 'write', instr: '¿De qué nacionalidad es Andrea?', a: ['Colombian'], why: 'from Colombia → Colombian.' },
-      { id: 'u1-w25', k: 'write', instr: '¿De qué nacionalidad es Kenji?', a: ['Japanese'], why: 'from Japan → Japanese.' },
-      { id: 'u1-w26', k: 'write', instr: '¿De qué nacionalidad es Ewa?', a: ['Polish'], why: 'from Poland → Polish.' }
-    ]},
-    { title: "B. True, False o Doesn't say", note: 'Como WB 1B, ejercicio 3, y WB p.126, lectura, ejercicio 3.', items: [
-      { id: 'u1-w27', k: 'mc', keepOrder: true, q: 'Andrea is a nurse.', o: ['True', 'False', "Doesn't say"], a: 'False', why: 'Andrea es estudiante; la enfermera es Ewa.' },
-      { id: 'u1-w28', k: 'mc', keepOrder: true, q: 'Kenji is nineteen years old.', o: ['True', 'False', "Doesn't say"], a: 'True', why: '"He\'s nineteen."' },
-      { id: 'u1-w29', k: 'mc', keepOrder: true, q: 'Ewa speaks English very well.', o: ['True', 'False', "Doesn't say"], a: "Doesn't say", why: 'El texto no habla de cómo habla inglés Ewa.' },
-      { id: 'u1-w30', k: 'mc', keepOrder: true, q: 'The apartment is big.', o: ['True', 'False', "Doesn't say"], a: 'False', why: '"Our apartment is small."' },
-      { id: 'u1-w31', k: 'mc', keepOrder: true, q: "Andrea's family is in Canada.", o: ['True', 'False', "Doesn't say"], a: "Doesn't say", why: 'El texto no menciona a su familia.' },
-      { id: 'u1-w32', k: 'mc', keepOrder: true, q: 'Kenji and Andrea are students.', o: ['True', 'False', "Doesn't say"], a: 'True', why: '"I\'m a student…" y "he\'s a student, too."' }
-    ]}
-  ]
+ "id": "u1-ewb-1b",
+ "lesson": "eWorkbook",
+ "skill": "1B · Skills",
+ "title": "Como en tu eWorkbook: 1B",
+ "html": "<p class=\"lead\">Diego escribe un blog sobre su viaje. Antes de leer, mira el título y los encabezados.</p>\n<div class=\"reading paras\">\n  <div class=\"rtitle\">My trip with the soccer team</div>\n  <p><span class=\"en\" data-n=\"1\">Hi! I'm Diego, and I'm from Guatemala. I (1) ___ a student, but I'm also in a soccer team for young people. Right now, I'm on a trip with my team. We're in Mexico City for a big tournament!</span><span class=\"en\" data-n=\"2\">DAY 1: These are my friends from the team. They (2) ___ very funny! Carlos (3) ___ seventeen, and Mario is eighteen. Our hotel (4) ___ near a big park, and it's very nice.</span><span class=\"en\" data-n=\"3\">DAY 2: Our coach's name is Mr. Ramos. He (5) ___ from Mexico, but he lives in Guatemala. He (6) ___ very tall, but he's a great coach.</span><span class=\"en\" data-n=\"4\">DAY 3: Today (7) ___ our first game. I'm a little nervous! \"(8) ___ you ready for the game?\" We are!</span></p>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Reading: ¿qué tipo de texto es?",
+   "note": "Como en la plataforma: mira el título y los encabezados, y elige la mejor descripción. Tu nota en la plataforma: 100% / 100%.",
+   "items": [
+    {
+     "id": "u1-ew046",
+     "k": "mc",
+     "q": "What is the text?",
+     "o": [
+      "a blog about a trip with a team",
+      "a story about a famous soccer player",
+      "an e-mail to a teacher"
+     ],
+     "a": "a blog about a trip with a team",
+     "why": "El título y los días (DAY 1, DAY 2…) lo dicen."
+    }
+   ]
+  },
+  {
+   "title": "2 · Reading: completa con be",
+   "note": "Como en la plataforma: escribe la forma correcta de be en los espacios (1)–(8). Tu nota en la plataforma: 100% / 83%.",
+   "items": [
+    {
+     "id": "u1-ew047",
+     "k": "blank",
+     "q": "(1) I ___ a student.",
+     "a": [
+      "am",
+      "'m"
+     ],
+     "show": "am",
+     "why": "I → am."
+    },
+    {
+     "id": "u1-ew048",
+     "k": "blank",
+     "q": "(2) They ___ very funny!",
+     "a": [
+      "are",
+      "'re"
+     ],
+     "show": "are",
+     "why": "they → are."
+    },
+    {
+     "id": "u1-ew049",
+     "k": "blank",
+     "q": "(3) Carlos ___ seventeen.",
+     "a": [
+      "is",
+      "'s"
+     ],
+     "show": "is",
+     "why": "he → is."
+    },
+    {
+     "id": "u1-ew050",
+     "k": "blank",
+     "q": "(4) Our hotel ___ near a big park.",
+     "a": [
+      "is",
+      "'s"
+     ],
+     "show": "is",
+     "why": "it → is."
+    },
+    {
+     "id": "u1-ew051",
+     "k": "blank",
+     "q": "(5) He ___ from Mexico.",
+     "a": [
+      "is",
+      "'s"
+     ],
+     "show": "is",
+     "why": "he → is."
+    },
+    {
+     "id": "u1-ew052",
+     "k": "blank",
+     "q": "(6) He ___ very tall, but he's a great coach.",
+     "a": [
+      "isn't",
+      "'s not",
+      "is not"
+     ],
+     "show": "isn't",
+     "why": "but → negativo: isn't."
+    },
+    {
+     "id": "u1-ew053",
+     "k": "blank",
+     "q": "(7) Today ___ our first game.",
+     "a": [
+      "is",
+      "'s"
+     ],
+     "show": "is",
+     "why": "it → is."
+    },
+    {
+     "id": "u1-ew054",
+     "k": "blank",
+     "q": "(8) \"___ you ready for the game?\"",
+     "a": [
+      "Are"
+     ],
+     "why": "Pregunta con you: Are…?"
+    }
+   ]
+  },
+  {
+   "title": "3 · Reading: ¿verdadero, falso o no lo dice?",
+   "note": "Como en la plataforma: lee otra vez y elige. Tu nota en la plataforma: 50% / 63%.",
+   "items": [
+    {
+     "id": "u1-ew055",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Diego is from Mexico.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "False",
+     "why": "Es de Guatemala."
+    },
+    {
+     "id": "u1-ew056",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Diego is on a trip with his team.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "True",
+     "why": "\"I'm on a trip with my team.\""
+    },
+    {
+     "id": "u1-ew057",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Carlos is Diego's brother.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "False",
+     "why": "Es su amigo del equipo."
+    },
+    {
+     "id": "u1-ew058",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Mario is eighteen.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "True",
+     "why": "\"Mario is eighteen.\""
+    },
+    {
+     "id": "u1-ew059",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The hotel is expensive.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "Doesn't say",
+     "why": "No lo dice."
+    },
+    {
+     "id": "u1-ew060",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Mr. Ramos is Guatemalan.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "False",
+     "why": "Es de México."
+    },
+    {
+     "id": "u1-ew061",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Mr. Ramos is very tall.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "False",
+     "why": "\"He isn't very tall.\""
+    },
+    {
+     "id": "u1-ew062",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Diego's team wins the first game.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "Doesn't say",
+     "why": "No lo dice."
+    }
+   ]
+  }
+ ]
 });
 
 /* ---------- Como en tu eWorkbook: 1C ---------- */
 U.pages.push({
-  id: 'u1-wb-1c', lesson: 'eWorkbook', skill: '1C · WB p.124', title: 'Como en tu eWorkbook: 1C',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de WB 1C (p.124). Aquí bajaste más: 50% y 38% en los posesivos y 15% en las definiciones de objetos. Si dudas, repasa las secciones de 1C antes de empezar.</p><div data-sets></div>`,
-  sets: [
-    { title: "A. Posesivos y 's", note: 'Como WB 1C, ejercicio 1. En la plataforma: 50%.', items: [
-      { id: 'u1-w33', k: 'mc', q: 'Ana and I love ___ English teacher.', o: ['our', 'their', 'his'], a: 'our', why: 'Ana and I = we → our.' },
-      { id: 'u1-w34', k: 'mc', q: 'This is my ___ house. (la casa de mis papás)', o: ["parents'", "parent's", 'parents'], a: "parents'", why: "Plural que termina en -s: solo apóstrofo, parents'." },
-      { id: 'u1-w35', k: 'mc', q: 'That store sells ___ clothes. (ropa de mujer)', o: ["women's", "womens'", 'womens'], a: "women's", why: "women es plural irregular (sin -s): + 's." },
-      { id: 'u1-w36', k: 'mc', q: '"Luis, is this ___ phone?" "Yes, thanks!"', o: ['your', 'his', 'its'], a: 'your', why: 'Le hablas a Luis: your.' },
-      { id: 'u1-w37', k: 'mc', q: 'I have a dog. ___ name is Max.', o: ['Its', "It's", 'Their'], a: 'Its', why: 'Posesivo de un animal: its, sin apóstrofo.' },
-      { id: 'u1-w38', k: 'mc', q: "That's my ___ car. (el carro de mi hermano)", o: ["brother's", "brothers'", 'brother'], a: "brother's", why: "Un hermano: brother's." }
-    ]},
-    { title: 'B. Completa con my, your, his, her, its, our, their', note: 'Como WB 1C, ejercicio 2. En la plataforma: 38%.', items: [
-      { id: 'u1-w39', k: 'blank', q: "I'm Rubén, and this is a photo of ___ family.", a: ['my'], why: 'Mi familia: my.' },
-      { id: 'u1-w40', k: 'blank', q: 'My sister is a nurse. ___ name is Carla.', a: ['Her'], why: 'Una mujer: her.' },
-      { id: 'u1-w41', k: 'blank', q: "My dad is a chef. ___ restaurant is small, but it's great.", a: ['His'], why: 'Un hombre: his.' },
-      { id: 'u1-w42', k: 'blank', q: 'My brothers are students. ___ school is in Mixco.', a: ['Their'], why: 'Varias personas: their.' },
-      { id: 'u1-w43', k: 'blank', q: 'My mom and I love music. ___ favorite band is from Guatemala.', a: ['Our'], why: 'My mom and I = we → our.' },
-      { id: 'u1-w44', k: 'blank', q: "What about you? What's ___ family like?", a: ['your'], why: 'Le hablas a otra persona: your.' }
-    ]},
-    { title: 'C. Objetos personales', note: 'Como WB 1C, ejercicios 3 y 4. En la plataforma: 15% en las definiciones.', items: [
-      { id: 'u1-w45', k: 'mc', q: 'You use this to look at your hair and face.', o: ['mirror', 'wallet', 'umbrella'], a: 'mirror', why: 'mirror = espejo.' },
-      { id: 'u1-w46', k: 'mc', q: "You wear these when it's very sunny.", o: ['sunglasses', 'gloves', 'stamps'], a: 'sunglasses', why: 'sunglasses = lentes de sol.' },
-      { id: 'u1-w47', k: 'mc', q: 'You keep your cards and money in this.', o: ['wallet', 'comb', 'flashlight'], a: 'wallet', why: 'wallet = billetera.' },
-      { id: 'u1-w48', k: 'mc', q: 'You use this to see in the dark.', o: ['flashlight', 'mirror', 'tablet'], a: 'flashlight', why: 'flashlight = linterna.' },
-      { id: 'u1-w49', k: 'mc', q: 'You put this on a letter.', o: ['stamp', 'key', 'tissue'], a: 'stamp', why: 'stamp = estampilla.' },
-      { id: 'u1-w50', k: 'mc', q: 'You open the door of your house with this.', o: ['key', 'watch', 'candy'], a: 'key', why: 'key = llave.' },
-      { id: 'u1-w51', k: 'blank', q: 'My name and photo are on my ___ card.', a: ['identity', 'ID'], why: 'identity card = documento de identidad.' },
-      { id: 'u1-w52', k: 'blank', q: "It's raining! Where's my ___?", a: ['umbrella'], why: 'Cuando llueve: umbrella (paraguas).' }
-    ]}
-  ]
+ "id": "u1-ewb-1c",
+ "lesson": "eWorkbook",
+ "skill": "1C · Language",
+ "title": "Como en tu eWorkbook: 1C",
+ "html": "<p class=\"lead\">Los posesivos, el acento de la oración y los objetos personales, como en tu plataforma.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: elige la opción correcta",
+   "note": "Como en la plataforma: elige el posesivo correcto. Tu nota en la plataforma: 75% / 50%.",
+   "items": [
+    {
+     "id": "u1-ew063",
+     "k": "mc",
+     "q": "My brother and I love ___ grandmother.",
+     "o": [
+      "our",
+      "his",
+      "their"
+     ],
+     "a": "our",
+     "why": "my brother and I = we → our."
+    },
+    {
+     "id": "u1-ew064",
+     "k": "mc",
+     "q": "\"What's your ___ name?\" \"His name's Pablo.\"",
+     "o": [
+      "brother's",
+      "brothers",
+      "brothers'"
+     ],
+     "a": "brother's",
+     "why": "Un hermano: brother's."
+    },
+    {
+     "id": "u1-ew065",
+     "k": "mc",
+     "q": "\"Is this ___ pen?\" \"Yes, thanks. It's mine.\"",
+     "o": [
+      "your",
+      "my",
+      "her"
+     ],
+     "a": "your",
+     "why": "Le preguntas a la otra persona: your."
+    },
+    {
+     "id": "u1-ew066",
+     "k": "mc",
+     "q": "I like ___ new car. It's beautiful!",
+     "o": [
+      "Rosa's",
+      "Rosas",
+      "Rosas'"
+     ],
+     "a": "Rosa's",
+     "why": "El carro de Rosa: Rosa's."
+    },
+    {
+     "id": "u1-ew067",
+     "k": "mc",
+     "q": "\"Where does Ana live?\" \"___ house is over there.\"",
+     "o": [
+      "Her",
+      "His",
+      "Its"
+     ],
+     "a": "Her",
+     "why": "Ana → her."
+    },
+    {
+     "id": "u1-ew068",
+     "k": "mc",
+     "q": "\"Are the boys at home?\" \"No. Their ___ car isn't here.\"",
+     "o": [
+      "parents'",
+      "parent's",
+      "parents"
+     ],
+     "a": "parents'",
+     "why": "Dos padres: parents'."
+    },
+    {
+     "id": "u1-ew069",
+     "k": "mc",
+     "q": "I have a cat. ___ name is Luna.",
+     "o": [
+      "Its",
+      "Their",
+      "My"
+     ],
+     "a": "Its",
+     "why": "Un animal: its."
+    },
+    {
+     "id": "u1-ew070",
+     "k": "mc",
+     "q": "This store sells ___ clothes.",
+     "o": [
+      "children's",
+      "childrens",
+      "childrens'"
+     ],
+     "a": "children's",
+     "why": "children es plural irregular: children's."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: los posesivos",
+   "note": "Como en la plataforma: completa el texto de Sofía con my, your, his, her, its, our o their. Tu nota en la plataforma: 25% / 38%.",
+   "items": [
+    {
+     "id": "u1-ew071",
+     "k": "blank",
+     "q": "I'm Sofía, and this is a photo of ___ family.",
+     "a": [
+      "my"
+     ],
+     "why": "I → my."
+    },
+    {
+     "id": "u1-ew072",
+     "k": "blank",
+     "q": "This is my brother. ___ name's Tomás.",
+     "a": [
+      "His"
+     ],
+     "why": "my brother → his."
+    },
+    {
+     "id": "u1-ew073",
+     "k": "blank",
+     "q": "And these are ___ grandparents. (de mi hermano y mío)",
+     "a": [
+      "our"
+     ],
+     "why": "my brother and I → our."
+    },
+    {
+     "id": "u1-ew074",
+     "k": "blank",
+     "q": "___ house is in Xela. (de los abuelos)",
+     "a": [
+      "Their"
+     ],
+     "why": "my grandparents → their."
+    },
+    {
+     "id": "u1-ew075",
+     "k": "blank",
+     "q": "This is my mom. ___ job is very interesting.",
+     "a": [
+      "Her"
+     ],
+     "why": "my mom → her."
+    },
+    {
+     "id": "u1-ew076",
+     "k": "blank",
+     "q": "My dad loves ___ car.",
+     "a": [
+      "his"
+     ],
+     "why": "my dad → his."
+    },
+    {
+     "id": "u1-ew077",
+     "k": "blank",
+     "q": "We have a dog, too. ___ name is Toby.",
+     "a": [
+      "Its"
+     ],
+     "why": "un perro → its."
+    },
+    {
+     "id": "u1-ew078",
+     "k": "blank",
+     "q": "What about you? What's ___ family like?",
+     "a": [
+      "your"
+     ],
+     "why": "you → your."
+    }
+   ]
+  },
+  {
+   "title": "3 · Pronunciation: las palabras con acento",
+   "note": "En la plataforma subrayas las palabras con acento. Aquí escucha y elige las palabras que llevan acento. Después repite. Tu nota en la plataforma: 15% / -.",
+   "items": [
+    {
+     "id": "u1-ew079",
+     "k": "mc",
+     "say": "Is the phone in his bag?",
+     "q": "Is the phone in his bag?",
+     "o": [
+      "phone · bag",
+      "is · the",
+      "in · his"
+     ],
+     "a": "phone · bag",
+     "why": "Los sustantivos llevan acento."
+    },
+    {
+     "id": "u1-ew080",
+     "k": "mc",
+     "say": "These are your keys.",
+     "q": "These are your keys.",
+     "o": [
+      "these · keys",
+      "are · your",
+      "your · are"
+     ],
+     "a": "these · keys",
+     "why": "these y keys."
+    },
+    {
+     "id": "u1-ew081",
+     "k": "mc",
+     "say": "My wallet is on the table.",
+     "q": "My wallet is on the table.",
+     "o": [
+      "wallet · table",
+      "my · is",
+      "on · the"
+     ],
+     "a": "wallet · table",
+     "why": "Los sustantivos."
+    },
+    {
+     "id": "u1-ew082",
+     "k": "mc",
+     "say": "Is that her umbrella?",
+     "q": "Is that her umbrella?",
+     "o": [
+      "that · umbrella",
+      "is · her",
+      "her · is"
+     ],
+     "a": "that · umbrella",
+     "why": "that y umbrella."
+    },
+    {
+     "id": "u1-ew083",
+     "k": "mc",
+     "say": "Their car is new.",
+     "q": "Their car is new.",
+     "o": [
+      "car · new",
+      "their · is",
+      "is · their"
+     ],
+     "a": "car · new",
+     "why": "Sustantivo y adjetivo."
+    },
+    {
+     "id": "u1-ew084",
+     "k": "mc",
+     "say": "Where are my glasses?",
+     "q": "Where are my glasses?",
+     "o": [
+      "where · glasses",
+      "are · my",
+      "my · are"
+     ],
+     "a": "where · glasses",
+     "why": "where y glasses."
+    }
+   ]
+  },
+  {
+   "title": "4 · Vocabulary: ¿qué objeto es?",
+   "note": "Como en la plataforma: une cada definición con el objeto. Tu nota en la plataforma: 100% / 100%.",
+   "items": [
+    {
+     "id": "u1-ew085",
+     "k": "match",
+     "pairs": [
+      [
+       "You use these to see better.",
+       "glasses"
+      ],
+      [
+       "You use this to open a door.",
+       "key"
+      ],
+      [
+       "You put your money and cards in this.",
+       "wallet"
+      ]
+     ],
+     "why": "glasses, key, wallet."
+    },
+    {
+     "id": "u1-ew086",
+     "k": "match",
+     "pairs": [
+      [
+       "You use this when it rains.",
+       "umbrella"
+      ],
+      [
+       "You look at this to know the time.",
+       "watch"
+      ],
+      [
+       "You put this on a letter.",
+       "stamp"
+      ]
+     ],
+     "why": "umbrella, watch, stamp."
+    }
+   ]
+  },
+  {
+   "title": "5 · Vocabulary: completa las palabras",
+   "note": "Como en la plataforma: ya tienes el principio; escribe el resto. Tu nota en la plataforma: 100% / 100%.",
+   "items": [
+    {
+     "id": "u1-ew087",
+     "k": "blank",
+     "q": "I have a ph___ of my grandparents on my desk.",
+     "a": [
+      "oto",
+      "photo"
+     ],
+     "show": "photo",
+     "why": "photo = foto."
+    },
+    {
+     "id": "u1-ew088",
+     "k": "blank",
+     "q": "I need a st___ for this letter.",
+     "a": [
+      "amp",
+      "stamp"
+     ],
+     "show": "stamp",
+     "why": "stamp = estampilla."
+    },
+    {
+     "id": "u1-ew089",
+     "k": "blank",
+     "q": "It's dark. Where's my fl___?",
+     "a": [
+      "ashlight",
+      "flashlight"
+     ],
+     "show": "flashlight",
+     "why": "flashlight = linterna."
+    },
+    {
+     "id": "u1-ew090",
+     "k": "blank",
+     "q": "My name and photo are on my id___ card.",
+     "a": [
+      "entity",
+      "identity"
+     ],
+     "show": "identity",
+     "why": "identity card."
+    },
+    {
+     "id": "u1-ew091",
+     "k": "blank",
+     "q": "Don't eat c___ before dinner!",
+     "a": [
+      "andy",
+      "candy"
+     ],
+     "show": "candy",
+     "why": "candy = dulces."
+    },
+    {
+     "id": "u1-ew092",
+     "k": "blank",
+     "q": "I can't see the board without my gl___.",
+     "a": [
+      "asses",
+      "glasses"
+     ],
+     "show": "glasses",
+     "why": "glasses = lentes."
+    },
+    {
+     "id": "u1-ew093",
+     "k": "blank",
+     "q": "It's cold. Where are my gl___?",
+     "a": [
+      "oves",
+      "gloves"
+     ],
+     "show": "gloves",
+     "why": "gloves = guantes."
+    },
+    {
+     "id": "u1-ew094",
+     "k": "blank",
+     "q": "Look at your hair in the m___.",
+     "a": [
+      "irror",
+      "mirror"
+     ],
+     "show": "mirror",
+     "why": "mirror = espejo."
+    }
+   ]
+  }
+ ]
 });
 
 /* ---------- Como en tu eWorkbook: 1D ---------- */
 U.pages.push({
-  id: 'u1-wb-1d', lesson: 'eWorkbook', skill: '1D · WB p.125', title: 'Como en tu eWorkbook: 1D',
-  html: `<p class="lead">WB 1D (p.125) es todo de escucha: una recepcionista pide datos personales y tú escribes nombres, correos, teléfonos y direcciones. En la plataforma: 0%, 50% y 57% en las primeras partes. Aquí practicas lo mismo con audio. Usa <b>Más lento</b> las veces que quieras.</p>
-<div class="note rev"><div class="nt">Repaso · 1D</div><p>first name = nombre · last name = apellido · e-mail address = correo · cell phone number = celular · address = dirección · zip code = código postal. En los correos, <b>@</b> se dice <i>at</i> y <b>.</b> se dice <i>dot</i>.</p></div>
-<div data-sets></div>`,
-  sets: [
-    { title: 'A. Escucha y escribe', note: 'Como WB 1D, ejercicios 2 y 4.', items: [
-      { id: 'u1-w53', k: 'listen', instr: 'Escucha y escribe el apellido.', say: 'My last name is Ortiz. O, R, T, I, Z.', a: ['Ortiz'], why: 'O-R-T-I-Z: Ortiz.' },
-      { id: 'u1-w54', k: 'listen', instr: 'Escucha y escribe el nombre.', say: 'My first name is Helena. H, E, L, E, N, A.', a: ['Helena'], why: 'H-E-L-E-N-A: Helena.' },
-      { id: 'u1-w55', k: 'listen', instr: 'Escucha y escribe el correo electrónico.', say: 'My e-mail address is sofia dot ramos at mail dot com.', a: ['sofia.ramos@mail.com'], why: 'dot = punto, at = @: sofia.ramos@mail.com.' },
-      { id: 'u1-w56', k: 'listen', instr: 'Escucha y escribe el número de celular (solo números).', say: 'My cell phone number is five five two, three oh four, eight one six one.', a: ['5523048161', '552 304 8161', '552-304-8161'], show: '552-304-8161', why: 'oh = cero cuando dices los números uno por uno.' },
-      { id: 'u1-w57', k: 'listen', instr: 'Escucha y escribe el código postal.', say: 'My zip code is oh one oh one oh.', a: ['01010'], why: 'oh one oh one oh = 01010.' },
-      { id: 'u1-w58', k: 'listen', instr: 'Escucha y escribe la dirección (número y calle).', say: 'My address is twenty-seven Main Street.', a: ['27 Main Street', '27 Main St'], show: '27 Main Street', why: 'twenty-seven Main Street = 27 Main Street.' }
-    ]},
-    { title: 'B. Pedir aclaración', note: 'Como WB 1D, ejercicios 3 y 5.', items: [
-      { id: 'u1-w59', k: 'mc', instr: 'No entendiste el apellido. Dices…', o: ['Sorry, could you say that again, please?', 'What?', 'No.'], a: 'Sorry, could you say that again, please?', why: 'Así se pide aclaración con cortesía.' },
-      { id: 'u1-w60', k: 'mc', instr: 'No sabes cómo se escribe un nombre. Dices…', o: ['How do you spell that, please?', 'Spell!', 'What is spell?'], a: 'How do you spell that, please?', why: 'Para que te lo deletreen.' },
-      { id: 'u1-w61', k: 'mc', q: '"What\'s your zip code?" pregunta por…', o: ['tu código postal', 'tu teléfono', 'tu correo'], a: 'tu código postal', why: 'zip code = código postal.' },
-      { id: 'u1-w62', k: 'mc', q: '"What\'s your last name?" pregunta por…', o: ['tu apellido', 'tu nombre', 'tu dirección'], a: 'tu apellido', why: 'last name = apellido.' }
-    ]}
-  ]
+ "id": "u1-ewb-1d",
+ "lesson": "eWorkbook",
+ "skill": "1D · Skills",
+ "title": "Como en tu eWorkbook: 1D",
+ "html": "<p class=\"lead\">Ana quiere inscribirse en una escuela de inglés. La recepcionista le pide sus datos.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Speaking: ¿dónde está Ana?",
+   "note": "Como en la plataforma: escucha la conversación y elige la oración correcta. Tu nota en la plataforma: 100% / 0%.",
+   "audio": {
+    "label": "At Lago English School",
+    "say": [
+     "Good morning. Welcome to Lago English School. Can I help you?",
+     "Yes, I'd like to take an English class, please.",
+     "Sure. What's your first name?",
+     "Ana.",
+     "And what's your last name?",
+     "Ixcot. I, X, C, O, T.",
+     "Sorry, can you say that again, please?",
+     "Yes. I, X, C, O, T.",
+     "Thank you. Do you have an e-mail address?",
+     "Yes, it's ana dot ixcot at mail dot com.",
+     "And what's your phone number?",
+     "It's five, five, two, one, three, eight, four, seven.",
+     "What's your address?",
+     "It's twenty-seven Rosas Street.",
+     "How do you spell Rosas?",
+     "R, O, S, A, S.",
+     "And what's your zip code?",
+     "It's zero, one, zero, one, zero.",
+     "Thank you, Ana. Welcome to Lago English School!"
+    ]
+   },
+   "items": [
+    {
+     "id": "u1-ew095",
+     "k": "mc",
+     "q": "Which sentence is correct?",
+     "o": [
+      "Ana is at a school.",
+      "Ana is at a hotel.",
+      "Ana is on the phone."
+     ],
+     "a": "Ana is at a school.",
+     "why": "\"Welcome to Lago English School.\""
+    }
+   ]
+  },
+  {
+   "title": "2 · Speaking: las preguntas",
+   "note": "Como en la plataforma: escucha otra vez y completa las preguntas. Tu nota en la plataforma: 17% / 50%.",
+   "items": [
+    {
+     "id": "u1-ew096",
+     "k": "blank",
+     "q": "What's your f___ name?",
+     "a": [
+      "irst",
+      "first"
+     ],
+     "show": "first",
+     "why": "first name = nombre."
+    },
+    {
+     "id": "u1-ew097",
+     "k": "blank",
+     "q": "And what's your l___ name?",
+     "a": [
+      "ast",
+      "last"
+     ],
+     "show": "last",
+     "why": "last name = apellido."
+    },
+    {
+     "id": "u1-ew098",
+     "k": "blank",
+     "q": "Do you have an e-m___ address?",
+     "a": [
+      "ail",
+      "mail"
+     ],
+     "show": "mail",
+     "why": "e-mail address."
+    },
+    {
+     "id": "u1-ew099",
+     "k": "blank",
+     "q": "What's your ph___ number?",
+     "a": [
+      "one",
+      "phone"
+     ],
+     "show": "phone",
+     "why": "phone number."
+    },
+    {
+     "id": "u1-ew100",
+     "k": "blank",
+     "q": "What's your a___?",
+     "a": [
+      "ddress",
+      "address"
+     ],
+     "show": "address",
+     "why": "address = dirección."
+    },
+    {
+     "id": "u1-ew101",
+     "k": "blank",
+     "q": "And what's your z___ code?",
+     "a": [
+      "ip",
+      "zip"
+     ],
+     "show": "zip",
+     "why": "zip code = código postal."
+    }
+   ]
+  },
+  {
+   "title": "3 · Speaking: el formulario",
+   "note": "Como en la plataforma: escucha otra vez y completa el formulario de Ana. Tu nota en la plataforma: 57% / -.",
+   "items": [
+    {
+     "id": "u1-ew102",
+     "k": "blank",
+     "q": "First name: ___",
+     "a": [
+      "Ana"
+     ],
+     "why": "Ana."
+    },
+    {
+     "id": "u1-ew103",
+     "k": "blank",
+     "q": "Last name: ___",
+     "a": [
+      "Ixcot"
+     ],
+     "why": "I-X-C-O-T."
+    },
+    {
+     "id": "u1-ew104",
+     "k": "blank",
+     "q": "E-mail: ___@mail.com",
+     "a": [
+      "ana.ixcot",
+      "anaixcot"
+     ],
+     "show": "ana.ixcot",
+     "why": "ana dot ixcot."
+    },
+    {
+     "id": "u1-ew105",
+     "k": "blank",
+     "q": "Phone number: ___",
+     "a": [
+      "5521-3847",
+      "55213847",
+      "5521 3847"
+     ],
+     "show": "5521-3847",
+     "why": "five, five, two, one, three, eight, four, seven."
+    },
+    {
+     "id": "u1-ew106",
+     "k": "blank",
+     "q": "Address: ___ Rosas Street",
+     "a": [
+      "27",
+      "twenty-seven"
+     ],
+     "show": "27",
+     "why": "twenty-seven."
+    },
+    {
+     "id": "u1-ew107",
+     "k": "blank",
+     "q": "Zip code: ___",
+     "a": [
+      "01010"
+     ],
+     "why": "zero, one, zero, one, zero."
+    }
+   ]
+  },
+  {
+   "title": "4 · Speaking: ¿pide aclaración?",
+   "note": "Como en la plataforma: ¿la recepcionista pide aclaración en cada dato? Escucha otra vez. Tu nota en la plataforma: 86% / -.",
+   "items": [
+    {
+     "id": "u1-ew108",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "first name",
+     "o": [
+      "She asks Ana to repeat.",
+      "She asks \"How do you spell that?\"",
+      "She doesn't ask."
+     ],
+     "a": "She doesn't ask.",
+     "why": "Solo dice \"Ana\" y sigue."
+    },
+    {
+     "id": "u1-ew109",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "last name",
+     "o": [
+      "She asks Ana to repeat.",
+      "She asks \"How do you spell that?\"",
+      "She doesn't ask."
+     ],
+     "a": "She asks Ana to repeat.",
+     "why": "\"Sorry, can you say that again, please?\""
+    },
+    {
+     "id": "u1-ew110",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "e-mail address",
+     "o": [
+      "She asks Ana to repeat.",
+      "She asks \"How do you spell that?\"",
+      "She doesn't ask."
+     ],
+     "a": "She doesn't ask.",
+     "why": "No pide aclaración."
+    },
+    {
+     "id": "u1-ew111",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "phone number",
+     "o": [
+      "She asks Ana to repeat.",
+      "She asks \"How do you spell that?\"",
+      "She doesn't ask."
+     ],
+     "a": "She doesn't ask.",
+     "why": "No pide aclaración."
+    },
+    {
+     "id": "u1-ew112",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "address",
+     "o": [
+      "She asks Ana to repeat.",
+      "She asks \"How do you spell that?\"",
+      "She doesn't ask."
+     ],
+     "a": "She asks \"How do you spell that?\"",
+     "why": "\"How do you spell Rosas?\""
+    },
+    {
+     "id": "u1-ew113",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "zip code",
+     "o": [
+      "She asks Ana to repeat.",
+      "She asks \"How do you spell that?\"",
+      "She doesn't ask."
+     ],
+     "a": "She doesn't ask.",
+     "why": "No pide aclaración."
+    }
+   ]
+  },
+  {
+   "title": "5 · Speaking: corrige el formulario",
+   "note": "Como en la plataforma: escucha a Marta y elige el dato correcto. Tu nota en la plataforma: 83% / -.",
+   "audio": {
+    "label": "Marta",
+    "say": [
+     "Hi. My name's Marta Pérez. M, A, R, T, A.",
+     "My phone number is four, four, one, zero, two, two, nine, seven.",
+     "And my address is fifteen Pine Street."
+    ]
+   },
+   "items": [
+    {
+     "id": "u1-ew114",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "First name:",
+     "o": [
+      "Marta",
+      "Maria"
+     ],
+     "a": "Marta",
+     "why": "\"My name's Marta.\""
+    },
+    {
+     "id": "u1-ew115",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Phone number:",
+     "o": [
+      "4410-2279",
+      "4410-2297"
+     ],
+     "a": "4410-2297",
+     "why": "\"…two, two, nine, seven.\""
+    },
+    {
+     "id": "u1-ew116",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Address: 15 Pine ___",
+     "o": [
+      "Street",
+      "Road"
+     ],
+     "a": "Street",
+     "why": "\"Pine Street\"."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 1 ---------- */
+U.pages.push({
+ "id": "u1-ewb-rev",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 1",
+ "title": "Como en tu eWorkbook: Review 1",
+ "html": "<p class=\"lead\">Un podcast visita una calle muy internacional. Las dos actividades usan el mismo audio.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Listening: ¿verdadero o falso?",
+   "note": "Como en la plataforma: escucha y elige True o False. Tu nota en la plataforma: 88% / 88%.",
+   "audio": {
+    "label": "Podcast: Avenida Las Flores",
+    "say": [
+     "Welcome to City Walk. Today we're on Avenida Las Flores. It's a very international street.",
+     "This is Kenji. He's Japanese. His store sells tea. It has one hundred and twenty kinds of tea!",
+     "Next is Mrs. Olsen. She's from Sweden, and she's a baker. She has two bakeries on this street.",
+     "Carlos is Mexican. He's a cook, and he has a small restaurant with twelve tables. His wife is from Colombia.",
+     "Amira is Egyptian. She sells phones. She has three children.",
+     "People from forty different countries live in this neighborhood."
+    ]
+   },
+   "items": [
+    {
+     "id": "u1-ew117",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Avenida Las Flores is an international street.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "\"a very international street\"."
+    },
+    {
+     "id": "u1-ew118",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Kenji is Chinese.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "Es japonés."
+    },
+    {
+     "id": "u1-ew119",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Kenji's store sells tea.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "\"His store sells tea.\""
+    },
+    {
+     "id": "u1-ew120",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Mrs. Olsen is from Sweden.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "\"She's from Sweden.\""
+    },
+    {
+     "id": "u1-ew121",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Mrs. Olsen is a cook.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "Es panadera (baker)."
+    },
+    {
+     "id": "u1-ew122",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Carlos's wife is Mexican.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "Es de Colombia."
+    },
+    {
+     "id": "u1-ew123",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Amira sells phones.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "\"She sells phones.\""
+    },
+    {
+     "id": "u1-ew124",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Amira has two children.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "Tiene tres."
+    }
+   ]
+  },
+  {
+   "title": "2 · Listening: los números",
+   "note": "Como en la plataforma: escucha otra vez y completa con los números del cuadro. Sobran tres. Tu nota en la plataforma: 100% / 80%.",
+   "bank": [
+    "2",
+    "3",
+    "4",
+    "12",
+    "14",
+    "30",
+    "40",
+    "120"
+   ],
+   "items": [
+    {
+     "id": "u1-ew125",
+     "k": "drop",
+     "q": "Kenji's store has ___ kinds of tea.",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "12",
+      "14",
+      "30",
+      "40",
+      "120"
+     ],
+     "a": "120",
+     "why": "one hundred and twenty."
+    },
+    {
+     "id": "u1-ew126",
+     "k": "drop",
+     "q": "Mrs. Olsen has ___ bakeries.",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "12",
+      "14",
+      "30",
+      "40",
+      "120"
+     ],
+     "a": "2",
+     "why": "two."
+    },
+    {
+     "id": "u1-ew127",
+     "k": "drop",
+     "q": "Carlos's restaurant has ___ tables.",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "12",
+      "14",
+      "30",
+      "40",
+      "120"
+     ],
+     "a": "12",
+     "why": "twelve."
+    },
+    {
+     "id": "u1-ew128",
+     "k": "drop",
+     "q": "Amira has ___ children.",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "12",
+      "14",
+      "30",
+      "40",
+      "120"
+     ],
+     "a": "3",
+     "why": "three."
+    },
+    {
+     "id": "u1-ew129",
+     "k": "drop",
+     "q": "People from ___ countries live in the neighborhood.",
+     "o": [
+      "2",
+      "3",
+      "4",
+      "12",
+      "14",
+      "30",
+      "40",
+      "120"
+     ],
+     "a": "40",
+     "why": "forty."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 1 (lectura) ---------- */
+U.pages.push({
+ "id": "u1-ewb-rev-r",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 1",
+ "title": "Como en tu eWorkbook: Review 1 (lectura)",
+ "html": "<p class=\"lead\">Lucía escribe en un blog sobre su clase de inglés.</p>\n<div class=\"reading paras\">\n  <div class=\"rtitle\">Our international classroom</div>\n  <p><span class=\"en\" data-n=\"1\">My name's Lucía. I'm from Guatemala, but I'm a student in Toronto, Canada, now. My English class is very international.</span><span class=\"en\" data-n=\"2\">My teacher, Mr. Brown, is Canadian. My best friend in the class is Hana. She's from Japan. Her bag is always full of candy!</span><span class=\"en\" data-n=\"3\">Diego is from Mexico, and Ana and Pedro are Brazilian. They're brother and sister. We're all very different, but we're good friends.</span><span class=\"en\" data-n=\"4\">Our classroom is small, but it's very friendly. On my desk, there's a photo of my family and my dictionary.</span></p>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Reading: las nacionalidades",
+   "note": "Como en la plataforma: escribe la nacionalidad de cada persona. Tu nota en la plataforma: 0% / 0%.",
+   "items": [
+    {
+     "id": "u1-ew130",
+     "k": "blank",
+     "q": "Lucía is ___.",
+     "a": [
+      "Guatemalan"
+     ],
+     "why": "Guatemala → Guatemalan."
+    },
+    {
+     "id": "u1-ew131",
+     "k": "blank",
+     "q": "Mr. Brown is ___.",
+     "a": [
+      "Canadian"
+     ],
+     "why": "\"is Canadian\"."
+    },
+    {
+     "id": "u1-ew132",
+     "k": "blank",
+     "q": "Hana is ___.",
+     "a": [
+      "Japanese"
+     ],
+     "why": "Japan → Japanese."
+    },
+    {
+     "id": "u1-ew133",
+     "k": "blank",
+     "q": "Diego is ___.",
+     "a": [
+      "Mexican"
+     ],
+     "why": "Mexico → Mexican."
+    },
+    {
+     "id": "u1-ew134",
+     "k": "blank",
+     "q": "Ana and Pedro are ___.",
+     "a": [
+      "Brazilian"
+     ],
+     "why": "\"are Brazilian\"."
+    }
+   ]
+  },
+  {
+   "title": "2 · Reading: países y objetos",
+   "note": "En la plataforma marcas los países y los objetos en el blog. Aquí elige los que aparecen. Tu nota en la plataforma: 80% / 80%.",
+   "items": [
+    {
+     "id": "u1-ew135",
+     "k": "check",
+     "q": "Which countries are in the blog?",
+     "o": [
+      "Guatemala",
+      "Canada",
+      "Japan",
+      "Spain",
+      "Mexico"
+     ],
+     "a": [
+      "Guatemala",
+      "Canada",
+      "Japan",
+      "Mexico"
+     ],
+     "why": "Toronto es una ciudad; Spain no aparece."
+    },
+    {
+     "id": "u1-ew136",
+     "k": "check",
+     "q": "Which personal objects are in the blog?",
+     "o": [
+      "bag",
+      "candy",
+      "umbrella",
+      "photo",
+      "keys"
+     ],
+     "a": [
+      "bag",
+      "candy",
+      "photo"
+     ],
+     "why": "Párrafos 2 y 4."
+    }
+   ]
+  },
+  {
+   "title": "3 · Reading: ¿verdadero, falso o no lo dice?",
+   "note": "Como en la plataforma: lee otra vez y elige. Tu nota en la plataforma: 30% / -.",
+   "items": [
+    {
+     "id": "u1-ew137",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Lucía lives in Guatemala now.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "False",
+     "why": "Vive en Toronto ahora."
+    },
+    {
+     "id": "u1-ew138",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Mr. Brown is from Canada.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "True",
+     "why": "\"is Canadian\"."
+    },
+    {
+     "id": "u1-ew139",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Hana is Lucía's best friend.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "True",
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u1-ew140",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Diego is twenty.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "Doesn't say",
+     "why": "No dice su edad."
+    },
+    {
+     "id": "u1-ew141",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Ana and Pedro are brother and sister.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "True",
+     "why": "Párrafo 3."
+    },
+    {
+     "id": "u1-ew142",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The classroom is very big.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "False",
+     "why": "\"Our classroom is small\"."
+    }
+   ]
+  }
+ ]
 });
 
 /* ---------- Ejercicios del libro ---------- */

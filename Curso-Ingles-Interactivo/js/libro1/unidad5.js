@@ -562,101 +562,1702 @@ U.pages.push({
 
 /* ---------- Como en tu eWorkbook: 5A ---------- */
 U.pages.push({
-  id: 'u5-wb-5a', lesson: 'eWorkbook', skill: '5A · WB p.146', title: 'Como en tu eWorkbook: 5A',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de tu eWorkbook (Workbook p.146). En la plataforma sacaste 75% al elegir el tiempo, 0% al completar la conversación y 50% en la ropa.</p>
-<div class="note rev"><div class="nt">Recuerda (5A)</div><p>Presente simple para lo normal o permanente; presente continuo para lo de ahora o temporal. Los verbos de estado (<i>have, like, want, know…</i>) no van con -ing.</p></div>
-<div data-sets></div>`,
-  sets: [
-    { title: 'A. ¿Simple o continuo?', note: 'Como WB 5A, ejercicio 1. En la plataforma: 75%.', items: [
-      { id: 'u5-w01', k: 'mc', q: "Kenji is Japanese. He ___ from Japan.", o: ['is coming', 'comes'], a: 'comes', why: 'Un hecho permanente: comes.' },
-      { id: 'u5-w02', k: 'mc', q: 'I ___ a big breakfast every morning.', o: ["'m having", 'have'], a: 'have', why: 'every morning = rutina: presente simple.' },
-      { id: 'u5-w03', k: 'mc', q: '"Where\'s Luis?" "There he is. He ___ a red jacket."', o: ["'s wearing", 'wears'], a: "'s wearing", why: 'Lo que lleva ahora: presente continuo.' },
-      { id: 'u5-w04', k: 'mc', q: '___ TV right now?', o: ['Do you watch', 'Are you watching'], a: 'Are you watching', why: 'right now: presente continuo.' },
-      { id: 'u5-w05', k: 'mc', q: '"We ___ our grandparents very often."', o: ["aren't visiting", "don't visit"], a: "don't visit", why: 'very often = frecuencia: presente simple.' }
-    ]},
-    { title: 'B. Completa la conversación', note: 'Como WB 5A, ejercicio 2. En la plataforma: 0%.', items: [
-      { id: 'u5-w06', k: 'blank', q: '"___ (you / have) a good time?" "Yes, it\'s a great party!"', a: ['Are you having'], why: 'Ahora, en la fiesta: Are you having…?' },
-      { id: 'u5-w07', k: 'blank', q: '"Where ___ (you / come) from?" "From Guatemala."', a: ['do you come'], why: 'Origen = hecho: Where do you come from?' },
-      { id: 'u5-w08', k: 'blank', q: 'I ___ (study) in Chicago this summer.', a: ["'m studying", 'am studying'], why: 'this summer = temporal: presente continuo.' },
-      { id: 'u5-w09', k: 'blank', q: "I'm from Boston, but I ___ (not live) there right now.", a: ["'m not living", 'am not living'], why: 'right now: presente continuo negativo.' },
-      { id: 'u5-w10', k: 'blank', q: "My parents ___ (fix) cars. That's their job.", a: ['fix'], why: 'Su trabajo = hecho: presente simple.' },
-      { id: 'u5-w11', k: 'blank', q: 'My mom ___ (not have) a job right now.', a: ["doesn't have", 'does not have'], why: 'have (tener) es verbo de estado: no va con -ing, aunque diga right now.' },
-      { id: 'u5-w12', k: 'blank', q: 'She ___ (enjoy) working with the family.', a: ['enjoys'], why: 'Un gusto = hecho: enjoys.' }
-    ]},
-    { title: 'C. La ropa', note: 'Como WB 5A, ejercicio 3. En la plataforma: 50%.', items: [
-      { id: 'u5-w13', k: 'mc', q: "You wear these on your hands when it's cold.", o: ['gloves', 'socks', 'boots'], a: 'gloves', why: 'gloves = guantes.' },
-      { id: 'u5-w14', k: 'mc', q: 'You wear this around your neck in winter.', o: ['scarf', 'belt', 'tie'], a: 'scarf', why: 'scarf = bufanda.' },
-      { id: 'u5-w15', k: 'mc', q: 'Men often wear this with a suit.', o: ['tie', 'skirt', 'sandals'], a: 'tie', why: 'tie = corbata.' },
-      { id: 'u5-w16', k: 'mc', q: 'You wear these on your feet at the beach.', o: ['sandals', 'boots', 'gloves'], a: 'sandals', why: 'sandals = sandalias.' },
-      { id: 'u5-w17', k: 'mc', q: 'This keeps your pants up.', o: ['belt', 'hat', 'scarf'], a: 'belt', why: 'belt = cinturón.' }
-    ]},
-    { title: 'D. Ordinales', note: 'Como WB 5A, ejercicio 4. En la plataforma: sin hacer.', items: [
-      { id: 'u5-w18', k: 'write', instr: 'Escribe el ordinal en palabras:', q: '3rd', a: ['third'], why: '3rd = third.' },
-      { id: 'u5-w19', k: 'write', instr: 'Escribe el ordinal en palabras:', q: '12th', a: ['twelfth'], why: 'twelve → twelfth.' },
-      { id: 'u5-w20', k: 'write', instr: 'Escribe el ordinal en palabras:', q: '21st', a: ['twenty-first', 'twenty first'], why: 'twenty-first: solo cambia el último.' },
-      { id: 'u5-w21', k: 'write', instr: 'Escribe el ordinal en palabras:', q: '40th', a: ['fortieth'], why: 'forty → fortieth.' }
-    ]}
-  ]
+ "id": "u5-ewb-5a",
+ "lesson": "eWorkbook",
+ "skill": "5A · Language",
+ "title": "Como en tu eWorkbook: 5A",
+ "html": "<p class=\"lead\">Las mismas actividades de tu plataforma (<i>Level 1 eWorkbook</i>, Unit 5), en el mismo orden y con el mismo tipo de respuesta, pero con oraciones nuevas. Cada actividad que ya hiciste dice tu nota (primer intento / último).</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: ¿simple o continuo?",
+   "note": "Como en la plataforma: elige la forma correcta. Tu nota en la plataforma: 75% / -.",
+   "items": [
+    {
+     "id": "u5-ew001",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Carla is Mexican. She ___ Mexico.",
+     "o": [
+      "comes from",
+      "is coming from"
+     ],
+     "a": "comes from",
+     "why": "Un dato fijo: presente simple."
+    },
+    {
+     "id": "u5-ew002",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "My uncle ___ in a bank. He loves his job.",
+     "o": [
+      "is working",
+      "works"
+     ],
+     "a": "works",
+     "why": "Rutina: presente simple."
+    },
+    {
+     "id": "u5-ew003",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Shh! The baby ___.",
+     "o": [
+      "is sleeping",
+      "sleeps"
+     ],
+     "a": "is sleeping",
+     "why": "Ahora mismo: continuo."
+    },
+    {
+     "id": "u5-ew004",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "I ___ this song. It's great!",
+     "o": [
+      "am liking",
+      "like"
+     ],
+     "a": "like",
+     "why": "like es de estado: no va en continuo."
+    },
+    {
+     "id": "u5-ew005",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Today Ana ___ a dress. She usually wears jeans.",
+     "o": [
+      "is wearing",
+      "wears"
+     ],
+     "a": "is wearing",
+     "why": "Hoy: continuo."
+    },
+    {
+     "id": "u5-ew006",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "We ___ to the beach every summer.",
+     "o": [
+      "are going",
+      "go"
+     ],
+     "a": "go",
+     "why": "Costumbre: presente simple."
+    },
+    {
+     "id": "u5-ew007",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "\"What are you doing?\" \"I ___ my homework.\"",
+     "o": [
+      "'m doing",
+      "do"
+     ],
+     "a": "'m doing",
+     "why": "Ahora: continuo."
+    },
+    {
+     "id": "u5-ew008",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Do you ___ the answer?",
+     "o": [
+      "know",
+      "knowing"
+     ],
+     "a": "know",
+     "why": "know es de estado."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: en la fiesta",
+   "note": "Como en la plataforma: completa con el presente simple o continuo del verbo entre paréntesis. Tu nota en la plataforma: 0% / -.",
+   "items": [
+    {
+     "id": "u5-ew009",
+     "k": "blank",
+     "q": "Hi! I'm Andy. ___ (you / have) a good time?",
+     "a": [
+      "Are you having"
+     ],
+     "why": "Ahora mismo, en la fiesta: continuo."
+    },
+    {
+     "id": "u5-ew010",
+     "k": "blank",
+     "q": "Hi! Where ___ (you / come from)?",
+     "a": [
+      "do you come from"
+     ],
+     "why": "Dato fijo: simple."
+    },
+    {
+     "id": "u5-ew011",
+     "k": "blank",
+     "q": "I ___ (come) from Antigua.",
+     "a": [
+      "come"
+     ],
+     "why": "Dato fijo."
+    },
+    {
+     "id": "u5-ew012",
+     "k": "blank",
+     "q": "What ___ (you / do)? Are you a student?",
+     "a": [
+      "do you do"
+     ],
+     "why": "¿A qué te dedicas? simple."
+    },
+    {
+     "id": "u5-ew013",
+     "k": "blank",
+     "q": "Yes, I ___ (study) tourism.",
+     "a": [
+      "study"
+     ],
+     "why": "Rutina."
+    },
+    {
+     "id": "u5-ew014",
+     "k": "blank",
+     "q": "Look at Pedro! He ___ (dance) with Ana.",
+     "a": [
+      "is dancing",
+      "'s dancing"
+     ],
+     "show": "is dancing",
+     "why": "Ahora: continuo."
+    },
+    {
+     "id": "u5-ew015",
+     "k": "blank",
+     "q": "He ___ (not / usually / dance). He's very shy.",
+     "a": [
+      "doesn't usually dance",
+      "does not usually dance"
+     ],
+     "show": "doesn't usually dance",
+     "why": "Costumbre: simple."
+    },
+    {
+     "id": "u5-ew016",
+     "k": "blank",
+     "q": "I ___ (love) this music!",
+     "a": [
+      "love"
+     ],
+     "why": "love: estado."
+    },
+    {
+     "id": "u5-ew017",
+     "k": "blank",
+     "q": "My sister ___ (wear) my new shoes tonight!",
+     "a": [
+      "is wearing",
+      "'s wearing"
+     ],
+     "show": "is wearing",
+     "why": "Esta noche: continuo."
+    },
+    {
+     "id": "u5-ew018",
+     "k": "blank",
+     "q": "She always ___ (take) my things!",
+     "a": [
+      "takes"
+     ],
+     "why": "always: simple."
+    }
+   ]
+  },
+  {
+   "title": "3 · Pronunciation: las fechas",
+   "note": "En la plataforma subrayas las palabras con acento en las fechas. Aquí escucha y elige la fecha que oyes. Después repite. Tu nota en la plataforma: 50% / -.",
+   "items": [
+    {
+     "id": "u5-ew019",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "My birthday is on March third.",
+     "q": "My birthday is on ___.",
+     "o": [
+      "March third",
+      "March thirteenth",
+      "May third"
+     ],
+     "a": "March third",
+     "why": "third = 3rd."
+    },
+    {
+     "id": "u5-ew020",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "The party is on July twenty-first.",
+     "q": "The party is on ___.",
+     "o": [
+      "July twenty-first",
+      "June twenty-first",
+      "July twenty-third"
+     ],
+     "a": "July twenty-first",
+     "why": "21st = twenty-first."
+    },
+    {
+     "id": "u5-ew021",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "School starts on January fifteenth.",
+     "q": "School starts on ___.",
+     "o": [
+      "January fifteenth",
+      "January fifth",
+      "June fifteenth"
+     ],
+     "a": "January fifteenth",
+     "why": "fifteenth = 15th."
+    },
+    {
+     "id": "u5-ew022",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Independence Day is on September fifteenth.",
+     "q": "Independence Day is on ___.",
+     "o": [
+      "September fifteenth",
+      "September fifth",
+      "December fifteenth"
+     ],
+     "a": "September fifteenth",
+     "why": "El 15 de septiembre."
+    }
+   ]
+  },
+  {
+   "title": "4 · Vocabulary: la ropa",
+   "note": "Como en la plataforma: une cada definición con la ropa. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u5-ew023",
+     "k": "match",
+     "pairs": [
+      [
+       "You wear these at the beach. They are short pants.",
+       "shorts"
+      ],
+      [
+       "This keeps your neck warm.",
+       "scarf"
+      ],
+      [
+       "You wear these on your feet before your shoes.",
+       "socks"
+      ]
+     ],
+     "why": "shorts, scarf, socks."
+    },
+    {
+     "id": "u5-ew024",
+     "k": "match",
+     "pairs": [
+      [
+       "Men wear this with a shirt and a suit.",
+       "tie"
+      ],
+      [
+       "You wear this to sleep.",
+       "pajamas"
+      ],
+      [
+       "You wear this over your clothes when it's very cold.",
+       "coat"
+      ]
+     ],
+     "why": "tie, pajamas, coat."
+    },
+    {
+     "id": "u5-ew025",
+     "k": "match",
+     "pairs": [
+      [
+       "You wear these to run or play sports.",
+       "sneakers"
+      ],
+      [
+       "You wear this around your pants.",
+       "belt"
+      ]
+     ],
+     "why": "sneakers, belt."
+    }
+   ]
+  },
+  {
+   "title": "5 · Vocabulary: los ordinales",
+   "note": "Como en la plataforma: escribe el número ordinal en palabras. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u5-ew026",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "2nd",
+     "a": [
+      "second"
+     ],
+     "show": "second.",
+     "why": "second."
+    },
+    {
+     "id": "u5-ew027",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "5th",
+     "a": [
+      "fifth"
+     ],
+     "show": "fifth.",
+     "why": "fifth."
+    },
+    {
+     "id": "u5-ew028",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "1st",
+     "a": [
+      "first"
+     ],
+     "show": "first.",
+     "why": "first."
+    },
+    {
+     "id": "u5-ew029",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "9th",
+     "a": [
+      "ninth"
+     ],
+     "show": "ninth.",
+     "why": "ninth (sin e)."
+    },
+    {
+     "id": "u5-ew030",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "12th",
+     "a": [
+      "twelfth"
+     ],
+     "show": "twelfth.",
+     "why": "twelfth."
+    },
+    {
+     "id": "u5-ew031",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "20th",
+     "a": [
+      "twentieth"
+     ],
+     "show": "twentieth.",
+     "why": "twentieth."
+    },
+    {
+     "id": "u5-ew032",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "3rd",
+     "a": [
+      "third"
+     ],
+     "show": "third.",
+     "why": "third."
+    },
+    {
+     "id": "u5-ew033",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "31st",
+     "a": [
+      "thirty-first",
+      "thirty first"
+     ],
+     "show": "thirty-first.",
+     "why": "thirty-first."
+    },
+    {
+     "id": "u5-ew034",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "8th",
+     "a": [
+      "eighth"
+     ],
+     "show": "eighth.",
+     "why": "eighth."
+    },
+    {
+     "id": "u5-ew035",
+     "k": "write",
+     "instr": "Escríbelo en palabras:",
+     "q": "22nd",
+     "a": [
+      "twenty-second",
+      "twenty second"
+     ],
+     "show": "twenty-second.",
+     "why": "twenty-second."
+    }
+   ]
+  }
+ ]
 });
 
-/* ---------- Como en tu eWorkbook: 5B y 5C ---------- */
+/* ---------- Como en tu eWorkbook: 5B ---------- */
 U.pages.push({
-  id: 'u5-wb-5bc', lesson: 'eWorkbook', skill: '5B y 5C · WB p.147–148', title: 'Como en tu eWorkbook: 5B y 5C',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de WB 5B y 5C (p.147–148): hechos y opiniones, adjetivos, <i>can / can't</i> y pasatiempos. En la plataforma aún no los haces.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. ¿Hecho u opinión?', note: 'Como WB 5B, ejercicio 3.', items: [
-      { id: 'u5-w22', k: 'mc', keepOrder: true, q: 'There are 30 students in my class.', o: ['Hecho', 'Opinión'], a: 'Hecho', why: 'Se puede comprobar.' },
-      { id: 'u5-w23', k: 'mc', keepOrder: true, q: 'I think my uniform is horrible.', o: ['Hecho', 'Opinión'], a: 'Opinión', why: 'I think + horrible.' },
-      { id: 'u5-w24', k: 'mc', keepOrder: true, q: 'My birthday is on March 3rd.', o: ['Hecho', 'Opinión'], a: 'Hecho', why: 'Una fecha es un hecho.' },
-      { id: 'u5-w25', k: 'mc', keepOrder: true, q: 'Shopping for clothes is boring.', o: ['Hecho', 'Opinión'], a: 'Opinión', why: 'boring es lo que piensa una persona.' }
-    ]},
-    { title: 'B. Ordena las letras: adjetivos', note: 'Como WB 5B, ejercicio 2.', items: [
-      { id: 'u5-w26', k: 'write', instr: 'Ordena las letras para formar un adjetivo:', q: 'T A G E R', a: ['great'], why: 'great = genial.' },
-      { id: 'u5-w27', k: 'write', instr: 'Ordena las letras para formar un adjetivo:', q: 'C I N E', a: ['nice'], why: 'nice = bonito, agradable.' },
-      { id: 'u5-w28', k: 'write', instr: 'Ordena las letras para formar un adjetivo:', q: 'B E L R I R O H', a: ['horrible'], why: 'horrible = horrible.' },
-      { id: 'u5-w29', k: 'write', instr: 'Ordena las letras para formar un adjetivo:', q: 'T A S T I N F A C', a: ['fantastic'], why: 'fantastic = fantástico.' }
-    ]},
-    { title: "C. can y can't", note: 'Como WB 5C, ejercicios 1 y 2.', items: [
-      { id: 'u5-w30', k: 'blank', q: '"___ you help me, please?" "Yes, of course!"', a: ['Can'], why: 'Pedir ayuda: Can you…?' },
-      { id: 'u5-w31', k: 'blank', q: '"Can Miguel cook?" "No, he ___."', a: ["can't", 'cannot'], why: "No, he can't." },
-      { id: 'u5-w32', k: 'blank', q: "I ___ (not / swim) very well. I'm learning.", a: ["can't swim", 'cannot swim'], why: "can't + verbo base." },
-      { id: 'u5-w33', k: 'blank', q: '"Can you hear that noise?" "Yes, I ___."', a: ['can'], why: 'Yes, I can.' },
-      { id: 'u5-w34', k: 'mc', q: "You ___ park here. It's for buses only.", o: ["can't", 'can', 'cans'], a: "can't", why: "No está permitido: can't." }
-    ]},
-    { title: 'D. Pasatiempos', note: 'Como WB 5C, ejercicios 3 y 4.', items: [
-      { id: 'u5-w35', k: 'mc', q: 'My grandmother collects ___. She has over 500!', o: ['coins', 'photos', 'the drums'], a: 'coins', why: 'collect coins = coleccionar monedas.' },
-      { id: 'u5-w36', k: 'mc', q: 'He plays ___ drums in a band.', o: ['the', 'a', '(nada)'], a: 'the', why: 'play the + instrumento.' },
-      { id: 'u5-w37', k: 'mc', q: 'She takes really good ___ of animals.', o: ['photos', 'jewelry', 'stamps'], a: 'photos', why: 'take photos = tomar fotos.' },
-      { id: 'u5-w38', k: 'mc', q: 'My friend makes ___ like necklaces and bracelets.', o: ['jewelry', 'coins', 'chess'], a: 'jewelry', why: 'make jewelry = hacer joyas.' }
-    ]}
-  ]
+ "id": "u5-ewb-5b",
+ "lesson": "eWorkbook",
+ "skill": "5B · Skills",
+ "title": "Como en tu eWorkbook: 5B",
+ "html": "<p class=\"lead\">Sofía escribe sobre ropa en su blog. Busca hechos y opiniones.</p>\n<div class=\"reading paras\">\n  <div class=\"rtitle\">Sofía's style blog</div>\n  <p><span class=\"en\" data-n=\"A\">Today I'm wearing my favorite red dress. I think it's beautiful, and it's very comfortable, too.</span><span class=\"en\" data-n=\"B\">These are my new boots. They're from a store in Zone 4. They cost Q300.</span><span class=\"en\" data-n=\"C\">My brother hates shopping, but he loves his old blue jacket. I think it's terrible!</span><span class=\"en\" data-n=\"D\">Look at my grandmother's scarf. It's from Chichicastenango, and it's fantastic.</span><span class=\"en\" data-n=\"E\">It's raining today, so I'm wearing my yellow raincoat. It's a little big, but I love it.</span></p>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Reading: ¿qué párrafo?",
+   "note": "En la plataforma unes párrafos con fotos. Aquí elige el párrafo que habla de cada cosa. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u5-ew036",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "a red dress",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": "A",
+     "why": "Párrafo A."
+    },
+    {
+     "id": "u5-ew037",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "a yellow raincoat",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": "E",
+     "why": "Párrafo E."
+    },
+    {
+     "id": "u5-ew038",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "new boots",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": "B",
+     "why": "Párrafo B."
+    },
+    {
+     "id": "u5-ew039",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "a grandmother's scarf",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": "D",
+     "why": "Párrafo D."
+    },
+    {
+     "id": "u5-ew040",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "an old blue jacket",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "a": "C",
+     "why": "Párrafo C."
+    }
+   ]
+  },
+  {
+   "title": "2 · Reading: los adjetivos",
+   "note": "Como en la plataforma: ordena las letras para escribir el adjetivo. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u5-ew041",
+     "k": "blank",
+     "q": "TIFUBALUE → ___",
+     "a": [
+      "beautiful"
+     ],
+     "why": "beautiful = hermoso."
+    },
+    {
+     "id": "u5-ew042",
+     "k": "blank",
+     "q": "BLEERRIT → ___",
+     "a": [
+      "terrible"
+     ],
+     "why": "terrible."
+    },
+    {
+     "id": "u5-ew043",
+     "k": "blank",
+     "q": "TFANSATIC → ___",
+     "a": [
+      "fantastic"
+     ],
+     "why": "fantastic."
+    },
+    {
+     "id": "u5-ew044",
+     "k": "blank",
+     "q": "BLEFORTCOMA → ___",
+     "a": [
+      "comfortable"
+     ],
+     "why": "comfortable = cómodo."
+    },
+    {
+     "id": "u5-ew045",
+     "k": "blank",
+     "q": "CENI → ___",
+     "a": [
+      "nice"
+     ],
+     "why": "nice = bonito, agradable."
+    },
+    {
+     "id": "u5-ew046",
+     "k": "blank",
+     "q": "LUGY → ___",
+     "a": [
+      "ugly"
+     ],
+     "why": "ugly = feo."
+    }
+   ]
+  },
+  {
+   "title": "3 · Reading: ¿opinión o hecho?",
+   "note": "Como en la plataforma: ¿es una opinión o un hecho? Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u5-ew047",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Shopping for clothes is boring.",
+     "o": [
+      "Opinion",
+      "Fact"
+     ],
+     "a": "Opinion",
+     "why": "boring es una opinión."
+    },
+    {
+     "id": "u5-ew048",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The boots cost Q300.",
+     "o": [
+      "Opinion",
+      "Fact"
+     ],
+     "a": "Fact",
+     "why": "Un precio es un hecho."
+    },
+    {
+     "id": "u5-ew049",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "This dress is beautiful.",
+     "o": [
+      "Opinion",
+      "Fact"
+     ],
+     "a": "Opinion",
+     "why": "beautiful es una opinión."
+    },
+    {
+     "id": "u5-ew050",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The scarf is from Chichicastenango.",
+     "o": [
+      "Opinion",
+      "Fact"
+     ],
+     "a": "Fact",
+     "why": "Un lugar es un hecho."
+    },
+    {
+     "id": "u5-ew051",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "My brother's jacket is terrible.",
+     "o": [
+      "Opinion",
+      "Fact"
+     ],
+     "a": "Opinion",
+     "why": "terrible es una opinión."
+    },
+    {
+     "id": "u5-ew052",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "It's raining today.",
+     "o": [
+      "Opinion",
+      "Fact"
+     ],
+     "a": "Fact",
+     "why": "El clima de hoy es un hecho."
+    }
+   ]
+  }
+ ]
 });
 
-/* ---------- Como en tu eWorkbook: 5D y repaso ---------- */
+/* ---------- Como en tu eWorkbook: 5C ---------- */
 U.pages.push({
-  id: 'u5-wb-5d', lesson: 'eWorkbook', skill: '5D y Review · WB p.149–151', title: 'Como en tu eWorkbook: 5D y repaso',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de WB 5D (p.149) y el repaso de la unidad (WB p.150–151). En el repaso de la plataforma sacaste 33% en la escucha.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. Preguntas en la tienda', note: 'Como WB 5D, ejercicio 2.', items: [
-      { id: 'u5-w39', k: 'blank', q: 'Do you have this shirt ___ blue?', a: ['in'], why: 'Do you have this in + color / talla?' },
-      { id: 'u5-w40', k: 'blank', q: 'Do you ___ scarves?', a: ['sell'], why: 'Do you sell…? = ¿Venden…?' },
-      { id: 'u5-w41', k: 'blank', q: 'What ___ are there?', a: ['colors'], why: 'What colors are there?' },
-      { id: 'u5-w42', k: 'blank', q: 'How ___ is this jacket?', a: ['much'], why: 'How much is…? pregunta el precio.' },
-      { id: 'u5-w43', k: 'blank', q: "Where are the men's ___ rooms, please?", a: ['changing', 'dressing'], why: 'changing rooms o dressing rooms = probadores.' },
-      { id: 'u5-w44', k: 'blank', q: 'Can I ___ with this credit card?', a: ['pay'], why: 'Can I pay with…?' }
-    ]},
-    { title: 'B. Lo que dice el vendedor', note: 'Como WB 5D, ejercicios 4 y 5.', items: [
-      { id: 'u5-w45', k: 'mc', instr: 'Para ofrecer ayuda, el vendedor dice…', o: ['Can I help you?', 'What do you want?', 'Help?'], a: 'Can I help you?', why: 'Can I help you? es la forma amable.' },
-      { id: 'u5-w46', k: 'mc', q: '"Do you have this in a medium?" "Just a minute. I\'ll ___."', o: ['check', 'checking', 'checks'], a: 'check', why: "I'll + verbo base: I'll check." },
-      { id: 'u5-w47', k: 'mc', q: '"Where are the changing rooms?" "I\'ll ___ you where they are."', o: ['show', 'look', 'go'], a: 'show', why: "I'll show you = le muestro." },
-      { id: 'u5-w48', k: 'mc', q: '"Is there a size small?" "Let me ___ someone."', o: ['ask', 'asking', 'asks'], a: 'ask', why: 'Let me ask someone.' }
-    ]},
-    { title: 'C. Escucha (como el repaso)', note: 'Como la escucha del repaso, WB p.150. En la plataforma: 33%.', items: [
-      { id: 'u5-w49', k: 'listen', instr: '¿De qué color son los pantalones? Escríbelo en inglés.', say: "Today I'm wearing a blue shirt, black pants, and white sneakers.", a: ['black'], why: '"black pants".' },
-      { id: 'u5-w50', k: 'listen', instr: 'Escribe la fecha con el mes en inglés y el número (por ejemplo: May 3).', say: 'The final of the competition is on June thirtieth.', a: ['June 30', 'June 30th', '30 June', 'June thirtieth'], show: 'June 30th', why: 'June thirtieth = June 30th.' },
-      { id: 'u5-w51', k: 'listen', instr: '¿Qué instrumento toca Tony? Escríbelo en inglés.', say: "Tony can play the drums really well, but he can't sing.", a: ['drums', 'the drums'], why: '"Tony can play the drums".' }
-    ]}
-  ]
+ "id": "u5-ewb-5c",
+ "lesson": "eWorkbook",
+ "skill": "5C · Language",
+ "title": "Como en tu eWorkbook: 5C",
+ "html": "<p class=\"lead\"><i>can / can't</i> y los pasatiempos, como en tu plataforma.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: can o can't",
+   "note": "Como en la plataforma: elige can o can't. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u5-ew053",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "I ___ read the board. I don't have my glasses.",
+     "o": [
+      "can",
+      "can't"
+     ],
+     "a": "can't",
+     "why": "Sin lentes no puede."
+    },
+    {
+     "id": "u5-ew054",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "\"___ you help me, please?\" \"Yes, of course!\"",
+     "o": [
+      "Can",
+      "Can't"
+     ],
+     "a": "Can",
+     "why": "Pedir ayuda: Can you…?"
+    },
+    {
+     "id": "u5-ew055",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "My grandma ___ make beautiful jewelry.",
+     "o": [
+      "can",
+      "can't"
+     ],
+     "a": "can",
+     "why": "Habilidad."
+    },
+    {
+     "id": "u5-ew056",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "You ___ use your phone in the exam.",
+     "o": [
+      "can",
+      "can't"
+     ],
+     "a": "can't",
+     "why": "Prohibido."
+    },
+    {
+     "id": "u5-ew057",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Fish ___ swim.",
+     "o": [
+      "can",
+      "can't"
+     ],
+     "a": "can",
+     "why": "Habilidad."
+    },
+    {
+     "id": "u5-ew058",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "I ___ come to the party. I'm working.",
+     "o": [
+      "can",
+      "can't"
+     ],
+     "a": "can't",
+     "why": "No es posible."
+    },
+    {
+     "id": "u5-ew059",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "\"___ I sit here?\" \"Sure!\"",
+     "o": [
+      "Can",
+      "Can't"
+     ],
+     "a": "Can",
+     "why": "Pedir permiso."
+    },
+    {
+     "id": "u5-ew060",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "My dog ___ talk!",
+     "o": [
+      "can",
+      "can't"
+     ],
+     "a": "can't",
+     "why": "Los perros no hablan."
+    },
+    {
+     "id": "u5-ew061",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "We ___ go to the park. The weather is nice.",
+     "o": [
+      "can",
+      "can't"
+     ],
+     "a": "can",
+     "why": "Es posible."
+    },
+    {
+     "id": "u5-ew062",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "He ___ play the drums. He's terrible!",
+     "o": [
+      "can",
+      "can't"
+     ],
+     "a": "can't",
+     "why": "No sabe."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: can o can't + verbo",
+   "note": "Como en la plataforma: completa con can o can't y un verbo del cuadro. Tu nota en la plataforma: - / -.",
+   "bank": [
+    "ask",
+    "cook",
+    "hear",
+    "paint",
+    "play",
+    "swim"
+   ],
+   "items": [
+    {
+     "id": "u5-ew063",
+     "k": "blank",
+     "q": "\"___ I ask you a question?\" \"Yes, what is it?\" (ask)",
+     "a": [
+      "Can"
+     ],
+     "why": "Pedir permiso: Can I…?"
+    },
+    {
+     "id": "u5-ew064",
+     "k": "blank",
+     "q": "Rosa ___ chess, but she likes watching it. (play)",
+     "a": [
+      "can't play",
+      "cannot play"
+     ],
+     "show": "can't play",
+     "why": "No sabe jugar."
+    },
+    {
+     "id": "u5-ew065",
+     "k": "blank",
+     "q": "My brother ___ beautiful pictures. (paint)",
+     "a": [
+      "can paint"
+     ],
+     "why": "Habilidad."
+    },
+    {
+     "id": "u5-ew066",
+     "k": "blank",
+     "q": "I ___ you. Please speak louder. (hear)",
+     "a": [
+      "can't hear",
+      "cannot hear"
+     ],
+     "show": "can't hear",
+     "why": "No te oigo."
+    },
+    {
+     "id": "u5-ew067",
+     "k": "blank",
+     "q": "Your brother ___ very well. He's a great cook. (cook)",
+     "a": [
+      "can cook"
+     ],
+     "why": "Habilidad."
+    },
+    {
+     "id": "u5-ew068",
+     "k": "blank",
+     "q": "We ___ in the lake. It's too cold. (swim)",
+     "a": [
+      "can't swim",
+      "cannot swim"
+     ],
+     "show": "can't swim",
+     "why": "No es posible."
+    }
+   ]
+  },
+  {
+   "title": "3 · Pronunciation: can y can't",
+   "note": "En la plataforma grabas tu voz. Aquí escucha: ¿oíste can o can't? can suena débil; can't suena fuerte. Después repite. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u5-ew069",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "I can swim.",
+     "q": "I ___ swim.",
+     "o": [
+      "can",
+      "can't"
+     ],
+     "a": "can",
+     "why": "\"I kən swim\": débil."
+    },
+    {
+     "id": "u5-ew070",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "She can't dance.",
+     "q": "She ___ dance.",
+     "o": [
+      "can",
+      "can't"
+     ],
+     "a": "can't",
+     "why": "can't es fuerte y larga."
+    },
+    {
+     "id": "u5-ew071",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "We can't come tonight.",
+     "q": "We ___ come tonight.",
+     "o": [
+      "can",
+      "can't"
+     ],
+     "a": "can't",
+     "why": "can't es fuerte."
+    },
+    {
+     "id": "u5-ew072",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "He can cook very well.",
+     "q": "He ___ cook very well.",
+     "o": [
+      "can",
+      "can't"
+     ],
+     "a": "can",
+     "why": "can débil."
+    }
+   ]
+  },
+  {
+   "title": "4 · Vocabulary: une los pasatiempos",
+   "note": "Como en la plataforma: une las dos partes de la oración. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u5-ew073",
+     "k": "match",
+     "pairs": [
+      [
+       "My aunt makes",
+       "jewelry, like bracelets and rings."
+      ],
+      [
+       "My grandpa collects",
+       "stamps. He has thousands!"
+      ],
+      [
+       "My sister writes",
+       "a blog about food."
+      ]
+     ],
+     "why": "make jewelry, collect stamps, write a blog."
+    },
+    {
+     "id": "u5-ew074",
+     "k": "match",
+     "pairs": [
+      [
+       "My cousin plays",
+       "the drums in a band."
+      ],
+      [
+       "My mom bakes",
+       "cakes for birthdays."
+      ],
+      [
+       "My friend takes",
+       "photos of birds."
+      ]
+     ],
+     "why": "play the drums, bake cakes, take photos."
+    }
+   ]
+  },
+  {
+   "title": "5 · Vocabulary: el verbo correcto",
+   "note": "Como en la plataforma: completa con el verbo correcto. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u5-ew075",
+     "k": "blank",
+     "q": "My little sister ___ animals. She loves pencils and paper. (dibuja)",
+     "a": [
+      "draws"
+     ],
+     "why": "draw → draws."
+    },
+    {
+     "id": "u5-ew076",
+     "k": "blank",
+     "q": "Grandma ___ sweaters for the family. (teje)",
+     "a": [
+      "knits"
+     ],
+     "why": "knit → knits."
+    },
+    {
+     "id": "u5-ew077",
+     "k": "blank",
+     "q": "I ___ chess with my dad on Sundays.",
+     "a": [
+      "play"
+     ],
+     "why": "play chess."
+    },
+    {
+     "id": "u5-ew078",
+     "k": "blank",
+     "q": "Luis ___ coins from different countries.",
+     "a": [
+      "collects"
+     ],
+     "why": "collect → collects."
+    },
+    {
+     "id": "u5-ew079",
+     "k": "blank",
+     "q": "We ___ cookies for Christmas.",
+     "a": [
+      "bake"
+     ],
+     "why": "bake = hornear."
+    },
+    {
+     "id": "u5-ew080",
+     "k": "blank",
+     "q": "My mom ___ her own clothes. (cose)",
+     "a": [
+      "sews"
+     ],
+     "why": "sew → sews."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: 5D ---------- */
+U.pages.push({
+ "id": "u5-ewb-5d",
+ "lesson": "eWorkbook",
+ "skill": "5D · Skills",
+ "title": "Como en tu eWorkbook: 5D",
+ "html": "<p class=\"lead\">Comprar ropa y ofrecer ayuda en una tienda.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Speaking: ¿qué ropa oyes?",
+   "note": "Como en la plataforma: escucha a Tim y marca la ropa que oyes. Tu nota en la plataforma: - / -.",
+   "audio": {
+    "label": "Shopping with Tim",
+    "say": [
+     "I'm going to Canada in December, so I need warm clothes.",
+     "I'm buying a coat, a scarf, and a sweater.",
+     "I also need a new shirt for a party.",
+     "I don't need boots. My brother has some."
+    ]
+   },
+   "items": [
+    {
+     "id": "u5-ew081",
+     "k": "check",
+     "q": "Which clothes do you hear? (1)",
+     "o": [
+      "coat",
+      "boots",
+      "scarf",
+      "gloves",
+      "shirt"
+     ],
+     "a": [
+      "coat",
+      "boots",
+      "scarf",
+      "shirt"
+     ],
+     "why": "Dice boots, pero no las compra."
+    },
+    {
+     "id": "u5-ew082",
+     "k": "check",
+     "q": "Which clothes do you hear? (2)",
+     "o": [
+      "sweater",
+      "sandals",
+      "shorts",
+      "socks"
+     ],
+     "a": [
+      "sweater"
+     ],
+     "why": "Solo sweater."
+    }
+   ]
+  },
+  {
+   "title": "2 · Speaking: completa las preguntas",
+   "note": "Como en la plataforma: completa con las palabras del cuadro. Tu nota en la plataforma: - / -.",
+   "bank": [
+    "changing",
+    "colors",
+    "in",
+    "much",
+    "pay",
+    "sell"
+   ],
+   "items": [
+    {
+     "id": "u5-ew083",
+     "k": "drop",
+     "q": "Do you have this shirt ___ black?",
+     "o": [
+      "changing",
+      "colors",
+      "in",
+      "much",
+      "pay",
+      "sell"
+     ],
+     "a": "in",
+     "why": "in + color."
+    },
+    {
+     "id": "u5-ew084",
+     "k": "drop",
+     "q": "Do you ___ sandals?",
+     "o": [
+      "changing",
+      "colors",
+      "in",
+      "much",
+      "pay",
+      "sell"
+     ],
+     "a": "sell",
+     "why": "Do you sell…?"
+    },
+    {
+     "id": "u5-ew085",
+     "k": "drop",
+     "q": "What ___ do you have?",
+     "o": [
+      "changing",
+      "colors",
+      "in",
+      "much",
+      "pay",
+      "sell"
+     ],
+     "a": "colors",
+     "why": "What colors…?"
+    },
+    {
+     "id": "u5-ew086",
+     "k": "drop",
+     "q": "How ___ is this jacket?",
+     "o": [
+      "changing",
+      "colors",
+      "in",
+      "much",
+      "pay",
+      "sell"
+     ],
+     "a": "much",
+     "why": "How much…?"
+    },
+    {
+     "id": "u5-ew087",
+     "k": "drop",
+     "q": "Where are the ___ rooms?",
+     "o": [
+      "changing",
+      "colors",
+      "in",
+      "much",
+      "pay",
+      "sell"
+     ],
+     "a": "changing",
+     "why": "changing rooms = probadores."
+    },
+    {
+     "id": "u5-ew088",
+     "k": "drop",
+     "q": "Can I ___ by card?",
+     "o": [
+      "changing",
+      "colors",
+      "in",
+      "much",
+      "pay",
+      "sell"
+     ],
+     "a": "pay",
+     "why": "pay by card."
+    }
+   ]
+  },
+  {
+   "title": "3 · Speaking: pregunta y respuesta",
+   "note": "Como en la plataforma: une cada pregunta con la respuesta del vendedor. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u5-ew089",
+     "k": "match",
+     "pairs": [
+      [
+       "Do you have this shirt in black?",
+       "Just a minute. I'll check."
+      ],
+      [
+       "Do you sell sandals?",
+       "Yes, we do. They're over there."
+      ],
+      [
+       "What colors do you have?",
+       "Blue, red, and white."
+      ]
+     ],
+     "why": "Respuestas lógicas."
+    },
+    {
+     "id": "u5-ew090",
+     "k": "match",
+     "pairs": [
+      [
+       "How much is this jacket?",
+       "It's Q350."
+      ],
+      [
+       "Where are the changing rooms?",
+       "Next to the stairs."
+      ],
+      [
+       "Can I pay by card?",
+       "Yes, of course."
+      ]
+     ],
+     "why": "Respuestas lógicas."
+    }
+   ]
+  },
+  {
+   "title": "4 · Speaking: ¿qué hace el vendedor?",
+   "note": "Como en la plataforma: escucha. ¿El vendedor ofrece ayuda o dice que va a hacer algo? Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u5-ew091",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Hello. Can I help you?",
+     "q": "Conversación 1",
+     "o": [
+      "asks if the customer needs help",
+      "says he will do something"
+     ],
+     "a": "asks if the customer needs help",
+     "why": "\"Can I help you?\""
+    },
+    {
+     "id": "u5-ew092",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "A medium? I'll get it for you.",
+     "q": "Conversación 2",
+     "o": [
+      "asks if the customer needs help",
+      "says he will do something"
+     ],
+     "a": "says he will do something",
+     "why": "\"I'll get it for you.\""
+    },
+    {
+     "id": "u5-ew093",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Are you OK? Do you need any help?",
+     "q": "Conversación 3",
+     "o": [
+      "asks if the customer needs help",
+      "says he will do something"
+     ],
+     "a": "asks if the customer needs help",
+     "why": "\"Do you need any help?\""
+    },
+    {
+     "id": "u5-ew094",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "In blue? Just a minute. I'll check.",
+     "q": "Conversación 4",
+     "o": [
+      "asks if the customer needs help",
+      "says he will do something"
+     ],
+     "a": "says he will do something",
+     "why": "\"I'll check.\""
+    },
+    {
+     "id": "u5-ew095",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Good morning. Are you looking for something?",
+     "q": "Conversación 5",
+     "o": [
+      "asks if the customer needs help",
+      "says he will do something"
+     ],
+     "a": "asks if the customer needs help",
+     "why": "\"Are you looking for something?\""
+    }
+   ]
+  },
+  {
+   "title": "5 · Speaking: lo que dice el vendedor",
+   "note": "Como en la plataforma: completa lo que dice el vendedor. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u5-ew096",
+     "k": "blank",
+     "q": "Are you OK? Do you ___ any help?",
+     "a": [
+      "need"
+     ],
+     "why": "Do you need any help?"
+    },
+    {
+     "id": "u5-ew097",
+     "k": "blank",
+     "q": "Can I help ___?",
+     "a": [
+      "you"
+     ],
+     "why": "Can I help you?"
+    },
+    {
+     "id": "u5-ew098",
+     "k": "blank",
+     "q": "Just a minute. I'___ check.",
+     "a": [
+      "ll"
+     ],
+     "show": "'ll",
+     "why": "I'll = I will."
+    },
+    {
+     "id": "u5-ew099",
+     "k": "blank",
+     "q": "A large? I'll ___ it for you.",
+     "a": [
+      "get"
+     ],
+     "why": "I'll get it."
+    },
+    {
+     "id": "u5-ew100",
+     "k": "blank",
+     "q": "Are you looking ___ something?",
+     "a": [
+      "for"
+     ],
+     "why": "look for = buscar."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 5 ---------- */
+U.pages.push({
+ "id": "u5-ewb-rev",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 5",
+ "title": "Como en tu eWorkbook: Review 5",
+ "html": "<p class=\"lead\">Un podcast habla de un concurso de cocina. Las dos actividades usan el mismo audio.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Listening: elige la respuesta",
+   "note": "Como en la plataforma: escucha y elige. Tu nota en la plataforma: 33% / -.",
+   "audio": {
+    "label": "Podcast: Young Chef",
+    "say": [
+     "Today we're talking about a cooking competition for teenagers: Young Chef of Guatemala.",
+     "Young people from all over the country enter the competition.",
+     "This year's winner is Daniela Cruz. She's seventeen, and she's from Cobán.",
+     "Daniela can cook Italian and Mexican food, but she can't bake bread!",
+     "She cooks for her family every weekend.",
+     "The prize is a new kitchen and a trip to Mexico City."
+    ]
+   },
+   "items": [
+    {
+     "id": "u5-ew101",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "How old is Daniela?",
+     "o": [
+      "16",
+      "17",
+      "18"
+     ],
+     "a": "17",
+     "why": "\"She's seventeen\"."
+    },
+    {
+     "id": "u5-ew102",
+     "k": "mc",
+     "q": "What can't Daniela do?",
+     "o": [
+      "bake bread",
+      "cook Italian food",
+      "cook Mexican food"
+     ],
+     "a": "bake bread",
+     "why": "\"she can't bake bread!\""
+    },
+    {
+     "id": "u5-ew103",
+     "k": "mc",
+     "q": "Where is Daniela from?",
+     "o": [
+      "Cobán",
+      "Antigua",
+      "Mexico City"
+     ],
+     "a": "Cobán",
+     "why": "\"she's from Cobán\"."
+    }
+   ]
+  },
+  {
+   "title": "2 · Listening: una o dos palabras",
+   "note": "Como en la plataforma: escucha otra vez y completa. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u5-ew104",
+     "k": "blank",
+     "q": "The competition is for ___.",
+     "a": [
+      "teenagers"
+     ],
+     "why": "\"for teenagers\"."
+    },
+    {
+     "id": "u5-ew105",
+     "k": "blank",
+     "q": "Young people from all over the ___ enter.",
+     "a": [
+      "country"
+     ],
+     "why": "\"all over the country\"."
+    },
+    {
+     "id": "u5-ew106",
+     "k": "blank",
+     "q": "Daniela can cook Italian and ___ food.",
+     "a": [
+      "Mexican"
+     ],
+     "why": "\"Italian and Mexican food\"."
+    },
+    {
+     "id": "u5-ew107",
+     "k": "blank",
+     "q": "She cooks for her family every ___.",
+     "a": [
+      "weekend"
+     ],
+     "why": "\"every weekend\"."
+    },
+    {
+     "id": "u5-ew108",
+     "k": "blank",
+     "q": "The prize is a new ___.",
+     "a": [
+      "kitchen"
+     ],
+     "why": "\"a new kitchen\"."
+    },
+    {
+     "id": "u5-ew109",
+     "k": "blank",
+     "q": "She also wins a trip to Mexico ___.",
+     "a": [
+      "City"
+     ],
+     "why": "\"Mexico City\"."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 5 (lectura) ---------- */
+U.pages.push({
+ "id": "u5-ewb-rev-r",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 5",
+ "title": "Como en tu eWorkbook: Review 5 (lectura)",
+ "html": "<p class=\"lead\">Luisa y Marco opinan sobre la ropa que la gente usa en una boda.</p>\n<div class=\"reading paras\">\n  <div class=\"rtitle\">What to wear to a wedding</div>\n  <p><span class=\"en\" data-n=\"1\">Luisa: Look at this man. He's wearing a gray suit and a pink tie. His shoes are black. I think he looks fantastic!</span><span class=\"en\" data-n=\"2\">Marco: I don't agree. The suit is nice, but the tie is terrible. And this woman is wearing sneakers. Sneakers at a wedding? That isn't a good idea.</span><span class=\"en\" data-n=\"3\">Luisa: You're right about the sneakers. But I love her green dress and her hat. And her bag is beautiful.</span></p>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Reading: contesta",
+   "note": "Como en la plataforma: contesta las preguntas. Tu nota en la plataforma: 100% / 100%.",
+   "items": [
+    {
+     "id": "u5-ew110",
+     "k": "blank",
+     "q": "What color is the man's tie? ___",
+     "a": [
+      "pink"
+     ],
+     "why": "Párrafo 1."
+    },
+    {
+     "id": "u5-ew111",
+     "k": "blank",
+     "q": "What does Marco think of the tie? It's ___.",
+     "a": [
+      "terrible"
+     ],
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u5-ew112",
+     "k": "blank",
+     "q": "What color is the woman's dress? ___",
+     "a": [
+      "green"
+     ],
+     "why": "Párrafo 3."
+    }
+   ]
+  },
+  {
+   "title": "2 · Reading: ¿es correcto?",
+   "note": "Como en la plataforma: elige Yes o No. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u5-ew113",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Luisa likes the man's clothes.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "Yes",
+     "why": "\"he looks fantastic!\""
+    },
+    {
+     "id": "u5-ew114",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Marco agrees with Luisa about the man.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "No",
+     "why": "\"I don't agree.\""
+    },
+    {
+     "id": "u5-ew115",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The man's shoes are brown.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "No",
+     "why": "\"His shoes are black.\""
+    },
+    {
+     "id": "u5-ew116",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The woman is wearing sneakers.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "Yes",
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u5-ew117",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Marco thinks sneakers are good for a wedding.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "No",
+     "why": "\"That isn't a good idea.\""
+    },
+    {
+     "id": "u5-ew118",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Luisa agrees with Marco about the sneakers.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "Yes",
+     "why": "\"You're right about the sneakers.\""
+    },
+    {
+     "id": "u5-ew119",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Luisa doesn't like the woman's bag.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "No",
+     "why": "\"her bag is beautiful\"."
+    },
+    {
+     "id": "u5-ew120",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The woman is wearing a hat.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "Yes",
+     "why": "Párrafo 3."
+    }
+   ]
+  },
+  {
+   "title": "3 · Reading: la ropa",
+   "note": "En la plataforma marcas la ropa del blog. Aquí elige la que aparece. Tu nota en la plataforma: 65% / -.",
+   "items": [
+    {
+     "id": "u5-ew121",
+     "k": "check",
+     "q": "Which clothes are in paragraphs 1 and 2?",
+     "o": [
+      "suit",
+      "tie",
+      "shoes",
+      "scarf",
+      "sneakers"
+     ],
+     "a": [
+      "suit",
+      "tie",
+      "shoes",
+      "sneakers"
+     ],
+     "why": "scarf no aparece."
+    },
+    {
+     "id": "u5-ew122",
+     "k": "check",
+     "q": "Which clothes are in paragraph 3?",
+     "o": [
+      "dress",
+      "hat",
+      "skirt",
+      "belt"
+     ],
+     "a": [
+      "dress",
+      "hat"
+     ],
+     "why": "skirt y belt no aparecen."
+    }
+   ]
+  }
+ ]
 });
 
 /* ---------- Ejercicios del libro ---------- */

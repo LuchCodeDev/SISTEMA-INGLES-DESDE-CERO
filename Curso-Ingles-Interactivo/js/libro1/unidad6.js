@@ -557,72 +557,1714 @@ U.pages.push({
   ]
 });
 
-/* ---------- Como en tu eWorkbook: 6A y 6B ---------- */
+/* ---------- Como en tu eWorkbook: 6A ---------- */
 U.pages.push({
-  id: 'u6-wb-6ab', lesson: 'eWorkbook', skill: '6A y 6B · WB p.152–153', title: 'Como en tu eWorkbook: 6A y 6B',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de tu eWorkbook (Workbook p.152–153). La Unidad 6 aún no la haces en la plataforma: practica aquí primero y después hazla allá.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. there is / there are, some, any', note: 'Como WB 6A, ejercicio 1.', items: [
-      { id: 'u6-w01', k: 'blank', q: 'There ___ a big window next to my bed.', a: ["'s", 'is'], why: 'Una ventana: there is (there\'s).' },
-      { id: 'u6-w02', k: 'blank', q: 'There are ___ shelves in the kitchen.', a: ['some'], why: 'Afirmativo en plural: some.' },
-      { id: 'u6-w03', k: 'blank', q: 'Are there ___ chairs in the study?', a: ['any'], why: 'Pregunta en plural: any.' },
-      { id: 'u6-w04', k: 'blank', q: 'There ___ any posters on the wall.', a: ["aren't", 'are not'], why: 'Negativo en plural: aren\'t any.' },
-      { id: 'u6-w05', k: 'blank', q: '___ there a desk in your room?', a: ['Is'], why: 'Pregunta en singular: Is there…?' }
-    ]},
-    { title: 'B. ¿Qué preposición NO sirve?', note: 'Como WB 6A, ejercicio 2: elige la opción incorrecta.', items: [
-      { id: 'u6-w06', k: 'mc', q: 'The cat is ___ the sofa. (¿Cuál NO sirve?)', o: ['between', 'on', 'under'], a: 'between', why: 'between necesita dos cosas: between the sofa and the chair.' },
-      { id: 'u6-w07', k: 'mc', q: 'The bus stop is ___ my house. (¿Cuál NO sirve?)', o: ['between', 'in front of', 'across from'], a: 'between', why: 'between necesita dos cosas.' },
-      { id: 'u6-w08', k: 'mc', q: 'My shoes are ___ the bed. (¿Cuál NO sirve?)', o: ['across', 'under', 'next to'], a: 'across', why: 'Se dice across from, nunca across solo.' }
-    ]},
-    { title: 'C. Cuartos y muebles', note: 'Como WB 6A, ejercicios 3 y 4.', items: [
-      { id: 'u6-w09', k: 'mc', q: 'You cook in this room.', o: ['kitchen', 'bathroom', 'garage'], a: 'kitchen', why: 'kitchen = cocina.' },
-      { id: 'u6-w10', k: 'mc', q: 'You keep your car here.', o: ['garage', 'attic', 'balcony'], a: 'garage', why: 'garage = garaje.' },
-      { id: 'u6-w11', k: 'mc', q: 'You go up and down these.', o: ['stairs', 'shelves', 'cabinets'], a: 'stairs', why: 'stairs = escaleras.' },
-      { id: 'u6-w12', k: 'mc', q: 'This is the room at the top of a house.', o: ['attic', 'basement', 'hall'], a: 'attic', why: 'attic = ático.' },
-      { id: 'u6-w13', k: 'write', instr: 'Ordena las letras:', q: 'R I M O R R', a: ['mirror'], why: 'mirror = espejo.' },
-      { id: 'u6-w14', k: 'write', instr: 'Ordena las letras:', q: 'T E S C L O', a: ['closet'], why: 'closet = clóset, ropero.' }
-    ]},
-    { title: 'D. Contracciones y opuestos', note: 'Como WB 6B, ejercicios 3 y 4.', items: [
-      { id: 'u6-w15', k: 'write', instr: 'Escribe la forma completa:', q: "She's very busy.", a: ['She is very busy'], show: 'She is very busy.', why: "She's = She is." },
-      { id: 'u6-w16', k: 'write', instr: 'Escribe con contracción:', q: 'They are not cheap.', a: ["They aren't cheap", "They're not cheap"], show: "They aren't cheap.", why: "are not = aren't (o They're not)." },
-      { id: 'u6-w17', k: 'write', instr: 'Escribe el opuesto:', q: 'expensive', a: ['cheap'], why: 'expensive ↔ cheap.' },
-      { id: 'u6-w18', k: 'write', instr: 'Escribe el opuesto:', q: 'wide', a: ['narrow'], why: 'wide ↔ narrow.' },
-      { id: 'u6-w19', k: 'write', instr: 'Escribe el opuesto:', q: 'comfortable', a: ['uncomfortable'], why: 'comfortable ↔ uncomfortable.' }
-    ]}
-  ]
+ "id": "u6-ewb-6a",
+ "lesson": "eWorkbook",
+ "skill": "6A · Language",
+ "title": "Como en tu eWorkbook: 6A",
+ "html": "<p class=\"lead\">Las mismas actividades de tu plataforma (<i>Level 1 eWorkbook</i>, Unit 6), en el mismo orden y con el mismo tipo de respuesta, pero con oraciones nuevas. Esta unidad aún no la has hecho en la plataforma.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: mi cuarto",
+   "note": "Como en la plataforma: completa la descripción con las palabras del cuadro.",
+   "bank": [
+    "are",
+    "Are there",
+    "any",
+    "is",
+    "some",
+    "There",
+    "There are",
+    "There's"
+   ],
+   "items": [
+    {
+     "id": "u6-ew001",
+     "k": "drop",
+     "q": "This is my bedroom. ___ a big window next to my bed.",
+     "o": [
+      "are",
+      "Are there",
+      "any",
+      "is",
+      "some",
+      "There",
+      "There are",
+      "There's"
+     ],
+     "a": "There's",
+     "why": "Una cosa: There's."
+    },
+    {
+     "id": "u6-ew002",
+     "k": "drop",
+     "q": "___ two shelves on the wall.",
+     "o": [
+      "are",
+      "Are there",
+      "any",
+      "is",
+      "some",
+      "There",
+      "There are",
+      "There's"
+     ],
+     "a": "There are",
+     "why": "Dos cosas: There are."
+    },
+    {
+     "id": "u6-ew003",
+     "k": "drop",
+     "q": "There are ___ books on the shelves.",
+     "o": [
+      "are",
+      "Are there",
+      "any",
+      "is",
+      "some",
+      "There",
+      "There are",
+      "There's"
+     ],
+     "a": "some",
+     "why": "Afirmativo plural: some."
+    },
+    {
+     "id": "u6-ew004",
+     "k": "drop",
+     "q": "There aren't ___ pictures on the walls.",
+     "o": [
+      "are",
+      "Are there",
+      "any",
+      "is",
+      "some",
+      "There",
+      "There are",
+      "There's"
+     ],
+     "a": "any",
+     "why": "Negativo: any."
+    },
+    {
+     "id": "u6-ew005",
+     "k": "drop",
+     "q": "___ any chairs? Yes, there is one.",
+     "o": [
+      "are",
+      "Are there",
+      "any",
+      "is",
+      "some",
+      "There",
+      "There are",
+      "There's"
+     ],
+     "a": "Are there",
+     "why": "Pregunta plural: Are there…?"
+    },
+    {
+     "id": "u6-ew006",
+     "k": "drop",
+     "q": "There ___ a lamp on the desk.",
+     "o": [
+      "are",
+      "Are there",
+      "any",
+      "is",
+      "some",
+      "There",
+      "There are",
+      "There's"
+     ],
+     "a": "is",
+     "why": "Una cosa: There is."
+    },
+    {
+     "id": "u6-ew007",
+     "k": "drop",
+     "q": "___ is a small desk across from the bed.",
+     "o": [
+      "are",
+      "Are there",
+      "any",
+      "is",
+      "some",
+      "There",
+      "There are",
+      "There's"
+     ],
+     "a": "There",
+     "why": "There is…"
+    },
+    {
+     "id": "u6-ew008",
+     "k": "drop",
+     "q": "My clothes ___ in the closet.",
+     "o": [
+      "are",
+      "Are there",
+      "any",
+      "is",
+      "some",
+      "There",
+      "There are",
+      "There's"
+     ],
+     "a": "are",
+     "why": "my clothes → are."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: ¿qué preposición NO es correcta?",
+   "note": "Como en la plataforma: dos opciones son posibles; elige la que NO es correcta.",
+   "items": [
+    {
+     "id": "u6-ew009",
+     "k": "mc",
+     "q": "The cat is ___ the sofa.",
+     "o": [
+      "on",
+      "under",
+      "between"
+     ],
+     "a": "between",
+     "why": "between necesita dos cosas."
+    },
+    {
+     "id": "u6-ew010",
+     "k": "mc",
+     "q": "The lamp is ___ the bed.",
+     "o": [
+      "next to",
+      "in",
+      "behind"
+     ],
+     "a": "in",
+     "why": "Una lámpara no está dentro de la cama."
+    },
+    {
+     "id": "u6-ew011",
+     "k": "mc",
+     "q": "The car is ___ the house.",
+     "o": [
+      "in front of",
+      "behind",
+      "on"
+     ],
+     "a": "on",
+     "why": "El carro no está encima de la casa."
+    },
+    {
+     "id": "u6-ew012",
+     "k": "mc",
+     "q": "The bank is ___ the park.",
+     "o": [
+      "across from",
+      "near",
+      "under"
+     ],
+     "a": "under",
+     "why": "Un banco no está debajo de un parque."
+    },
+    {
+     "id": "u6-ew013",
+     "k": "mc",
+     "q": "My shoes are ___ the bed.",
+     "o": [
+      "under",
+      "between",
+      "next to"
+     ],
+     "a": "between",
+     "why": "between necesita dos cosas."
+    },
+    {
+     "id": "u6-ew014",
+     "k": "mc",
+     "q": "The picture is ___ the wall.",
+     "o": [
+      "on",
+      "under",
+      "in front of"
+     ],
+     "a": "under",
+     "why": "Un cuadro va en la pared."
+    },
+    {
+     "id": "u6-ew015",
+     "k": "mc",
+     "q": "The store is ___ the bank and the café.",
+     "o": [
+      "between",
+      "next to",
+      "on"
+     ],
+     "a": "on",
+     "why": "between … and…"
+    },
+    {
+     "id": "u6-ew016",
+     "k": "mc",
+     "q": "The keys are ___ the drawer.",
+     "o": [
+      "in",
+      "on",
+      "across from"
+     ],
+     "a": "across from",
+     "why": "across from es para lugares."
+    },
+    {
+     "id": "u6-ew017",
+     "k": "mc",
+     "q": "The boy is ___ the door.",
+     "o": [
+      "in front of",
+      "behind",
+      "between"
+     ],
+     "a": "between",
+     "why": "between necesita dos cosas."
+    },
+    {
+     "id": "u6-ew018",
+     "k": "mc",
+     "q": "My desk is ___ the window.",
+     "o": [
+      "next to",
+      "near",
+      "in"
+     ],
+     "a": "in",
+     "why": "Un escritorio no está dentro de la ventana."
+    }
+   ]
+  },
+  {
+   "title": "3 · Pronunciation: there's y there are",
+   "note": "En la plataforma grabas tu voz. Aquí escucha: ¿there's o there are? Después repite.",
+   "items": [
+    {
+     "id": "u6-ew019",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "There's a park near my house.",
+     "q": "___ a park near my house.",
+     "o": [
+      "There's",
+      "There are"
+     ],
+     "a": "There's",
+     "why": "Una cosa."
+    },
+    {
+     "id": "u6-ew020",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "There are two bathrooms.",
+     "q": "___ two bathrooms.",
+     "o": [
+      "There's",
+      "There are"
+     ],
+     "a": "There are",
+     "why": "Se une: \"there-rare\"."
+    },
+    {
+     "id": "u6-ew021",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "There are some chairs in the kitchen.",
+     "q": "___ some chairs in the kitchen.",
+     "o": [
+      "There's",
+      "There are"
+     ],
+     "a": "There are",
+     "why": "Plural."
+    }
+   ]
+  },
+  {
+   "title": "4 · Vocabulary: ordena las letras",
+   "note": "Como en la plataforma: ordena las letras para escribir el cuarto o mueble.",
+   "items": [
+    {
+     "id": "u6-ew022",
+     "k": "blank",
+     "q": "My clothes are in the (STOCLE) ___.",
+     "a": [
+      "closet"
+     ],
+     "why": "closet = clóset."
+    },
+    {
+     "id": "u6-ew023",
+     "k": "blank",
+     "q": "We watch TV in the (GLIVIN MORO) ___.",
+     "a": [
+      "living room"
+     ],
+     "why": "living room = sala."
+    },
+    {
+     "id": "u6-ew024",
+     "k": "blank",
+     "q": "I sit in my (RACHAMIR) ___ to read.",
+     "a": [
+      "armchair"
+     ],
+     "why": "armchair = sillón."
+    },
+    {
+     "id": "u6-ew025",
+     "k": "blank",
+     "q": "The old toys are in the (MENTBASE) ___.",
+     "a": [
+      "basement"
+     ],
+     "why": "basement = sótano."
+    },
+    {
+     "id": "u6-ew026",
+     "k": "blank",
+     "q": "My mom is cooking in the (CHITKEN) ___.",
+     "a": [
+      "kitchen"
+     ],
+     "why": "kitchen = cocina."
+    },
+    {
+     "id": "u6-ew027",
+     "k": "blank",
+     "q": "We play soccer in the (DRAYBACK) ___.",
+     "a": [
+      "backyard"
+     ],
+     "why": "backyard = patio trasero."
+    }
+   ]
+  },
+  {
+   "title": "5 · Vocabulary: las definiciones",
+   "note": "Como en la plataforma: escribe la palabra. La primera letra ya está.",
+   "items": [
+    {
+     "id": "u6-ew028",
+     "k": "blank",
+     "q": "You look at your face in this. m___",
+     "a": [
+      "irror",
+      "mirror"
+     ],
+     "show": "mirror",
+     "why": "mirror = espejo."
+    },
+    {
+     "id": "u6-ew029",
+     "k": "blank",
+     "q": "You keep food cold in this. r___",
+     "a": [
+      "efrigerator",
+      "refrigerator"
+     ],
+     "show": "refrigerator",
+     "why": "refrigerator = refrigerador."
+    },
+    {
+     "id": "u6-ew030",
+     "k": "blank",
+     "q": "You sleep in this. b___",
+     "a": [
+      "ed",
+      "bed"
+     ],
+     "show": "bed",
+     "why": "bed = cama."
+    },
+    {
+     "id": "u6-ew031",
+     "k": "blank",
+     "q": "You sit on this with your family to watch TV. s___",
+     "a": [
+      "ofa",
+      "sofa"
+     ],
+     "show": "sofa",
+     "why": "sofa = sofá."
+    },
+    {
+     "id": "u6-ew032",
+     "k": "blank",
+     "q": "You put books on this. sh___",
+     "a": [
+      "elf",
+      "shelf"
+     ],
+     "show": "shelf",
+     "why": "shelf = estante."
+    },
+    {
+     "id": "u6-ew033",
+     "k": "blank",
+     "q": "You cook on this. st___",
+     "a": [
+      "ove",
+      "stove"
+     ],
+     "show": "stove",
+     "why": "stove = estufa."
+    },
+    {
+     "id": "u6-ew034",
+     "k": "blank",
+     "q": "You take a shower in this room. b___",
+     "a": [
+      "athroom",
+      "bathroom"
+     ],
+     "show": "bathroom",
+     "why": "bathroom = baño."
+    },
+    {
+     "id": "u6-ew035",
+     "k": "blank",
+     "q": "You eat dinner in this room. d___ room",
+     "a": [
+      "ining",
+      "dining"
+     ],
+     "show": "dining",
+     "why": "dining room = comedor."
+    }
+   ]
+  }
+ ]
 });
 
-/* ---------- Como en tu eWorkbook: 6C y 6D ---------- */
+/* ---------- Como en tu eWorkbook: 6B ---------- */
 U.pages.push({
-  id: 'u6-wb-6cd', lesson: 'eWorkbook', skill: '6C y 6D · WB p.154–155', title: 'Como en tu eWorkbook: 6C y 6D',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de WB 6C y 6D (p.154–155): modificadores, lugares de una ciudad y frases para describir lugares.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. Modificadores', note: 'Como WB 6C, ejercicio 1.', items: [
-      { id: 'u6-w20', k: 'mc', q: "I love her house! It's ___ beautiful.", o: ['really', 'not very', 'not at all'], a: 'really', why: 'Te encanta: really (muy).' },
-      { id: 'u6-w21', k: 'mc', q: "No dinner for us, thanks. We're ___ hungry.", o: ['not very', 'really', 'very'], a: 'not very', why: 'No quieren cenar: not very hungry.' },
-      { id: 'u6-w22', k: 'mc', q: "She's ___ good at sports. She always wins!", o: ['very', 'not very', 'not at all'], a: 'very', why: 'Siempre gana: very good.' }
-    ]},
-    { title: 'B. Ordena las palabras', note: 'Como WB 6C, ejercicio 2.', items: [
-      { id: 'u6-w23', k: 'write', instr: 'Ordena las palabras:', q: "very / not / it's / today / sunny", a: ["It's not very sunny today"], show: "It's not very sunny today.", why: "It's not + very + adjetivo." },
-      { id: 'u6-w24', k: 'write', instr: 'Ordena las palabras:', q: 'a / is / pretty / student / good / Ana', a: ['Ana is a pretty good student'], show: 'Ana is a pretty good student.', why: 'a + pretty + adjetivo + sustantivo.' },
-      { id: 'u6-w25', k: 'write', instr: 'Ordena las palabras:', q: "at all / isn't / expensive / this café", a: ["This café isn't expensive at all"], show: "This café isn't expensive at all.", why: 'at all va al final.' }
-    ]},
-    { title: 'C. Lugares de una ciudad', note: 'Como WB 6C, ejercicios 3 y 4.', items: [
-      { id: 'u6-w26', k: 'write', instr: 'Ordena las letras:', q: 'G I D R E B', a: ['bridge'], why: 'bridge = puente.' },
-      { id: 'u6-w27', k: 'write', instr: 'Ordena las letras:', q: 'A R B L I R Y', a: ['library'], why: 'library = biblioteca.' },
-      { id: 'u6-w28', k: 'write', instr: 'Ordena las letras:', q: 'M U T I D A S', a: ['stadium'], why: 'stadium = estadio.' },
-      { id: 'u6-w29', k: 'blank', q: 'My mom buys fruit and vegetables at the ___.', a: ['market'], why: 'market = mercado.' },
-      { id: 'u6-w30', k: 'blank', q: 'He works on the 40th floor of a ___.', a: ['skyscraper', 'office building'], why: 'Un edificio muy alto: skyscraper.' }
-    ]},
-    { title: 'D. Describir lugares', note: 'Como WB 6D, ejercicios 1 y 2: una palabra en cada espacio.', items: [
-      { id: 'u6-w31', k: 'blank', q: 'Guatemala City is the ___ city of Guatemala.', a: ['capital'], why: 'the capital city of…' },
-      { id: 'u6-w32', k: 'blank', q: 'About 46,000 people ___ in Antigua.', a: ['live'], why: '… people live there.' },
-      { id: 'u6-w33', k: 'blank', q: 'Walking is a great ___ to see the city.', a: ['way'], why: '… is a great way to…' },
-      { id: 'u6-w34', k: 'blank', q: 'There are wonderful views ___ the city from the hill.', a: ['of'], why: 'views of … from …' },
-      { id: 'u6-w35', k: 'blank', q: '___ you want to go on a day trip, go to the lake.', a: ['If'], why: 'If you want to go on a day trip, go to…' },
-      { id: 'u6-w36', k: 'mc', instr: 'Elige la oración temática para este párrafo:', q: '"___ There are a lot of cafés and restaurants near the park."', o: ['My town has great places to eat.', 'My town is in the mountains.', 'Spring is the best time to visit.'], a: 'My town has great places to eat.', why: 'El párrafo habla de dónde comer.' }
-    ]}
-  ]
+ "id": "u6-ewb-6b",
+ "lesson": "eWorkbook",
+ "skill": "6B · Skills",
+ "title": "Como en tu eWorkbook: 6B",
+ "html": "<p class=\"lead\">Un programa de TV visita una casa junto al lago. Escucha los puntos clave.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Listening: los puntos clave",
+   "note": "Como en la plataforma: escucha y marca los puntos clave de los que hablan.",
+   "audio": {
+    "label": "TV show: Amazing homes",
+    "say": [
+     "Welcome to Amazing Homes! Today we're in a small house next to Lake Atitlán.",
+     "It's made of wood and stone. From the living room, you can see the lake and the volcanoes.",
+     "The house has one bedroom upstairs and a small kitchen.",
+     "The furniture is old and traditional, but it's very comfortable.",
+     "The colors are great: the kitchen is green, and the bedroom is orange.",
+     "It's a small house, but it's perfect for two people."
+    ]
+   },
+   "items": [
+    {
+     "id": "u6-ew036",
+     "k": "check",
+     "q": "What do they talk about?",
+     "o": [
+      "the furniture",
+      "the colors of the rooms",
+      "the backyard",
+      "the size of the house",
+      "the neighbors"
+     ],
+     "a": [
+      "the furniture",
+      "the colors of the rooms",
+      "the size of the house"
+     ],
+     "why": "No hablan del patio ni de los vecinos."
+    }
+   ]
+  },
+  {
+   "title": "2 · Listening: completa",
+   "note": "Como en la plataforma: escucha otra vez y completa.",
+   "items": [
+    {
+     "id": "u6-ew037",
+     "k": "blank",
+     "q": "The house is next to Lake ___.",
+     "a": [
+      "Atitlán",
+      "Atitlan"
+     ],
+     "show": "Atitlán",
+     "why": "\"next to Lake Atitlán\"."
+    },
+    {
+     "id": "u6-ew038",
+     "k": "blank",
+     "q": "The house is made of wood and ___.",
+     "a": [
+      "stone"
+     ],
+     "why": "\"wood and stone\"."
+    },
+    {
+     "id": "u6-ew039",
+     "k": "blank",
+     "q": "From the living room, you can see the lake and the ___.",
+     "a": [
+      "volcanoes"
+     ],
+     "why": "\"the lake and the volcanoes\"."
+    },
+    {
+     "id": "u6-ew040",
+     "k": "blank",
+     "q": "The house has one ___ upstairs.",
+     "a": [
+      "bedroom"
+     ],
+     "why": "\"one bedroom upstairs\"."
+    },
+    {
+     "id": "u6-ew041",
+     "k": "blank",
+     "q": "The furniture is old and ___.",
+     "a": [
+      "traditional"
+     ],
+     "why": "\"old and traditional\"."
+    },
+    {
+     "id": "u6-ew042",
+     "k": "blank",
+     "q": "The furniture is very ___. (cómodo)",
+     "a": [
+      "comfortable"
+     ],
+     "why": "\"very comfortable\"."
+    },
+    {
+     "id": "u6-ew043",
+     "k": "blank",
+     "q": "The kitchen is ___.",
+     "a": [
+      "green"
+     ],
+     "why": "\"the kitchen is green\"."
+    },
+    {
+     "id": "u6-ew044",
+     "k": "blank",
+     "q": "It's perfect for ___ people.",
+     "a": [
+      "two",
+      "2"
+     ],
+     "show": "two",
+     "why": "\"perfect for two people\"."
+    }
+   ]
+  },
+  {
+   "title": "3 · Listening: las contracciones",
+   "note": "Como en la plataforma: escribe la forma completa o la contracción de las palabras indicadas.",
+   "items": [
+    {
+     "id": "u6-ew045",
+     "k": "write",
+     "instr": "Escribe la forma completa:",
+     "q": "She's at home. (She's)",
+     "a": [
+      "She is"
+     ],
+     "show": "She is.",
+     "why": "She's = She is."
+    },
+    {
+     "id": "u6-ew046",
+     "k": "write",
+     "instr": "Escribe la contracción:",
+     "q": "There is a lamp on the desk. (There is)",
+     "a": [
+      "There's"
+     ],
+     "show": "There's.",
+     "why": "There is = There's."
+    },
+    {
+     "id": "u6-ew047",
+     "k": "write",
+     "instr": "Escribe la forma completa:",
+     "q": "They're very nice. (They're)",
+     "a": [
+      "They are"
+     ],
+     "show": "They are.",
+     "why": "They're = They are."
+    },
+    {
+     "id": "u6-ew048",
+     "k": "write",
+     "instr": "Escribe la forma completa:",
+     "q": "The house isn't big. (isn't)",
+     "a": [
+      "is not"
+     ],
+     "show": "is not.",
+     "why": "isn't = is not."
+    },
+    {
+     "id": "u6-ew049",
+     "k": "write",
+     "instr": "Escribe la contracción:",
+     "q": "I am in the kitchen. (I am)",
+     "a": [
+      "I'm"
+     ],
+     "show": "I'm.",
+     "why": "I am = I'm."
+    },
+    {
+     "id": "u6-ew050",
+     "k": "write",
+     "instr": "¿Es contracción? Si es posesivo, escríbelo igual:",
+     "q": "Ana's bedroom is blue. (Ana's)",
+     "a": [
+      "Ana's"
+     ],
+     "show": "Ana's.",
+     "why": "Aquí 's es posesivo: no se cambia."
+    },
+    {
+     "id": "u6-ew051",
+     "k": "write",
+     "instr": "Escribe la contracción:",
+     "q": "We are not at home. (are not)",
+     "a": [
+      "aren't"
+     ],
+     "show": "aren't.",
+     "why": "are not = aren't."
+    },
+    {
+     "id": "u6-ew052",
+     "k": "write",
+     "instr": "Escribe la forma completa:",
+     "q": "It's a modern house. (It's)",
+     "a": [
+      "It is"
+     ],
+     "show": "It is.",
+     "why": "It's = It is."
+    }
+   ]
+  },
+  {
+   "title": "4 · Listening: los opuestos",
+   "note": "Como en la plataforma: une los opuestos.",
+   "items": [
+    {
+     "id": "u6-ew053",
+     "k": "match",
+     "pairs": [
+      [
+       "clean",
+       "dirty"
+      ],
+      [
+       "cheap",
+       "expensive"
+      ],
+      [
+       "heavy",
+       "light"
+      ]
+     ],
+     "why": "Pares de opuestos."
+    },
+    {
+     "id": "u6-ew054",
+     "k": "match",
+     "pairs": [
+      [
+       "narrow",
+       "wide"
+      ],
+      [
+       "noisy",
+       "quiet"
+      ]
+     ],
+     "why": "Pares de opuestos."
+    },
+    {
+     "id": "u6-ew055",
+     "k": "match",
+     "pairs": [
+      [
+       "comfortable",
+       "uncomfortable"
+      ],
+      [
+       "modern",
+       "traditional"
+      ]
+     ],
+     "why": "Pares de opuestos."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: 6C ---------- */
+U.pages.push({
+ "id": "u6-ewb-6c",
+ "lesson": "eWorkbook",
+ "skill": "6C · Language",
+ "title": "Como en tu eWorkbook: 6C",
+ "html": "<p class=\"lead\">Los modificadores y los lugares de una ciudad, como en tu plataforma.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: elige la opción correcta",
+   "note": "Como en la plataforma: elige el modificador correcto.",
+   "items": [
+    {
+     "id": "u6-ew056",
+     "k": "mc",
+     "q": "I love your house! It's ___ beautiful.",
+     "o": [
+      "really",
+      "not very",
+      "not at all"
+     ],
+     "a": "really",
+     "why": "Muy positivo: really."
+    },
+    {
+     "id": "u6-ew057",
+     "k": "mc",
+     "q": "I don't like this shirt. It's ___ nice.",
+     "o": [
+      "not very",
+      "really",
+      "pretty"
+     ],
+     "a": "not very",
+     "why": "Negativo suave: not very."
+    },
+    {
+     "id": "u6-ew058",
+     "k": "mc",
+     "q": "The museum is ___ interesting. I go every month.",
+     "o": [
+      "very",
+      "not at all",
+      "not very"
+     ],
+     "a": "very",
+     "why": "Positivo: very."
+    },
+    {
+     "id": "u6-ew059",
+     "k": "mc",
+     "q": "This sofa isn't comfortable ___.",
+     "o": [
+      "at all",
+      "very",
+      "pretty"
+     ],
+     "a": "at all",
+     "why": "not … at all."
+    },
+    {
+     "id": "u6-ew060",
+     "k": "mc",
+     "q": "Xela is ___ cold in December. Bring a coat!",
+     "o": [
+      "pretty",
+      "not at all",
+      "not very"
+     ],
+     "a": "pretty",
+     "why": "pretty = bastante."
+    },
+    {
+     "id": "u6-ew061",
+     "k": "mc",
+     "q": "The hotel isn't ___ expensive. It's OK.",
+     "o": [
+      "very",
+      "really",
+      "pretty"
+     ],
+     "a": "very",
+     "why": "not very."
+    },
+    {
+     "id": "u6-ew062",
+     "k": "mc",
+     "q": "The market is ___ noisy. I can't hear you!",
+     "o": [
+      "really",
+      "not very",
+      "not at all"
+     ],
+     "a": "really",
+     "why": "Muy: really."
+    },
+    {
+     "id": "u6-ew063",
+     "k": "mc",
+     "q": "The park is ___ big, but it's nice.",
+     "o": [
+      "not very",
+      "at all",
+      "really not"
+     ],
+     "a": "not very",
+     "why": "not very + adjetivo."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: ordena las palabras",
+   "note": "Como en la plataforma: toca las palabras en orden.",
+   "items": [
+    {
+     "id": "u6-ew064",
+     "k": "order",
+     "w": [
+      "It's",
+      "not",
+      "very",
+      "sunny",
+      "today",
+      "."
+     ],
+     "why": "not very + adjetivo."
+    },
+    {
+     "id": "u6-ew065",
+     "k": "order",
+     "w": [
+      "Pedro",
+      "is",
+      "a",
+      "pretty",
+      "good",
+      "student",
+      "."
+     ],
+     "why": "a + pretty + adjetivo + sustantivo."
+    },
+    {
+     "id": "u6-ew066",
+     "k": "order",
+     "w": [
+      "The",
+      "city",
+      "is",
+      "really",
+      "beautiful",
+      "."
+     ],
+     "why": "really + adjetivo."
+    },
+    {
+     "id": "u6-ew067",
+     "k": "order",
+     "w": [
+      "My",
+      "apartment",
+      "isn't",
+      "big",
+      "at all",
+      "."
+     ],
+     "why": "isn't + adjetivo + at all."
+    },
+    {
+     "id": "u6-ew068",
+     "k": "order",
+     "w": [
+      "This",
+      "is",
+      "a",
+      "very",
+      "old",
+      "church",
+      "."
+     ],
+     "why": "a + very + adjetivo + sustantivo."
+    },
+    {
+     "id": "u6-ew069",
+     "k": "order",
+     "w": [
+      "The",
+      "food",
+      "isn't",
+      "very",
+      "good",
+      "."
+     ],
+     "why": "isn't very + adjetivo."
+    }
+   ]
+  },
+  {
+   "title": "3 · Pronunciation: el acento de la oración",
+   "note": "En la plataforma subrayas las palabras con acento. Aquí escucha y elige el grupo con acento. Después repite.",
+   "items": [
+    {
+     "id": "u6-ew070",
+     "k": "mc",
+     "say": "It's not very big.",
+     "q": "It's not very big.",
+     "o": [
+      "not · big",
+      "it's · very",
+      "very · it"
+     ],
+     "a": "not · big",
+     "why": "not y el adjetivo."
+    },
+    {
+     "id": "u6-ew071",
+     "k": "mc",
+     "say": "Her house is really nice.",
+     "q": "Her house is really nice.",
+     "o": [
+      "house · really · nice",
+      "her · is",
+      "is · her · house"
+     ],
+     "a": "house · really · nice",
+     "why": "really y nice."
+    },
+    {
+     "id": "u6-ew072",
+     "k": "mc",
+     "say": "The park is pretty quiet.",
+     "q": "The park is pretty quiet.",
+     "o": [
+      "park · pretty · quiet",
+      "the · is",
+      "is · the"
+     ],
+     "a": "park · pretty · quiet",
+     "why": "Sustantivo, modificador y adjetivo."
+    },
+    {
+     "id": "u6-ew073",
+     "k": "mc",
+     "say": "It isn't noisy at all.",
+     "q": "It isn't noisy at all.",
+     "o": [
+      "noisy · all",
+      "it · isn't",
+      "at · it"
+     ],
+     "a": "noisy · all",
+     "why": "\"NOISY at ALL\"."
+    }
+   ]
+  },
+  {
+   "title": "4 · Vocabulary: lugares de la ciudad",
+   "note": "Como en la plataforma: ordena las letras para escribir el lugar.",
+   "items": [
+    {
+     "id": "u6-ew074",
+     "k": "blank",
+     "q": "KRAP → ___",
+     "a": [
+      "park"
+     ],
+     "why": "park = parque."
+    },
+    {
+     "id": "u6-ew075",
+     "k": "blank",
+     "q": "BRARYLI → ___",
+     "a": [
+      "library"
+     ],
+     "why": "library = biblioteca."
+    },
+    {
+     "id": "u6-ew076",
+     "k": "blank",
+     "q": "DUMASTI → ___",
+     "a": [
+      "stadium"
+     ],
+     "why": "stadium = estadio."
+    },
+    {
+     "id": "u6-ew077",
+     "k": "blank",
+     "q": "RETEATH → ___",
+     "a": [
+      "theater"
+     ],
+     "why": "theater = teatro."
+    },
+    {
+     "id": "u6-ew078",
+     "k": "blank",
+     "q": "KETRAM → ___",
+     "a": [
+      "market"
+     ],
+     "why": "market = mercado."
+    },
+    {
+     "id": "u6-ew079",
+     "k": "blank",
+     "q": "GRIDBE → ___",
+     "a": [
+      "bridge"
+     ],
+     "why": "bridge = puente."
+    },
+    {
+     "id": "u6-ew080",
+     "k": "blank",
+     "q": "QUERAS → ___",
+     "a": [
+      "square"
+     ],
+     "why": "square = plaza."
+    },
+    {
+     "id": "u6-ew081",
+     "k": "blank",
+     "q": "DRATHECAL → ___",
+     "a": [
+      "cathedral"
+     ],
+     "why": "cathedral = catedral."
+    }
+   ]
+  },
+  {
+   "title": "5 · Vocabulary: completa las palabras",
+   "note": "Como en la plataforma: completa. La primera letra ya está.",
+   "items": [
+    {
+     "id": "u6-ew082",
+     "k": "blank",
+     "q": "My mom buys fruit at the m___ every morning.",
+     "a": [
+      "arket",
+      "market"
+     ],
+     "show": "market",
+     "why": "market."
+    },
+    {
+     "id": "u6-ew083",
+     "k": "blank",
+     "q": "There are many tall s___ in Zone 10.",
+     "a": [
+      "kyscrapers",
+      "skyscrapers"
+     ],
+     "show": "skyscrapers",
+     "why": "skyscrapers = rascacielos."
+    },
+    {
+     "id": "u6-ew084",
+     "k": "blank",
+     "q": "We watch soccer games at the s___.",
+     "a": [
+      "tadium",
+      "stadium"
+     ],
+     "show": "stadium",
+     "why": "stadium."
+    },
+    {
+     "id": "u6-ew085",
+     "k": "blank",
+     "q": "I borrow books from the l___.",
+     "a": [
+      "ibrary",
+      "library"
+     ],
+     "show": "library",
+     "why": "library = biblioteca."
+    },
+    {
+     "id": "u6-ew086",
+     "k": "blank",
+     "q": "People sit and talk in the main s___ of the town.",
+     "a": [
+      "quare",
+      "square"
+     ],
+     "show": "square",
+     "why": "square = plaza."
+    },
+    {
+     "id": "u6-ew087",
+     "k": "blank",
+     "q": "My uncle works in an o___ building.",
+     "a": [
+      "ffice",
+      "office"
+     ],
+     "show": "office",
+     "why": "office building."
+    },
+    {
+     "id": "u6-ew088",
+     "k": "blank",
+     "q": "There's a concert at the c___ hall tonight.",
+     "a": [
+      "oncert",
+      "concert"
+     ],
+     "show": "concert",
+     "why": "concert hall."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: 6D ---------- */
+U.pages.push({
+ "id": "u6-ewb-6d",
+ "lesson": "eWorkbook",
+ "skill": "6D · Skills",
+ "title": "Como en tu eWorkbook: 6D",
+ "html": "<p class=\"lead\">Un texto sobre Quetzaltenango. A cada párrafo le falta su oración temática (topic sentence).</p>\n<div class=\"reading paras\">\n  <div class=\"rtitle\">Quetzaltenango</div>\n  <p><span class=\"en\" data-n=\"A\">(1) ___ It's in the west of the country, in the mountains. A lot of people call it Xela.</span><span class=\"en\" data-n=\"B\">(2) ___ In the dry season, the days are sunny, but the nights are very cold.</span><span class=\"en\" data-n=\"C\">(3) ___ You can visit the central park, the cathedral, and some old buildings.</span><span class=\"en\" data-n=\"D\">(4) ___ There are many language schools, and students come from all over the world.</span><span class=\"en\" data-n=\"E\">(5) ___ You can go to the hot springs or walk up a volcano.</span></p>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Writing: las oraciones temáticas",
+   "note": "Como en la plataforma: elige la oración temática de cada párrafo.",
+   "items": [
+    {
+     "id": "u6-ew089",
+     "k": "mc",
+     "q": "Paragraph A (1)",
+     "o": [
+      "Quetzaltenango is the second city of Guatemala.",
+      "The weather in Xela is pretty cold.",
+      "The center of the city is very beautiful.",
+      "Xela is a great place to study Spanish.",
+      "There are fun things to do near the city."
+     ],
+     "a": "Quetzaltenango is the second city of Guatemala.",
+     "why": "Presenta la ciudad."
+    },
+    {
+     "id": "u6-ew090",
+     "k": "mc",
+     "q": "Paragraph B (2)",
+     "o": [
+      "Quetzaltenango is the second city of Guatemala.",
+      "The weather in Xela is pretty cold.",
+      "The center of the city is very beautiful.",
+      "Xela is a great place to study Spanish.",
+      "There are fun things to do near the city."
+     ],
+     "a": "The weather in Xela is pretty cold.",
+     "why": "Habla del clima."
+    },
+    {
+     "id": "u6-ew091",
+     "k": "mc",
+     "q": "Paragraph C (3)",
+     "o": [
+      "Quetzaltenango is the second city of Guatemala.",
+      "The weather in Xela is pretty cold.",
+      "The center of the city is very beautiful.",
+      "Xela is a great place to study Spanish.",
+      "There are fun things to do near the city."
+     ],
+     "a": "The center of the city is very beautiful.",
+     "why": "Habla del centro."
+    },
+    {
+     "id": "u6-ew092",
+     "k": "mc",
+     "q": "Paragraph D (4)",
+     "o": [
+      "Quetzaltenango is the second city of Guatemala.",
+      "The weather in Xela is pretty cold.",
+      "The center of the city is very beautiful.",
+      "Xela is a great place to study Spanish.",
+      "There are fun things to do near the city."
+     ],
+     "a": "Xela is a great place to study Spanish.",
+     "why": "Escuelas de idiomas."
+    },
+    {
+     "id": "u6-ew093",
+     "k": "mc",
+     "q": "Paragraph E (5)",
+     "o": [
+      "Quetzaltenango is the second city of Guatemala.",
+      "The weather in Xela is pretty cold.",
+      "The center of the city is very beautiful.",
+      "Xela is a great place to study Spanish.",
+      "There are fun things to do near the city."
+     ],
+     "a": "There are fun things to do near the city.",
+     "why": "Cosas que hacer cerca."
+    }
+   ]
+  },
+  {
+   "title": "2 · Writing: completa",
+   "note": "Como en la plataforma: completa cada oración sobre Antigua con una palabra.",
+   "items": [
+    {
+     "id": "u6-ew094",
+     "k": "blank",
+     "q": "Antigua is a very ___ city. It's more than 400 years old.",
+     "a": [
+      "old"
+     ],
+     "why": "Muy antigua."
+    },
+    {
+     "id": "u6-ew095",
+     "k": "blank",
+     "q": "It ___ near three volcanoes.",
+     "a": [
+      "is",
+      "'s"
+     ],
+     "show": "is",
+     "why": "It is near…"
+    },
+    {
+     "id": "u6-ew096",
+     "k": "blank",
+     "q": "There ___ many old churches.",
+     "a": [
+      "are"
+     ],
+     "why": "There are + plural."
+    },
+    {
+     "id": "u6-ew097",
+     "k": "blank",
+     "q": "The streets are ___ and narrow. (de piedra: viejas, tradicionales)",
+     "a": [
+      "traditional",
+      "old"
+     ],
+     "show": "traditional",
+     "why": "traditional streets."
+    },
+    {
+     "id": "u6-ew098",
+     "k": "blank",
+     "q": "Many tourists ___ the city every year.",
+     "a": [
+      "visit"
+     ],
+     "why": "visit = visitar."
+    },
+    {
+     "id": "u6-ew099",
+     "k": "blank",
+     "q": "It's a ___ place to take photos. (genial)",
+     "a": [
+      "great",
+      "beautiful",
+      "good",
+      "nice"
+     ],
+     "show": "great",
+     "why": "great place."
+    }
+   ]
+  },
+  {
+   "title": "3 · Writing: tu ciudad",
+   "note": "En la plataforma escribes sobre una ciudad que conoces. Aquí elige la mejor oración temática; después escribe tu texto en tu cuaderno.",
+   "items": [
+    {
+     "id": "u6-ew100",
+     "k": "mc",
+     "q": "Para empezar un párrafo sobre la comida:",
+     "o": [
+      "The food in my city is fantastic.",
+      "I eat tortillas.",
+      "It is very."
+     ],
+     "a": "The food in my city is fantastic.",
+     "why": "Presenta el tema del párrafo."
+    },
+    {
+     "id": "u6-ew101",
+     "k": "mc",
+     "q": "Para empezar un párrafo sobre los lugares:",
+     "o": [
+      "There are many interesting places to visit.",
+      "The museum.",
+      "I go."
+     ],
+     "a": "There are many interesting places to visit.",
+     "why": "Presenta el tema."
+    },
+    {
+     "id": "u6-ew102",
+     "k": "mc",
+     "q": "Para empezar un párrafo sobre el clima:",
+     "o": [
+      "The weather is warm all year.",
+      "Yesterday rain.",
+      "Is sunny."
+     ],
+     "a": "The weather is warm all year.",
+     "why": "Presenta el tema."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 6 ---------- */
+U.pages.push({
+ "id": "u6-ewb-rev",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 6",
+ "title": "Como en tu eWorkbook: Review 6",
+ "html": "<p class=\"lead\">Un podcast visita una casa poco común. Las tres actividades usan el mismo audio.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Listening: ¿qué tiene de raro?",
+   "note": "Como en la plataforma: escucha y elige.",
+   "audio": {
+    "label": "Podcast: An unusual house",
+    "say": [
+     "Today we're visiting Sara and Mario. They live in Guatemala City, and their house is very unusual: it's made of plastic bottles!",
+     "There are six thousand bottles in the walls.",
+     "The house has a kitchen, a living room, two bedrooms, and a bathroom.",
+     "Mario says: It's cheap, and it's good for the planet.",
+     "Sara loves the house because it's cool in the hot season."
+    ]
+   },
+   "items": [
+    {
+     "id": "u6-ew103",
+     "k": "mc",
+     "q": "What is unusual about the house?",
+     "o": [
+      "It's made of plastic bottles.",
+      "There is no furniture.",
+      "It's very dirty."
+     ],
+     "a": "It's made of plastic bottles.",
+     "why": "\"it's made of plastic bottles!\""
+    }
+   ]
+  },
+  {
+   "title": "2 · Listening: ¿verdadero o falso?",
+   "note": "Como en la plataforma: escucha otra vez y elige.",
+   "items": [
+    {
+     "id": "u6-ew104",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Sara and Mario live in the country.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "Viven en la Ciudad de Guatemala."
+    },
+    {
+     "id": "u6-ew105",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "There are bottles in the walls.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "\"bottles in the walls\"."
+    },
+    {
+     "id": "u6-ew106",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "There are six hundred bottles.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "Hay seis mil."
+    },
+    {
+     "id": "u6-ew107",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The house has two bedrooms.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "\"two bedrooms\"."
+    },
+    {
+     "id": "u6-ew108",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The house has two bathrooms.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "Tiene un baño."
+    },
+    {
+     "id": "u6-ew109",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Mario thinks the house is expensive.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "\"It's cheap\"."
+    },
+    {
+     "id": "u6-ew110",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Sara likes the house.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "\"Sara loves the house\"."
+    },
+    {
+     "id": "u6-ew111",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The house is hot in the hot season.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "\"it's cool in the hot season\"."
+    }
+   ]
+  },
+  {
+   "title": "3 · Listening: las partes de la casa",
+   "note": "Como en la plataforma: escucha otra vez y marca las partes de la casa que mencionan.",
+   "items": [
+    {
+     "id": "u6-ew112",
+     "k": "check",
+     "q": "Which rooms do they mention? (1)",
+     "o": [
+      "kitchen",
+      "dining room",
+      "bedroom",
+      "backyard"
+     ],
+     "a": [
+      "kitchen",
+      "bedroom"
+     ],
+     "why": "No mencionan comedor ni patio."
+    },
+    {
+     "id": "u6-ew113",
+     "k": "check",
+     "q": "Which rooms do they mention? (2)",
+     "o": [
+      "living room",
+      "bathroom",
+      "hall",
+      "basement"
+     ],
+     "a": [
+      "living room",
+      "bathroom"
+     ],
+     "why": "No mencionan pasillo ni sótano."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 6 (lectura) ---------- */
+U.pages.push({
+ "id": "u6-ewb-rev-r",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 6",
+ "title": "Como en tu eWorkbook: Review 6 (lectura)",
+ "html": "<p class=\"lead\">Un blog sobre un fin de semana en Antigua.</p>\n<div class=\"reading paras\">\n  <div class=\"rtitle\">A weekend in Antigua</div>\n  <p><span class=\"en\" data-n=\"1\">Antigua is a beautiful old city near three volcanoes. The streets are narrow and traditional, and the buildings are yellow, red, and blue.</span><span class=\"en\" data-n=\"2\">Don't miss the central park. There's a famous fountain, and people sit there and talk. Across from the park, there's a big cathedral.</span><span class=\"en\" data-n=\"3\">For food, go to the market. It's noisy, but the fruit is cheap and delicious.</span><span class=\"en\" data-n=\"4\">In the evening, walk up to the hill above the city. You can see the volcanoes and all the city lights. It's really beautiful!</span></p>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Reading: ¿qué párrafo?",
+   "note": "En la plataforma pones las fotos con su párrafo. Aquí elige el párrafo de cada foto.",
+   "items": [
+    {
+     "id": "u6-ew114",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "A photo of fruit at the market",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": "3",
+     "why": "Párrafo 3."
+    },
+    {
+     "id": "u6-ew115",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "A photo of colorful old buildings",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": "1",
+     "why": "Párrafo 1."
+    },
+    {
+     "id": "u6-ew116",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "A photo of the city at night",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": "4",
+     "why": "Párrafo 4."
+    },
+    {
+     "id": "u6-ew117",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "A photo of a fountain",
+     "o": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": "2",
+     "why": "Párrafo 2."
+    }
+   ]
+  },
+  {
+   "title": "2 · Reading: elige la opción correcta",
+   "note": "Como en la plataforma: completa según el blog.",
+   "items": [
+    {
+     "id": "u6-ew118",
+     "k": "mc",
+     "q": "Antigua is near ___",
+     "o": [
+      "three volcanoes.",
+      "the beach.",
+      "a big lake."
+     ],
+     "a": "three volcanoes.",
+     "why": "Párrafo 1."
+    },
+    {
+     "id": "u6-ew119",
+     "k": "mc",
+     "q": "The streets in Antigua are ___",
+     "o": [
+      "narrow.",
+      "wide.",
+      "modern."
+     ],
+     "a": "narrow.",
+     "why": "Párrafo 1."
+    },
+    {
+     "id": "u6-ew120",
+     "k": "mc",
+     "q": "In the central park, there's a ___",
+     "o": [
+      "fountain.",
+      "market.",
+      "stadium."
+     ],
+     "a": "fountain.",
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u6-ew121",
+     "k": "mc",
+     "q": "The cathedral is ___ the park.",
+     "o": [
+      "across from",
+      "behind",
+      "in"
+     ],
+     "a": "across from",
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u6-ew122",
+     "k": "mc",
+     "q": "The market is ___",
+     "o": [
+      "noisy.",
+      "quiet.",
+      "expensive."
+     ],
+     "a": "noisy.",
+     "why": "Párrafo 3."
+    },
+    {
+     "id": "u6-ew123",
+     "k": "mc",
+     "q": "From the hill, you can see ___",
+     "o": [
+      "the volcanoes.",
+      "the sea.",
+      "the stadium."
+     ],
+     "a": "the volcanoes.",
+     "why": "Párrafo 4."
+    }
+   ]
+  }
+ ]
 });
 
 /* ---------- Ejercicios del libro ---------- */

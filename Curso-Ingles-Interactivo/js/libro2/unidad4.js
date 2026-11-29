@@ -219,7 +219,7 @@ U.pages.push({
 
 /* ---------- 4C Participios ---------- */
 U.pages.push({
-  id: 'b2u4-participios', lesson: '4C', skill: 'Vocabulario', title: 'Participios irregulares y sus vocales',
+  id: 'b2u4-participios', lesson: '4C', skill: 'Pronunciación', title: 'Participios irregulares y sus vocales',
   html: `
 <p class="lead">En SB p.35 (ejercicio 4) unes la forma base, el pasado y el participio. Algunos participios son <b>iguales al pasado</b>; otros son distintos. La lista completa está en SB p.119 y en el apéndice del Libro 1.</p>
 <div class="tbl-wrap"><table class="tbl">
