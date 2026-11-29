@@ -511,81 +511,1916 @@ U.pages.push({
   ]
 });
 
-/* ---------- Como en tu eWorkbook: 8A y 8B ---------- */
+/* ---------- Como en tu eWorkbook: 8A ---------- */
 U.pages.push({
-  id: 'u8-wb-8ab', lesson: 'eWorkbook', skill: '8A y 8B · WB p.164–165', title: 'Como en tu eWorkbook: 8A y 8B',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de tu eWorkbook (Workbook p.164–165). La Unidad 8 aún no la haces en la plataforma: practica aquí primero y después hazla allá.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. was, were, there was, there were', note: 'Como WB 8A, ejercicio 1.', items: [
-      { id: 'u8-w01', k: 'mc', q: 'The test ___ easy. I got 100%!', o: ['were', 'was'], a: 'was', why: 'The test = it → was.' },
-      { id: 'u8-w02', k: 'mc', q: "My grandparents ___ rich, but they were happy.", o: ["weren't", "wasn't"], a: "weren't", why: 'They → weren\'t.' },
-      { id: 'u8-w03', k: 'mc', q: 'It was a cold day, so there ___ many people in the park.', o: ["wasn't", "weren't"], a: "weren't", why: 'people es plural: there weren\'t.' },
-      { id: 'u8-w04', k: 'mc', q: 'There ___ a TV in my room when I was a child.', o: ['was', 'were'], a: 'was', why: 'Una tele: there was.' }
-    ]},
-    { title: 'B. Pasado de verbos irregulares', note: 'Como WB 8A, ejercicio 2: completa el relato.', items: [
-      { id: 'u8-w05', k: 'blank', q: 'Last summer, I ___ (go) to Petén with my family.', a: ['went'], why: 'go → went.' },
-      { id: 'u8-w06', k: 'blank', q: 'We ___ (have) a really good time.', a: ['had'], why: 'have → had.' },
-      { id: 'u8-w07', k: 'blank', q: 'We ___ (see) the temples of Tikal.', a: ['saw'], why: 'see → saw.' },
-      { id: 'u8-w08', k: 'blank', q: 'I ___ (take) a lot of photos.', a: ['took'], why: 'take → took.' },
-      { id: 'u8-w09', k: 'blank', q: 'I ___ (buy) a hat at the market.', a: ['bought'], why: 'buy → bought.' },
-      { id: 'u8-w10', k: 'blank', q: 'We ___ (eat) some fantastic meals.', a: ['ate'], why: 'eat → ate.' },
-      { id: 'u8-w11', k: 'blank', q: 'We ___ (come) home on Sunday.', a: ['came'], why: 'come → came.' }
-    ]},
-    { title: 'C. Inventos', note: 'Como WB 8A, ejercicios 3 y 4.', items: [
-      { id: 'u8-w12', k: 'mc', q: "I can't live without my ___. I call my friends and play games on it.", o: ['smartphone', 'toaster', 'dishwasher'], a: 'smartphone', why: 'smartphone = teléfono inteligente.' },
-      { id: 'u8-w13', k: 'mc', q: 'I make toast for breakfast in the ___.', o: ['toaster', 'freezer', 'GPS'], a: 'toaster', why: 'toaster = tostadora.' },
-      { id: 'u8-w14', k: 'mc', q: 'You put plates and cups in this, and it washes them.', o: ['dishwasher', 'dryer', 'microwave'], a: 'dishwasher', why: 'dishwasher = lavaplatos.' },
-      { id: 'u8-w15', k: 'mc', q: 'You keep ice cream in this.', o: ['freezer', 'toaster', 'laptop'], a: 'freezer', why: 'freezer = congelador.' }
-    ]},
-    { title: 'D. Etapas de la vida, irregulares y frases', note: 'Como WB 8B, ejercicios 1, 4 y 5.', items: [
-      { id: 'u8-w16', k: 'write', instr: 'Ordena las letras para formar una etapa de la vida:', q: 'G E T · D E I R R A M', a: ['get married'], why: 'get married = casarse.' },
-      { id: 'u8-w17', k: 'write', instr: 'Ordena las letras para formar una etapa de la vida:', q: 'E R I T E R', a: ['retire'], why: 'retire = jubilarse.' },
-      { id: 'u8-w18', k: 'write', instr: 'Ordena las letras para formar una etapa de la vida:', q: 'E B · B R O N', a: ['be born'], why: 'be born = nacer.' },
-      { id: 'u8-w19', k: 'write', instr: 'Escribe el pasado:', q: 'begin', a: ['began'], why: 'begin → began.' },
-      { id: 'u8-w20', k: 'write', instr: 'Escribe el pasado:', q: 'know', a: ['knew'], why: 'know → knew.' },
-      { id: 'u8-w21', k: 'write', instr: 'Escribe el pasado:', q: 'think', a: ['thought'], why: 'think → thought.' },
-      { id: 'u8-w22', k: 'write', instr: 'Ordena las palabras para formar la frase:', q: 'for / bye / now', a: ['Bye for now'], show: 'Bye for now!', why: 'Frase hecha: Bye for now!' },
-      { id: 'u8-w23', k: 'write', instr: 'Ordena las palabras para formar la frase:', q: 'course / you / of / can', a: ['Of course you can'], show: 'Of course you can!', why: 'Frase hecha: Of course you can!' }
-    ]}
-  ]
+ "id": "u8-ewb-8a",
+ "lesson": "eWorkbook",
+ "skill": "8A · Language",
+ "title": "Como en tu eWorkbook: 8A",
+ "html": "<p class=\"lead\">Las mismas actividades de tu plataforma (<i>Level 1 eWorkbook</i>, Unit 8), en el mismo orden y con el mismo tipo de respuesta, pero con oraciones nuevas. Esta unidad aún no la has hecho en la plataforma.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: was o were",
+   "note": "Como en la plataforma: elige la forma correcta.",
+   "items": [
+    {
+     "id": "u8-ew001",
+     "k": "mc",
+     "q": "My grandparents ___ farmers.",
+     "o": [
+      "were",
+      "was",
+      "wasn't"
+     ],
+     "a": "were",
+     "why": "they → were."
+    },
+    {
+     "id": "u8-ew002",
+     "k": "mc",
+     "q": "The movie ___ very long. Three hours!",
+     "o": [
+      "was",
+      "were",
+      "weren't"
+     ],
+     "a": "was",
+     "why": "it → was."
+    },
+    {
+     "id": "u8-ew003",
+     "k": "mc",
+     "q": "We ___ at home yesterday. We were at the beach.",
+     "o": [
+      "weren't",
+      "wasn't",
+      "was"
+     ],
+     "a": "weren't",
+     "why": "we → weren't."
+    },
+    {
+     "id": "u8-ew004",
+     "k": "mc",
+     "q": "There ___ a TV in my room when I was a child.",
+     "o": [
+      "wasn't",
+      "weren't",
+      "were"
+     ],
+     "a": "wasn't",
+     "why": "Singular: there wasn't."
+    },
+    {
+     "id": "u8-ew005",
+     "k": "mc",
+     "q": "There ___ two cars in the garage.",
+     "o": [
+      "were",
+      "was",
+      "wasn't"
+     ],
+     "a": "were",
+     "why": "Plural: there were."
+    },
+    {
+     "id": "u8-ew006",
+     "k": "mc",
+     "q": "I ___ tired, so I went to bed early.",
+     "o": [
+      "was",
+      "were",
+      "weren't"
+     ],
+     "a": "was",
+     "why": "I → was."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: el pasado simple",
+   "note": "Como en la plataforma: completa con el pasado simple del verbo entre paréntesis.",
+   "items": [
+    {
+     "id": "u8-ew007",
+     "k": "blank",
+     "q": "Last month, I ___ (be) in Petén.",
+     "a": [
+      "was"
+     ],
+     "why": "I → was."
+    },
+    {
+     "id": "u8-ew008",
+     "k": "blank",
+     "q": "I ___ (go) with my cousins.",
+     "a": [
+      "went"
+     ],
+     "why": "go → went."
+    },
+    {
+     "id": "u8-ew009",
+     "k": "blank",
+     "q": "We ___ (have) a great time.",
+     "a": [
+      "had"
+     ],
+     "why": "have → had."
+    },
+    {
+     "id": "u8-ew010",
+     "k": "blank",
+     "q": "We ___ (see) the pyramids at Tikal.",
+     "a": [
+      "saw"
+     ],
+     "why": "see → saw."
+    },
+    {
+     "id": "u8-ew011",
+     "k": "blank",
+     "q": "My cousin ___ (take) a lot of photos.",
+     "a": [
+      "took"
+     ],
+     "why": "take → took."
+    },
+    {
+     "id": "u8-ew012",
+     "k": "blank",
+     "q": "We ___ (eat) fish next to the lake.",
+     "a": [
+      "ate"
+     ],
+     "why": "eat → ate."
+    },
+    {
+     "id": "u8-ew013",
+     "k": "blank",
+     "q": "We ___ (not / sleep) much. It was very hot!",
+     "a": [
+      "didn't sleep",
+      "did not sleep"
+     ],
+     "show": "didn't sleep",
+     "why": "didn't + verbo."
+    },
+    {
+     "id": "u8-ew014",
+     "k": "blank",
+     "q": "I ___ (buy) a hat for my mom.",
+     "a": [
+      "bought"
+     ],
+     "why": "buy → bought."
+    }
+   ]
+  },
+  {
+   "title": "3 · Pronunciation: el acento con was y were",
+   "note": "En la plataforma subrayas las palabras con acento. Aquí escucha y elige el grupo con acento: was y were van débiles. Después repite.",
+   "items": [
+    {
+     "id": "u8-ew015",
+     "k": "mc",
+     "say": "My dad was a teacher.",
+     "q": "My dad was a teacher.",
+     "o": [
+      "dad · teacher",
+      "my · was",
+      "was · a"
+     ],
+     "a": "dad · teacher",
+     "why": "was débil."
+    },
+    {
+     "id": "u8-ew016",
+     "k": "mc",
+     "say": "We were in Xela.",
+     "q": "We were in Xela.",
+     "o": [
+      "Xela",
+      "we · were",
+      "were · in"
+     ],
+     "a": "Xela",
+     "why": "were débil."
+    },
+    {
+     "id": "u8-ew017",
+     "k": "mc",
+     "say": "The food was delicious.",
+     "q": "The food was delicious.",
+     "o": [
+      "food · delicious",
+      "the · was",
+      "was · the"
+     ],
+     "a": "food · delicious",
+     "why": "was débil."
+    },
+    {
+     "id": "u8-ew018",
+     "k": "mc",
+     "say": "It wasn't very cold.",
+     "q": "It wasn't very cold.",
+     "o": [
+      "wasn't · cold",
+      "it · very",
+      "it · was"
+     ],
+     "a": "wasn't · cold",
+     "why": "wasn't es fuerte."
+    },
+    {
+     "id": "u8-ew019",
+     "k": "mc",
+     "say": "They weren't at home.",
+     "q": "They weren't at home.",
+     "o": [
+      "weren't · home",
+      "they · at",
+      "at · they"
+     ],
+     "a": "weren't · home",
+     "why": "weren't es fuerte."
+    }
+   ]
+  },
+  {
+   "title": "4 · Vocabulary: los inventos",
+   "note": "Como en la plataforma: completa con las palabras del cuadro.",
+   "bank": [
+    "CD player",
+    "digital camera",
+    "dishwasher",
+    "laptop",
+    "microwave",
+    "toaster",
+    "washing machine"
+   ],
+   "items": [
+    {
+     "id": "u8-ew020",
+     "k": "drop",
+     "q": "I can't live without my ___. I use it for school and for work.",
+     "o": [
+      "CD player",
+      "digital camera",
+      "dishwasher",
+      "laptop",
+      "microwave",
+      "toaster",
+      "washing machine"
+     ],
+     "a": "laptop",
+     "why": "laptop = computadora portátil."
+    },
+    {
+     "id": "u8-ew021",
+     "k": "drop",
+     "q": "Heat your food in the ___. It only takes two minutes.",
+     "o": [
+      "CD player",
+      "digital camera",
+      "dishwasher",
+      "laptop",
+      "microwave",
+      "toaster",
+      "washing machine"
+     ],
+     "a": "microwave",
+     "why": "microwave = microondas."
+    },
+    {
+     "id": "u8-ew022",
+     "k": "drop",
+     "q": "Put the bread in the ___ for breakfast.",
+     "o": [
+      "CD player",
+      "digital camera",
+      "dishwasher",
+      "laptop",
+      "microwave",
+      "toaster",
+      "washing machine"
+     ],
+     "a": "toaster",
+     "why": "toaster = tostadora."
+    },
+    {
+     "id": "u8-ew023",
+     "k": "drop",
+     "q": "My grandma takes great photos with her ___.",
+     "o": [
+      "CD player",
+      "digital camera",
+      "dishwasher",
+      "laptop",
+      "microwave",
+      "toaster",
+      "washing machine"
+     ],
+     "a": "digital camera",
+     "why": "digital camera."
+    },
+    {
+     "id": "u8-ew024",
+     "k": "drop",
+     "q": "We don't wash the plates by hand. We have a ___.",
+     "o": [
+      "CD player",
+      "digital camera",
+      "dishwasher",
+      "laptop",
+      "microwave",
+      "toaster",
+      "washing machine"
+     ],
+     "a": "dishwasher",
+     "why": "dishwasher = lavaplatos."
+    },
+    {
+     "id": "u8-ew025",
+     "k": "drop",
+     "q": "My dad still listens to music on his old ___.",
+     "o": [
+      "CD player",
+      "digital camera",
+      "dishwasher",
+      "laptop",
+      "microwave",
+      "toaster",
+      "washing machine"
+     ],
+     "a": "CD player",
+     "why": "CD player."
+    },
+    {
+     "id": "u8-ew026",
+     "k": "drop",
+     "q": "Put your dirty clothes in the ___.",
+     "o": [
+      "CD player",
+      "digital camera",
+      "dishwasher",
+      "laptop",
+      "microwave",
+      "toaster",
+      "washing machine"
+     ],
+     "a": "washing machine",
+     "why": "washing machine = lavadora."
+    }
+   ]
+  },
+  {
+   "title": "5 · Vocabulary: completa la conversación",
+   "note": "Como en la plataforma: completa la conversación con la palabra correcta.",
+   "items": [
+    {
+     "id": "u8-ew027",
+     "k": "blank",
+     "q": "Abuela: When I was a child, there wasn't a lot of ___. (tecnología)",
+     "a": [
+      "technology"
+     ],
+     "why": "technology."
+    },
+    {
+     "id": "u8-ew028",
+     "k": "blank",
+     "q": "Abuela: We had a black and white ___.",
+     "a": [
+      "TV",
+      "television"
+     ],
+     "show": "TV",
+     "why": "black and white TV."
+    },
+    {
+     "id": "u8-ew029",
+     "k": "blank",
+     "q": "Nieto: Really? There was no ___ TV?",
+     "a": [
+      "color"
+     ],
+     "why": "color TV."
+    },
+    {
+     "id": "u8-ew030",
+     "k": "blank",
+     "q": "Abuela: No! And we didn't have a ___. We washed our clothes by hand. (lavadora)",
+     "a": [
+      "washing machine"
+     ],
+     "why": "washing machine."
+    },
+    {
+     "id": "u8-ew031",
+     "k": "blank",
+     "q": "Nieto: Did you have a ___? (refrigeradora)",
+     "a": [
+      "fridge",
+      "refrigerator"
+     ],
+     "show": "fridge",
+     "why": "fridge."
+    },
+    {
+     "id": "u8-ew032",
+     "k": "blank",
+     "q": "Abuela: Yes, but it was small. And we listened to the ___ every night.",
+     "a": [
+      "radio"
+     ],
+     "why": "radio."
+    }
+   ]
+  }
+ ]
 });
 
-/* ---------- Como en tu eWorkbook: 8C y 8D ---------- */
+/* ---------- Como en tu eWorkbook: 8B ---------- */
 U.pages.push({
-  id: 'u8-wb-8cd', lesson: 'eWorkbook', skill: '8C y 8D · WB p.166–167', title: 'Como en tu eWorkbook: 8C y 8D',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de WB 8C y 8D (p.166–167): expresiones de tiempo, verbos regulares, el sonido de -ed y secuenciadores.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. last, ago, yesterday o in', note: 'Como WB 8C, ejercicio 1.', items: [
-      { id: 'u8-w24', k: 'mc', keepOrder: true, q: '___ week', o: ['last', 'ago', 'yesterday', 'in'], a: 'last', why: 'last week.' },
-      { id: 'u8-w25', k: 'mc', keepOrder: true, q: 'two days ___', o: ['last', 'ago', 'yesterday', 'in'], a: 'ago', why: 'tiempo + ago.' },
-      { id: 'u8-w26', k: 'mc', keepOrder: true, q: '___ 1998', o: ['last', 'ago', 'yesterday', 'in'], a: 'in', why: 'in + año.' },
-      { id: 'u8-w27', k: 'mc', keepOrder: true, q: '___ afternoon', o: ['last', 'ago', 'yesterday', 'in'], a: 'yesterday', why: 'yesterday afternoon.' },
-      { id: 'u8-w28', k: 'mc', keepOrder: true, q: '___ night', o: ['last', 'ago', 'yesterday', 'in'], a: 'last', why: 'last night, nunca yesterday night.' },
-      { id: 'u8-w29', k: 'mc', keepOrder: true, q: '___ the 21st century', o: ['last', 'ago', 'yesterday', 'in'], a: 'in', why: 'in + siglo.' }
-    ]},
-    { title: 'B. Verbos regulares', note: 'Como WB 8C, ejercicios 2 y 3.', items: [
-      { id: 'u8-w30', k: 'blank', q: 'It was a great party. We ___ (dance) all night.', a: ['danced'], why: 'Termina en e: + d.' },
-      { id: 'u8-w31', k: 'blank', q: 'I ___ (study) really hard for the exam.', a: ['studied'], why: 'Consonante + y: ied.' },
-      { id: 'u8-w32', k: 'blank', q: "They ___ (plan) a big party for Ana's birthday.", a: ['planned'], why: 'plan duplica la n.' },
-      { id: 'u8-w33', k: 'blank', q: 'I ___ (not like) the movie, but my sister loved it.', a: ["didn't like", 'did not like'], why: "didn't + verbo base." },
-      { id: 'u8-w34', k: 'blank', q: 'I ___ (call) you last night, but there was no answer.', a: ['called'], why: 'call → called.' },
-      { id: 'u8-w35', k: 'blank', q: 'She went shopping, but she ___ (not save) any money.', a: ["didn't save", 'did not save'], why: "didn't + verbo base." }
-    ]},
-    { title: 'C. ¿Cómo suena la -ed?', note: 'Como WB 8C, ejercicio 5.', items: [
-      { id: 'u8-w36', k: 'mc', keepOrder: true, q: 'needed', o: ['/t/', '/d/', '/ɪd/'], a: '/ɪd/', why: 'Termina en d: una sílaba más, nee-ded.' },
-      { id: 'u8-w37', k: 'mc', keepOrder: true, q: 'cooked', o: ['/t/', '/d/', '/ɪd/'], a: '/t/', why: 'Después de k: /t/, "cukt".' },
-      { id: 'u8-w38', k: 'mc', keepOrder: true, q: 'lived', o: ['/t/', '/d/', '/ɪd/'], a: '/d/', why: 'Después de v (sonoro): /d/.' },
-      { id: 'u8-w39', k: 'mc', keepOrder: true, q: 'watched', o: ['/t/', '/d/', '/ɪd/'], a: '/t/', why: 'Después de ch: /t/.' },
-      { id: 'u8-w40', k: 'mc', keepOrder: true, q: 'started', o: ['/t/', '/d/', '/ɪd/'], a: '/ɪd/', why: 'Termina en t: star-ted.' }
-    ]},
-    { title: 'D. Secuenciadores', note: 'Como WB 8D, ejercicio 2.', items: [
-      { id: 'u8-w41', k: 'blank', q: 'I had a busy day. ___, I went to the bank.', a: ['First'], why: 'El primer hecho: First.' },
-      { id: 'u8-w42', k: 'blank', q: '___ the bank, I had lunch with my sister.', a: ['After'], why: 'After + sustantivo.' },
-      { id: 'u8-w43', k: 'blank', q: 'I always have a coffee ___ I start work.', a: ['before'], why: 'before + oración.' },
-      { id: 'u8-w44', k: 'blank', q: 'I worked all afternoon. ___, at 9 p.m., I went home.', a: ['Later', 'Then'], why: 'Later (o Then) para el siguiente hecho.' },
-      { id: 'u8-w45', k: 'mc', q: 'Para planear tu historia, "When did it happen?" pregunta…', o: ['cuándo pasó', 'dónde estabas', 'cómo te sentiste'], a: 'cuándo pasó', why: 'When = cuándo.' }
-    ]}
-  ]
+ "id": "u8-ewb-8b",
+ "lesson": "eWorkbook",
+ "skill": "8B · Skills",
+ "title": "Como en tu eWorkbook: 8B",
+ "html": "<p class=\"lead\">Las etapas de la vida y los números, fechas y precios al escuchar.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Listening: ordena las letras",
+   "note": "Como en la plataforma: ordena las letras para escribir la etapa de la vida.",
+   "items": [
+    {
+     "id": "u8-ew033",
+     "k": "blank",
+     "q": "EB NORB → ___",
+     "a": [
+      "be born"
+     ],
+     "why": "be born = nacer."
+    },
+    {
+     "id": "u8-ew034",
+     "k": "blank",
+     "q": "TEG DARRIME → ___",
+     "a": [
+      "get married"
+     ],
+     "why": "get married = casarse."
+    },
+    {
+     "id": "u8-ew035",
+     "k": "blank",
+     "q": "TEG A GREEDE → ___",
+     "a": [
+      "get a degree"
+     ],
+     "why": "get a degree = graduarse."
+    },
+    {
+     "id": "u8-ew036",
+     "k": "blank",
+     "q": "TEG A BOJ → ___",
+     "a": [
+      "get a job"
+     ],
+     "why": "get a job."
+    },
+    {
+     "id": "u8-ew037",
+     "k": "blank",
+     "q": "VEHA A LYIMAF → ___",
+     "a": [
+      "have a family"
+     ],
+     "why": "have a family."
+    },
+    {
+     "id": "u8-ew038",
+     "k": "blank",
+     "q": "OG OT LEGLOCE → ___",
+     "a": [
+      "go to college"
+     ],
+     "why": "go to college."
+    },
+    {
+     "id": "u8-ew039",
+     "k": "blank",
+     "q": "TRATS LOHOSC → ___",
+     "a": [
+      "start school"
+     ],
+     "why": "start school."
+    }
+   ]
+  },
+  {
+   "title": "2 · Listening: las etapas que oyes",
+   "note": "Como en la plataforma: escucha la vida de don Mario y marca las etapas que oyes.",
+   "audio": {
+    "label": "Don Mario",
+    "say": [
+     "Don Mario was born in Mazatenango in 1950.",
+     "He finished school when he was seventeen.",
+     "In 1968, he got a job in a bank.",
+     "He got married in 1975, and he had a family: two daughters.",
+     "He retired in 2015.",
+     "Last year, he wrote a book about his life. It costs ninety-five quetzales."
+    ]
+   },
+   "items": [
+    {
+     "id": "u8-ew040",
+     "k": "check",
+     "q": "Which life stages do you hear? (1)",
+     "o": [
+      "be born",
+      "go to college",
+      "get married",
+      "finish school"
+     ],
+     "a": [
+      "be born",
+      "get married",
+      "finish school"
+     ],
+     "why": "No fue a la universidad."
+    },
+    {
+     "id": "u8-ew041",
+     "k": "check",
+     "q": "Which life stages do you hear? (2)",
+     "o": [
+      "have a family",
+      "get divorced",
+      "retire"
+     ],
+     "a": [
+      "have a family",
+      "retire"
+     ],
+     "why": "No se divorció."
+    }
+   ]
+  },
+  {
+   "title": "3 · Listening: números, fechas y precios",
+   "note": "Como en la plataforma: escucha otra vez y completa con números.",
+   "items": [
+    {
+     "id": "u8-ew042",
+     "k": "blank",
+     "q": "Don Mario was born in ___.",
+     "a": [
+      "1950"
+     ],
+     "why": "nineteen fifty."
+    },
+    {
+     "id": "u8-ew043",
+     "k": "blank",
+     "q": "He finished school when he was ___.",
+     "a": [
+      "17",
+      "seventeen"
+     ],
+     "show": "17",
+     "why": "seventeen."
+    },
+    {
+     "id": "u8-ew044",
+     "k": "blank",
+     "q": "He got a job in a bank in ___.",
+     "a": [
+      "1968"
+     ],
+     "why": "nineteen sixty-eight."
+    },
+    {
+     "id": "u8-ew045",
+     "k": "blank",
+     "q": "He got married in ___.",
+     "a": [
+      "1975"
+     ],
+     "why": "nineteen seventy-five."
+    },
+    {
+     "id": "u8-ew046",
+     "k": "blank",
+     "q": "He had ___ daughters.",
+     "a": [
+      "2",
+      "two"
+     ],
+     "show": "two",
+     "why": "two daughters."
+    },
+    {
+     "id": "u8-ew047",
+     "k": "blank",
+     "q": "He retired in ___.",
+     "a": [
+      "2015"
+     ],
+     "why": "twenty fifteen."
+    },
+    {
+     "id": "u8-ew048",
+     "k": "blank",
+     "q": "His book costs Q___.",
+     "a": [
+      "95",
+      "ninety-five"
+     ],
+     "show": "95",
+     "why": "ninety-five quetzales."
+    }
+   ]
+  },
+  {
+   "title": "4 · Listening: pasados irregulares",
+   "note": "Como en la plataforma: escribe el pasado irregular.",
+   "items": [
+    {
+     "id": "u8-ew049",
+     "k": "write",
+     "instr": "Pasado de:",
+     "q": "write",
+     "a": [
+      "wrote"
+     ],
+     "show": "wrote.",
+     "why": "write → wrote."
+    },
+    {
+     "id": "u8-ew050",
+     "k": "write",
+     "instr": "Pasado de:",
+     "q": "get",
+     "a": [
+      "got"
+     ],
+     "show": "got.",
+     "why": "get → got."
+    },
+    {
+     "id": "u8-ew051",
+     "k": "write",
+     "instr": "Pasado de:",
+     "q": "have",
+     "a": [
+      "had"
+     ],
+     "show": "had.",
+     "why": "have → had."
+    },
+    {
+     "id": "u8-ew052",
+     "k": "write",
+     "instr": "Pasado de:",
+     "q": "go",
+     "a": [
+      "went"
+     ],
+     "show": "went.",
+     "why": "go → went."
+    },
+    {
+     "id": "u8-ew053",
+     "k": "write",
+     "instr": "Pasado de:",
+     "q": "meet",
+     "a": [
+      "met"
+     ],
+     "show": "met.",
+     "why": "meet → met."
+    },
+    {
+     "id": "u8-ew054",
+     "k": "write",
+     "instr": "Pasado de:",
+     "q": "make",
+     "a": [
+      "made"
+     ],
+     "show": "made.",
+     "why": "make → made."
+    },
+    {
+     "id": "u8-ew055",
+     "k": "write",
+     "instr": "Pasado de:",
+     "q": "come",
+     "a": [
+      "came"
+     ],
+     "show": "came.",
+     "why": "come → came."
+    },
+    {
+     "id": "u8-ew056",
+     "k": "write",
+     "instr": "Pasado de:",
+     "q": "know",
+     "a": [
+      "knew"
+     ],
+     "show": "knew.",
+     "why": "know → knew."
+    }
+   ]
+  },
+  {
+   "title": "5 · Listening: frases hechas",
+   "note": "Como en la plataforma: toca las palabras en orden para formar la frase hecha.",
+   "items": [
+    {
+     "id": "u8-ew057",
+     "k": "order",
+     "w": [
+      "I'm",
+      "just",
+      "in",
+      "time",
+      "!"
+     ],
+     "why": "Llegué justo a tiempo."
+    },
+    {
+     "id": "u8-ew058",
+     "k": "order",
+     "w": [
+      "First",
+      "of",
+      "all",
+      ","
+     ],
+     "why": "Primero que todo."
+    },
+    {
+     "id": "u8-ew059",
+     "k": "order",
+     "w": [
+      "Of",
+      "course",
+      "you",
+      "can",
+      "!"
+     ],
+     "why": "¡Claro que puedes!"
+    },
+    {
+     "id": "u8-ew060",
+     "k": "order",
+     "w": [
+      "What",
+      "do",
+      "you",
+      "do",
+      "?"
+     ],
+     "why": "¿A qué te dedicas?"
+    },
+    {
+     "id": "u8-ew061",
+     "k": "order",
+     "w": [
+      "See",
+      "you",
+      "tomorrow",
+      "!"
+     ],
+     "why": "Nos vemos mañana."
+    },
+    {
+     "id": "u8-ew062",
+     "k": "order",
+     "w": [
+      "Nice",
+      "to",
+      "meet",
+      "you",
+      "!"
+     ],
+     "why": "Mucho gusto."
+    },
+    {
+     "id": "u8-ew063",
+     "k": "order",
+     "w": [
+      "Have",
+      "a",
+      "nice",
+      "day",
+      "!"
+     ],
+     "why": "Que tengas buen día."
+    },
+    {
+     "id": "u8-ew064",
+     "k": "order",
+     "w": [
+      "How",
+      "are",
+      "you",
+      "doing",
+      "?"
+     ],
+     "why": "¿Cómo te va?"
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: 8C ---------- */
+U.pages.push({
+ "id": "u8-ewb-8c",
+ "lesson": "eWorkbook",
+ "skill": "8C · Language",
+ "title": "Como en tu eWorkbook: 8C",
+ "html": "<p class=\"lead\">El pasado regular, las expresiones de tiempo y la pronunciación de <i>-ed</i>, como en tu plataforma.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: last, ago, yesterday o in",
+   "note": "Como en la plataforma: completa la expresión de tiempo.",
+   "items": [
+    {
+     "id": "u8-ew065",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "___ night",
+     "o": [
+      "last",
+      "ago",
+      "yesterday",
+      "in"
+     ],
+     "a": "last",
+     "why": "last night."
+    },
+    {
+     "id": "u8-ew066",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "three days ___",
+     "o": [
+      "last",
+      "ago",
+      "yesterday",
+      "in"
+     ],
+     "a": "ago",
+     "why": "X + ago."
+    },
+    {
+     "id": "u8-ew067",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "___ morning",
+     "o": [
+      "last",
+      "ago",
+      "yesterday",
+      "in"
+     ],
+     "a": "yesterday",
+     "why": "yesterday morning."
+    },
+    {
+     "id": "u8-ew068",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "___ 2019",
+     "o": [
+      "last",
+      "ago",
+      "yesterday",
+      "in"
+     ],
+     "a": "in",
+     "why": "in + año."
+    },
+    {
+     "id": "u8-ew069",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "___ month",
+     "o": [
+      "last",
+      "ago",
+      "yesterday",
+      "in"
+     ],
+     "a": "last",
+     "why": "last month."
+    },
+    {
+     "id": "u8-ew070",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "a week ___",
+     "o": [
+      "last",
+      "ago",
+      "yesterday",
+      "in"
+     ],
+     "a": "ago",
+     "why": "a week ago."
+    },
+    {
+     "id": "u8-ew071",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "___ afternoon",
+     "o": [
+      "last",
+      "ago",
+      "yesterday",
+      "in"
+     ],
+     "a": "yesterday",
+     "why": "yesterday afternoon."
+    },
+    {
+     "id": "u8-ew072",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "___ the 1990s",
+     "o": [
+      "last",
+      "ago",
+      "yesterday",
+      "in"
+     ],
+     "a": "in",
+     "why": "in the 1990s."
+    },
+    {
+     "id": "u8-ew073",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "___ summer",
+     "o": [
+      "last",
+      "ago",
+      "yesterday",
+      "in"
+     ],
+     "a": "last",
+     "why": "last summer."
+    },
+    {
+     "id": "u8-ew074",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "twenty minutes ___",
+     "o": [
+      "last",
+      "ago",
+      "yesterday",
+      "in"
+     ],
+     "a": "ago",
+     "why": "X + ago."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: verbos regulares",
+   "note": "Como en la plataforma: completa el pasado regular. La primera letra ya está.",
+   "items": [
+    {
+     "id": "u8-ew075",
+     "k": "blank",
+     "q": "Where were you yesterday? I w___ to see you.",
+     "a": [
+      "anted",
+      "wanted"
+     ],
+     "show": "wanted",
+     "why": "want → wanted."
+    },
+    {
+     "id": "u8-ew076",
+     "k": "blank",
+     "q": "It was a great party! We d___ all night.",
+     "a": [
+      "anced",
+      "danced"
+     ],
+     "show": "danced",
+     "why": "dance → danced."
+    },
+    {
+     "id": "u8-ew077",
+     "k": "blank",
+     "q": "I st___ at home on Sunday. I was tired.",
+     "a": [
+      "ayed",
+      "stayed"
+     ],
+     "show": "stayed",
+     "why": "stay → stayed."
+    },
+    {
+     "id": "u8-ew078",
+     "k": "blank",
+     "q": "My mom c___ a delicious dinner.",
+     "a": [
+      "ooked",
+      "cooked"
+     ],
+     "show": "cooked",
+     "why": "cook → cooked."
+    },
+    {
+     "id": "u8-ew079",
+     "k": "blank",
+     "q": "We v___ my grandparents in Cobán.",
+     "a": [
+      "isited",
+      "visited"
+     ],
+     "show": "visited",
+     "why": "visit → visited."
+    },
+    {
+     "id": "u8-ew080",
+     "k": "blank",
+     "q": "The bus arr___ late.",
+     "a": [
+      "ived",
+      "arrived"
+     ],
+     "show": "arrived",
+     "why": "arrive → arrived."
+    },
+    {
+     "id": "u8-ew081",
+     "k": "blank",
+     "q": "I st___ English for two hours.",
+     "a": [
+      "udied",
+      "studied"
+     ],
+     "show": "studied",
+     "why": "study → studied."
+    },
+    {
+     "id": "u8-ew082",
+     "k": "blank",
+     "q": "He st___ the car and drove away.",
+     "a": [
+      "opped",
+      "stopped"
+     ],
+     "show": "stopped",
+     "why": "stop → stopped."
+    }
+   ]
+  },
+  {
+   "title": "3 · Grammar: completa las conversaciones",
+   "note": "Como en la plataforma: usa el pasado simple de los verbos del cuadro.",
+   "bank": [
+    "arrive",
+    "cook",
+    "dance",
+    "fail",
+    "listen",
+    "not like",
+    "not study",
+    "stay",
+    "visit",
+    "watch"
+   ],
+   "items": [
+    {
+     "id": "u8-ew083",
+     "k": "blank",
+     "q": "\"What did you do last night?\" \"Nothing much. We ___ TV.\"",
+     "a": [
+      "watched"
+     ],
+     "why": "watch → watched."
+    },
+    {
+     "id": "u8-ew084",
+     "k": "blank",
+     "q": "\"How was the exam?\" \"Terrible! I ___, so I failed.\"",
+     "a": [
+      "didn't study",
+      "did not study"
+     ],
+     "show": "didn't study",
+     "why": "didn't study."
+    },
+    {
+     "id": "u8-ew085",
+     "k": "blank",
+     "q": "\"…and I ___ the exam!\" (fail)",
+     "a": [
+      "failed"
+     ],
+     "why": "fail → failed."
+    },
+    {
+     "id": "u8-ew086",
+     "k": "blank",
+     "q": "\"Was the concert good?\" \"Yes! We ___ all night.\"",
+     "a": [
+      "danced"
+     ],
+     "why": "dance → danced."
+    },
+    {
+     "id": "u8-ew087",
+     "k": "blank",
+     "q": "\"Did you like the movie?\" \"No, I ___ it.\"",
+     "a": [
+      "didn't like",
+      "did not like"
+     ],
+     "show": "didn't like",
+     "why": "didn't like."
+    },
+    {
+     "id": "u8-ew088",
+     "k": "blank",
+     "q": "\"When did your sister get here?\" \"She ___ at six.\"",
+     "a": [
+      "arrived"
+     ],
+     "why": "arrive → arrived."
+    },
+    {
+     "id": "u8-ew089",
+     "k": "blank",
+     "q": "\"Where were you on Sunday?\" \"We ___ my uncle in Antigua.\"",
+     "a": [
+      "visited"
+     ],
+     "why": "visit → visited."
+    },
+    {
+     "id": "u8-ew090",
+     "k": "blank",
+     "q": "\"Who made dinner?\" \"My dad ___ it.\"",
+     "a": [
+      "cooked"
+     ],
+     "why": "cook → cooked."
+    },
+    {
+     "id": "u8-ew091",
+     "k": "blank",
+     "q": "\"Did you go out?\" \"No, we ___ at home.\"",
+     "a": [
+      "stayed"
+     ],
+     "why": "stay → stayed."
+    },
+    {
+     "id": "u8-ew092",
+     "k": "blank",
+     "q": "\"Did you hear the news?\" \"Yes, I ___ to the radio.\"",
+     "a": [
+      "listened"
+     ],
+     "why": "listen → listened."
+    }
+   ]
+  },
+  {
+   "title": "4 · Grammar: el viaje a México",
+   "note": "Como en la plataforma: escribe una palabra en cada espacio.",
+   "items": [
+    {
+     "id": "u8-ew093",
+     "k": "blank",
+     "q": "I tr___ to Mexico to see my brother last year.",
+     "a": [
+      "aveled",
+      "traveled"
+     ],
+     "show": "traveled",
+     "why": "travel → traveled."
+    },
+    {
+     "id": "u8-ew094",
+     "k": "blank",
+     "q": "He moved there three years ___.",
+     "a": [
+      "ago"
+     ],
+     "why": "X years ago."
+    },
+    {
+     "id": "u8-ew095",
+     "k": "blank",
+     "q": "I arrived ___ March.",
+     "a": [
+      "in"
+     ],
+     "why": "in + mes."
+    },
+    {
+     "id": "u8-ew096",
+     "k": "blank",
+     "q": "My brother ___ me at the airport. (meet)",
+     "a": [
+      "met"
+     ],
+     "why": "meet → met."
+    },
+    {
+     "id": "u8-ew097",
+     "k": "blank",
+     "q": "We ___ a lot of tacos!",
+     "a": [
+      "ate",
+      "had"
+     ],
+     "show": "ate",
+     "why": "eat → ate."
+    },
+    {
+     "id": "u8-ew098",
+     "k": "blank",
+     "q": "___ week, I called him. He's fine.",
+     "a": [
+      "Last"
+     ],
+     "why": "Last week."
+    },
+    {
+     "id": "u8-ew099",
+     "k": "blank",
+     "q": "I ___ a great time.",
+     "a": [
+      "had"
+     ],
+     "why": "have → had."
+    },
+    {
+     "id": "u8-ew100",
+     "k": "blank",
+     "q": "I came home ___ the end of March.",
+     "a": [
+      "at"
+     ],
+     "why": "at the end of."
+    }
+   ]
+  },
+  {
+   "title": "5 · Pronunciation: la terminación -ed",
+   "note": "Como en la plataforma: escucha y elige el sonido de -ed. Después repite.",
+   "items": [
+    {
+     "id": "u8-ew101",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "We played soccer.",
+     "q": "We played soccer.",
+     "o": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "a": "/d/",
+     "why": "played: /d/."
+    },
+    {
+     "id": "u8-ew102",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "She wanted a new phone.",
+     "q": "She wanted a new phone.",
+     "o": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "a": "/ɪd/",
+     "why": "wanted: /ɪd/ (después de t)."
+    },
+    {
+     "id": "u8-ew103",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "I watched TV.",
+     "q": "I watched TV.",
+     "o": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "a": "/t/",
+     "why": "watched: /t/."
+    },
+    {
+     "id": "u8-ew104",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "They visited Tikal.",
+     "q": "They visited Tikal.",
+     "o": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "a": "/ɪd/",
+     "why": "visited: /ɪd/."
+    },
+    {
+     "id": "u8-ew105",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "He cooked dinner.",
+     "q": "He cooked dinner.",
+     "o": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "a": "/t/",
+     "why": "cooked: /t/."
+    },
+    {
+     "id": "u8-ew106",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "We listened to music.",
+     "q": "We listened to music.",
+     "o": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "a": "/d/",
+     "why": "listened: /d/."
+    },
+    {
+     "id": "u8-ew107",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "She needed help.",
+     "q": "She needed help.",
+     "o": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "a": "/ɪd/",
+     "why": "needed: /ɪd/ (después de d)."
+    },
+    {
+     "id": "u8-ew108",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "I danced all night.",
+     "q": "I danced all night.",
+     "o": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "a": "/t/",
+     "why": "danced: /t/."
+    },
+    {
+     "id": "u8-ew109",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "They arrived late.",
+     "q": "They arrived late.",
+     "o": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "a": "/d/",
+     "why": "arrived: /d/."
+    },
+    {
+     "id": "u8-ew110",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "He stopped the car.",
+     "q": "He stopped the car.",
+     "o": [
+      "/t/",
+      "/d/",
+      "/ɪd/"
+     ],
+     "a": "/t/",
+     "why": "stopped: /t/."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: 8D ---------- */
+U.pages.push({
+ "id": "u8-ewb-8d",
+ "lesson": "eWorkbook",
+ "skill": "8D · Skills",
+ "title": "Como en tu eWorkbook: 8D",
+ "html": "<p class=\"lead\">Javier cuenta su peor cumpleaños. Los espacios (1)–(6) son secuenciadores.</p>\n<div class=\"reading paras\">\n  <div class=\"rtitle\">A terrible birthday</div>\n  <p><span class=\"en\" data-n=\"1\">Last Saturday was my birthday, but it was a terrible day. (1) ___, I woke up late, and there was no hot water for a shower.</span><span class=\"en\" data-n=\"2\">(2) ___ breakfast, I took the bus to the city. It was very slow. (3) ___, it started to rain, and I didn't have an umbrella.</span><span class=\"en\" data-n=\"3\">I met my friends at a restaurant. (4) ___, the waiter dropped my birthday cake on the floor!</span><span class=\"en\" data-n=\"4\">(5) ___, I went home and watched TV. But (6) ___ I went to bed, my mom called me and sang \"Happy Birthday\". That was the best part of the day.</span></p>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Writing: el orden de la historia",
+   "note": "En la plataforma ordenas dibujos. Aquí ordena lo que pasó.",
+   "items": [
+    {
+     "id": "u8-ew111",
+     "k": "order",
+     "lines": true,
+     "q": "Parte 1",
+     "w": [
+      "He woke up late.",
+      "He took the bus.",
+      "It started to rain.",
+      "He met his friends."
+     ],
+     "why": "Párrafos 1 a 3."
+    },
+    {
+     "id": "u8-ew112",
+     "k": "order",
+     "lines": true,
+     "q": "Parte 2",
+     "w": [
+      "The waiter dropped the cake.",
+      "He went home.",
+      "His mom called him."
+     ],
+     "why": "Párrafos 3 y 4."
+    }
+   ]
+  },
+  {
+   "title": "2 · Writing: los secuenciadores",
+   "note": "Como en la plataforma: completa los espacios (1)–(6) con las palabras del cuadro.",
+   "bank": [
+    "After",
+    "before",
+    "First",
+    "Later",
+    "Then"
+   ],
+   "items": [
+    {
+     "id": "u8-ew113",
+     "k": "drop",
+     "q": "(1) ___, I woke up late.",
+     "o": [
+      "After",
+      "before",
+      "First",
+      "Later",
+      "Then"
+     ],
+     "a": "First",
+     "why": "First = primero."
+    },
+    {
+     "id": "u8-ew114",
+     "k": "drop",
+     "q": "(2) ___ breakfast, I took the bus.",
+     "o": [
+      "After",
+      "before",
+      "First",
+      "Later",
+      "Then"
+     ],
+     "a": "After",
+     "why": "After + sustantivo."
+    },
+    {
+     "id": "u8-ew115",
+     "k": "drop",
+     "q": "(3) ___, it started to rain.",
+     "o": [
+      "After",
+      "before",
+      "First",
+      "Later",
+      "Then"
+     ],
+     "a": "Later",
+     "why": "Later = más tarde."
+    },
+    {
+     "id": "u8-ew116",
+     "k": "drop",
+     "q": "(4) ___, the waiter dropped my cake!",
+     "o": [
+      "After",
+      "before",
+      "First",
+      "Later",
+      "Then"
+     ],
+     "a": "Then",
+     "why": "Then = luego."
+    },
+    {
+     "id": "u8-ew117",
+     "k": "drop",
+     "q": "(5) ___, I went home and watched TV.",
+     "o": [
+      "After",
+      "before",
+      "First",
+      "Later",
+      "Then"
+     ],
+     "a": "Later",
+     "why": "Later = más tarde."
+    },
+    {
+     "id": "u8-ew118",
+     "k": "drop",
+     "q": "(6) But ___ I went to bed, my mom called me.",
+     "o": [
+      "After",
+      "before",
+      "First",
+      "Later",
+      "Then"
+     ],
+     "a": "before",
+     "why": "before + oración."
+    }
+   ]
+  },
+  {
+   "title": "3 · Writing: contesta",
+   "note": "Como en la plataforma: contesta las preguntas sobre el día de Javier.",
+   "items": [
+    {
+     "id": "u8-ew119",
+     "k": "blank",
+     "q": "When was his birthday? Last ___.",
+     "a": [
+      "Saturday"
+     ],
+     "why": "Párrafo 1."
+    },
+    {
+     "id": "u8-ew120",
+     "k": "blank",
+     "q": "How did he get to the city? By ___.",
+     "a": [
+      "bus"
+     ],
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u8-ew121",
+     "k": "blank",
+     "q": "What did the waiter drop? The birthday ___.",
+     "a": [
+      "cake"
+     ],
+     "why": "Párrafo 3."
+    },
+    {
+     "id": "u8-ew122",
+     "k": "blank",
+     "q": "Who called him? His ___.",
+     "a": [
+      "mom",
+      "mother"
+     ],
+     "show": "mom",
+     "why": "Párrafo 4."
+    }
+   ]
+  },
+  {
+   "title": "4 · Writing: tu historia",
+   "note": "En la plataforma escribes sobre un día bueno o malo. Aquí elige la mejor opción; después escribe tu historia en tu cuaderno con secuenciadores.",
+   "items": [
+    {
+     "id": "u8-ew123",
+     "k": "mc",
+     "q": "Para empezar tu historia:",
+     "o": [
+      "Last Sunday was a great day.",
+      "Sunday great day.",
+      "Is a great day Sunday."
+     ],
+     "a": "Last Sunday was a great day.",
+     "why": "Pasado + cuándo."
+    },
+    {
+     "id": "u8-ew124",
+     "k": "mc",
+     "q": "Para seguir:",
+     "o": [
+      "First, I had breakfast with my family.",
+      "First, I have breakfast with my family.",
+      "First, breakfast family."
+     ],
+     "a": "First, I had breakfast with my family.",
+     "why": "First + pasado."
+    },
+    {
+     "id": "u8-ew125",
+     "k": "mc",
+     "q": "Para terminar:",
+     "o": [
+      "Later, I went to bed. It was a great day!",
+      "Later, I go to bed.",
+      "Later bed."
+     ],
+     "a": "Later, I went to bed. It was a great day!",
+     "why": "Later + pasado."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 8 ---------- */
+U.pages.push({
+ "id": "u8-ewb-rev",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 8",
+ "title": "Como en tu eWorkbook: Review 8",
+ "html": "<p class=\"lead\">Ana cuenta su visita a un museo de tecnología antigua. Las tres actividades usan el mismo audio.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Listening: ¿qué inventos NO oyes?",
+   "note": "Como en la plataforma: marca los tres inventos que NO oyes.",
+   "audio": {
+    "label": "Podcast: The museum of old things",
+    "say": [
+     "Last week, I visited a museum of old technology in Guatemala City.",
+     "I saw a radio from 1950. It was very big!",
+     "There was also a black and white TV and an old camera.",
+     "My favorite thing was a robot from the 1980s. It talked and walked, but very slowly!",
+     "I wanted to buy a small robot in the museum store, but it was very expensive."
+    ]
+   },
+   "items": [
+    {
+     "id": "u8-ew126",
+     "k": "check",
+     "q": "Which three inventions don't you hear?",
+     "o": [
+      "radio",
+      "microwave",
+      "TV",
+      "toaster",
+      "camera",
+      "dishwasher"
+     ],
+     "a": [
+      "microwave",
+      "toaster",
+      "dishwasher"
+     ],
+     "why": "Oyes radio, TV y camera."
+    }
+   ]
+  },
+  {
+   "title": "2 · Listening: elige",
+   "note": "Como en la plataforma: escucha otra vez y elige.",
+   "items": [
+    {
+     "id": "u8-ew127",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The radio was very ___.",
+     "o": [
+      "big",
+      "small"
+     ],
+     "a": "big",
+     "why": "\"It was very big!\""
+    },
+    {
+     "id": "u8-ew128",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The robot was from the ___.",
+     "o": [
+      "1980s",
+      "1950s"
+     ],
+     "a": "1980s",
+     "why": "\"from the 1980s\"."
+    },
+    {
+     "id": "u8-ew129",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The robot walked ___.",
+     "o": [
+      "quickly",
+      "slowly"
+     ],
+     "a": "slowly",
+     "why": "\"but very slowly!\""
+    }
+   ]
+  },
+  {
+   "title": "3 · Listening: una o dos palabras",
+   "note": "Como en la plataforma: escucha otra vez y completa.",
+   "items": [
+    {
+     "id": "u8-ew130",
+     "k": "blank",
+     "q": "Ana visited the museum last ___.",
+     "a": [
+      "week"
+     ],
+     "why": "\"Last week\"."
+    },
+    {
+     "id": "u8-ew131",
+     "k": "blank",
+     "q": "The museum is in Guatemala ___.",
+     "a": [
+      "City"
+     ],
+     "why": "\"in Guatemala City\"."
+    },
+    {
+     "id": "u8-ew132",
+     "k": "blank",
+     "q": "The radio was from ___.",
+     "a": [
+      "1950"
+     ],
+     "why": "\"a radio from 1950\"."
+    },
+    {
+     "id": "u8-ew133",
+     "k": "blank",
+     "q": "The TV was black and ___.",
+     "a": [
+      "white"
+     ],
+     "why": "\"black and white TV\"."
+    },
+    {
+     "id": "u8-ew134",
+     "k": "blank",
+     "q": "Her favorite thing was a ___.",
+     "a": [
+      "robot"
+     ],
+     "why": "\"a robot from the 1980s\"."
+    },
+    {
+     "id": "u8-ew135",
+     "k": "blank",
+     "q": "She didn't buy a robot because it was very ___.",
+     "a": [
+      "expensive"
+     ],
+     "why": "\"it was very expensive\"."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 8 (lectura) ---------- */
+U.pages.push({
+ "id": "u8-ewb-rev-r",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 8",
+ "title": "Como en tu eWorkbook: Review 8 (lectura)",
+ "html": "<p class=\"lead\">Un blog sobre el invento de una abuela.</p>\n<div class=\"reading paras\">\n  <div class=\"rtitle\">My grandmother's invention</div>\n  <p><span class=\"en\" data-n=\"1\">My grandmother, Doña Elena, was born in Totonicapán in 1940. She was a cook, and she knew a lot about food.</span><span class=\"en\" data-n=\"2\">In 1965, she opened a small restaurant. Her tortillas were famous, but making them by hand was slow.</span><span class=\"en\" data-n=\"3\">One day, she had an idea. She asked her brother, a carpenter, to make a wooden tortilla press. It was easy to use, and it was fast!</span><span class=\"en\" data-n=\"4\">Soon, all the women in the town wanted one. In 1980, my grandmother and her brother started a small business, and they sold hundreds of presses.</span></p>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Reading: ¿verdadero o falso?",
+   "note": "Como en la plataforma: elige True o False.",
+   "items": [
+    {
+     "id": "u8-ew136",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Doña Elena knew a lot about food.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "Párrafo 1."
+    },
+    {
+     "id": "u8-ew137",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "She opened a restaurant in 1940.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "Nació en 1940; abrió el restaurante en 1965."
+    },
+    {
+     "id": "u8-ew138",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Making tortillas by hand was fast.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "\"was slow\"."
+    },
+    {
+     "id": "u8-ew139",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Her brother made the first tortilla press.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "Párrafo 3."
+    },
+    {
+     "id": "u8-ew140",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The press was difficult to use.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "\"It was easy to use\"."
+    },
+    {
+     "id": "u8-ew141",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "They sold hundreds of presses.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "Párrafo 4."
+    }
+   ]
+  },
+  {
+   "title": "2 · Reading: ordena",
+   "note": "Como en la plataforma: ordena lo que pasó.",
+   "items": [
+    {
+     "id": "u8-ew142",
+     "k": "order",
+     "lines": true,
+     "q": "Parte 1",
+     "w": [
+      "Elena was born.",
+      "She opened a restaurant.",
+      "She had an idea."
+     ],
+     "why": "Párrafos 1 a 3."
+    },
+    {
+     "id": "u8-ew143",
+     "k": "order",
+     "lines": true,
+     "q": "Parte 2",
+     "w": [
+      "Her brother made a tortilla press.",
+      "All the women wanted one.",
+      "They started a business."
+     ],
+     "why": "Párrafos 3 y 4."
+    }
+   ]
+  }
+ ]
 });
 
 /* ---------- Ejercicios del libro ---------- */

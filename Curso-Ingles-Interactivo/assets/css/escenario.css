@@ -1,0 +1,33 @@
+/* =========================================================
+   ESCENARIO: el libro tiene páginas de ancho fijo y se escala
+   ========================================================= */
+.stage{ position:relative; flex:none; }
+.stage > .board{ position:absolute; left:0; top:0; transform-origin:0 0; }
+/* el contenido de cada hoja queda debajo de las marcas */
+.pg > :not(.anno){ isolation:isolate; }
+.pg-flash{
+  position:absolute; inset:0; z-index:7; pointer-events:none; border-radius:inherit;
+  box-shadow:inset 0 0 0 4px var(--u); animation:pgFlash 1.4s ease forwards;
+}
+@keyframes pgFlash{ 0%{ opacity:0; } 15%{ opacity:1; } 60%{ opacity:1; } 100%{ opacity:0; } }
+
+/* ---------- ir a una página ---------- */
+.goto{
+  display:flex; align-items:center; gap:6px; flex:none;
+  padding:4px 4px 4px 12px; border-radius:14px;
+  border:1.5px solid var(--line); background:var(--paper);
+}
+.goto label{ font-size:.78rem; font-weight:800; color:var(--muted); white-space:nowrap; }
+.goto input{
+  width:3.6em; padding:7px 4px; border-radius:10px; border:1.5px solid var(--line);
+  background:var(--paper-2); color:var(--ink); font:inherit; font-weight:800; font-size:.92rem;
+  text-align:center; font-variant-numeric:tabular-nums;
+}
+.goto input::placeholder{ color:var(--muted); opacity:.7; }
+.goto input:focus{ outline:none; border-color:var(--u-deep); background:var(--paper); }
+.goto button{
+  width:34px; height:34px; border-radius:10px; border:none; cursor:pointer;
+  display:inline-flex; align-items:center; justify-content:center;
+  background:var(--u-deep); color:#fff;
+}
+.goto button:active{ transform:translateY(1px); }

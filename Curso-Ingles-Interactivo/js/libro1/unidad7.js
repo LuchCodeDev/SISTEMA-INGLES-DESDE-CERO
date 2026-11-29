@@ -518,75 +518,1645 @@ U.pages.push({
   ]
 });
 
-/* ---------- Como en tu eWorkbook: 7A y 7B ---------- */
+/* ---------- Como en tu eWorkbook: 7A ---------- */
 U.pages.push({
-  id: 'u7-wb-7ab', lesson: 'eWorkbook', skill: '7A y 7B · WB p.158–159', title: 'Como en tu eWorkbook: 7A y 7B',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de tu eWorkbook (Workbook p.158–159). La Unidad 7 aún no la haces en la plataforma: practica aquí primero y después hazla allá.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. ¿Contable o incontable?', note: 'Como WB 7A, ejercicio 1.', items: [
-      { id: 'u7-w01', k: 'mc', keepOrder: true, q: 'sugar', o: ['Contable', 'Incontable'], a: 'Incontable', why: 'No dices "two sugars": sugar es incontable.' },
-      { id: 'u7-w02', k: 'mc', keepOrder: true, q: 'apple', o: ['Contable', 'Incontable'], a: 'Contable', why: 'an apple, two apples.' },
-      { id: 'u7-w03', k: 'mc', keepOrder: true, q: 'water', o: ['Contable', 'Incontable'], a: 'Incontable', why: 'water es incontable: a glass of water.' },
-      { id: 'u7-w04', k: 'mc', keepOrder: true, q: 'chair', o: ['Contable', 'Incontable'], a: 'Contable', why: 'a chair, two chairs.' },
-      { id: 'u7-w05', k: 'mc', keepOrder: true, q: 'money', o: ['Contable', 'Incontable'], a: 'Incontable', why: 'money es incontable en inglés.' }
-    ]},
-    { title: 'B. some o any', note: 'Como WB 7A, ejercicio 2.', items: [
-      { id: 'u7-w06', k: 'blank', q: 'Is there ___ milk in the fridge?', a: ['any'], why: 'Pregunta normal: any.' },
-      { id: 'u7-w07', k: 'blank', q: "I'd like ___ coffee, please.", a: ['some'], why: 'Pedir algo: some.' },
-      { id: 'u7-w08', k: 'blank', q: "There isn't ___ bread.", a: ['any'], why: 'Negativo: any.' },
-      { id: 'u7-w09', k: 'blank', q: 'Would you like ___ cake?', a: ['some'], why: 'Ofrecer algo: some.' },
-      { id: 'u7-w10', k: 'blank', q: 'We need ___ onions for the soup.', a: ['some'], why: 'Afirmativo: some.' }
-    ]},
-    { title: 'C. ¿Qué comida es?', note: 'Como WB 7A, ejercicios 3 y 4.', items: [
-      { id: 'u7-w11', k: 'mc', q: 'You make French fries with this vegetable.', o: ['potato', 'onion', 'pepper'], a: 'potato', why: 'potato = papa.' },
-      { id: 'u7-w12', k: 'mc', q: 'Cows give us this white drink.', o: ['milk', 'juice', 'tea'], a: 'milk', why: 'milk = leche.' },
-      { id: 'u7-w13', k: 'mc', q: 'You make an omelet with these.', o: ['eggs', 'grapes', 'peas'], a: 'eggs', why: 'eggs = huevos.' },
-      { id: 'u7-w14', k: 'mc', q: 'People eat this sweet food on their birthday.', o: ['cake', 'soup', 'rice'], a: 'cake', why: 'cake = pastel.' },
-      { id: 'u7-w15', k: 'mc', q: 'People often drink this hot in the morning, with milk.', o: ['coffee', 'cola', 'juice'], a: 'coffee', why: 'coffee = café.' }
-    ]},
-    { title: 'D. Pronombres y posesivos', note: 'Como WB 7B, ejercicio 3.', items: [
-      { id: 'u7-w16', k: 'mc', q: 'Mario eats with his family. ___ sit and talk together.', o: ['They', 'He', 'We'], a: 'They', why: 'Mario y su familia: they.' },
-      { id: 'u7-w17', k: 'mc', q: "Ana doesn't have time for breakfast. ___ mornings are very busy.", o: ['Her', 'She', 'Its'], a: 'Her', why: 'Las mañanas de Ana: her.' },
-      { id: 'u7-w18', k: 'mc', q: 'This café is great. ___ coffee is fantastic.', o: ['Its', "It's", 'It'], a: 'Its', why: 'Posesivo de una cosa: its.' },
-      { id: 'u7-w19', k: 'mc', q: 'We love Sundays. ___ favorite restaurant opens at noon.', o: ['Our', 'We', 'Their'], a: 'Our', why: 'De nosotros: our.' }
-    ]}
-  ]
+ "id": "u7-ewb-7a",
+ "lesson": "eWorkbook",
+ "skill": "7A · Language",
+ "title": "Como en tu eWorkbook: 7A",
+ "html": "<p class=\"lead\">Las mismas actividades de tu plataforma (<i>Level 1 eWorkbook</i>, Unit 7), en el mismo orden y con el mismo tipo de respuesta, pero con oraciones nuevas. Esta unidad aún no la has hecho en la plataforma.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: ¿contable o incontable?",
+   "note": "Como en la plataforma: elige Countable o Uncountable.",
+   "items": [
+    {
+     "id": "u7-ew001",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "rice",
+     "o": [
+      "Countable",
+      "Uncountable"
+     ],
+     "a": "Uncountable",
+     "why": "No decimos \"two rices\"."
+    },
+    {
+     "id": "u7-ew002",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "egg",
+     "o": [
+      "Countable",
+      "Uncountable"
+     ],
+     "a": "Countable",
+     "why": "one egg, two eggs."
+    },
+    {
+     "id": "u7-ew003",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "milk",
+     "o": [
+      "Countable",
+      "Uncountable"
+     ],
+     "a": "Uncountable",
+     "why": "Un líquido."
+    },
+    {
+     "id": "u7-ew004",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "banana",
+     "o": [
+      "Countable",
+      "Uncountable"
+     ],
+     "a": "Countable",
+     "why": "one banana, two bananas."
+    },
+    {
+     "id": "u7-ew005",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "bread",
+     "o": [
+      "Countable",
+      "Uncountable"
+     ],
+     "a": "Uncountable",
+     "why": "Decimos some bread o a piece of bread."
+    },
+    {
+     "id": "u7-ew006",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "tomato",
+     "o": [
+      "Countable",
+      "Uncountable"
+     ],
+     "a": "Countable",
+     "why": "tomatoes."
+    },
+    {
+     "id": "u7-ew007",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "sugar",
+     "o": [
+      "Countable",
+      "Uncountable"
+     ],
+     "a": "Uncountable",
+     "why": "No se cuenta."
+    },
+    {
+     "id": "u7-ew008",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "cookie",
+     "o": [
+      "Countable",
+      "Uncountable"
+     ],
+     "a": "Countable",
+     "why": "cookies."
+    },
+    {
+     "id": "u7-ew009",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "water",
+     "o": [
+      "Countable",
+      "Uncountable"
+     ],
+     "a": "Uncountable",
+     "why": "Un líquido."
+    },
+    {
+     "id": "u7-ew010",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "onion",
+     "o": [
+      "Countable",
+      "Uncountable"
+     ],
+     "a": "Countable",
+     "why": "onions."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: some o any",
+   "note": "Como en la plataforma: elige some o any.",
+   "items": [
+    {
+     "id": "u7-ew011",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Is there ___ milk in the refrigerator?",
+     "o": [
+      "some",
+      "any"
+     ],
+     "a": "any",
+     "why": "Pregunta: any."
+    },
+    {
+     "id": "u7-ew012",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "I'd like ___ coffee, please.",
+     "o": [
+      "some",
+      "any"
+     ],
+     "a": "some",
+     "why": "Pedir algo: some."
+    },
+    {
+     "id": "u7-ew013",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "We don't have ___ eggs.",
+     "o": [
+      "some",
+      "any"
+     ],
+     "a": "any",
+     "why": "Negativo: any."
+    },
+    {
+     "id": "u7-ew014",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "There are ___ apples on the table.",
+     "o": [
+      "some",
+      "any"
+     ],
+     "a": "some",
+     "why": "Afirmativo: some."
+    },
+    {
+     "id": "u7-ew015",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Would you like ___ cake?",
+     "o": [
+      "some",
+      "any"
+     ],
+     "a": "some",
+     "why": "Ofrecer: some."
+    },
+    {
+     "id": "u7-ew016",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Are there ___ tortillas?",
+     "o": [
+      "some",
+      "any"
+     ],
+     "a": "any",
+     "why": "Pregunta: any."
+    },
+    {
+     "id": "u7-ew017",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "There isn't ___ cheese.",
+     "o": [
+      "some",
+      "any"
+     ],
+     "a": "any",
+     "why": "Negativo: any."
+    },
+    {
+     "id": "u7-ew018",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "I need ___ potatoes for the soup.",
+     "o": [
+      "some",
+      "any"
+     ],
+     "a": "some",
+     "why": "Afirmativo: some."
+    }
+   ]
+  },
+  {
+   "title": "3 · Pronunciation: some y any",
+   "note": "En la plataforma grabas tu voz. Aquí escucha: ¿some y any llevan acento? Normalmente no: suenan débiles. Después repite.",
+   "items": [
+    {
+     "id": "u7-ew019",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "I want some bread.",
+     "q": "I want some bread.",
+     "o": [
+      "some",
+      "bread"
+     ],
+     "a": "bread",
+     "why": "some suena débil: /səm/."
+    },
+    {
+     "id": "u7-ew020",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Do you have any eggs?",
+     "q": "Do you have any eggs?",
+     "o": [
+      "any",
+      "eggs"
+     ],
+     "a": "eggs",
+     "why": "any va débil; eggs lleva acento."
+    },
+    {
+     "id": "u7-ew021",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "There are some apples.",
+     "q": "There are some apples.",
+     "o": [
+      "some",
+      "apples"
+     ],
+     "a": "apples",
+     "why": "some débil."
+    }
+   ]
+  },
+  {
+   "title": "4 · Vocabulary: la cena",
+   "note": "Como en la plataforma: completa la conversación con las palabras del cuadro. Sobran dos.",
+   "bank": [
+    "cake",
+    "cereal",
+    "chicken",
+    "cookies",
+    "ice cream",
+    "juice",
+    "mushroom",
+    "peas",
+    "potatoes",
+    "tea"
+   ],
+   "items": [
+    {
+     "id": "u7-ew022",
+     "k": "drop",
+     "q": "Eva: Grandpa is coming for dinner. I can make ___ soup. He loves it.",
+     "o": [
+      "cake",
+      "cereal",
+      "chicken",
+      "cookies",
+      "ice cream",
+      "juice",
+      "mushroom",
+      "peas",
+      "potatoes",
+      "tea"
+     ],
+     "a": "mushroom",
+     "why": "mushroom soup."
+    },
+    {
+     "id": "u7-ew023",
+     "k": "drop",
+     "q": "Miguel: We have some fish. Do we have any ___? I can make French fries.",
+     "o": [
+      "cake",
+      "cereal",
+      "chicken",
+      "cookies",
+      "ice cream",
+      "juice",
+      "mushroom",
+      "peas",
+      "potatoes",
+      "tea"
+     ],
+     "a": "potatoes",
+     "why": "French fries = papas fritas."
+    },
+    {
+     "id": "u7-ew024",
+     "k": "drop",
+     "q": "Eva: Yes. And we can have some ___, too. They're green and small.",
+     "o": [
+      "cake",
+      "cereal",
+      "chicken",
+      "cookies",
+      "ice cream",
+      "juice",
+      "mushroom",
+      "peas",
+      "potatoes",
+      "tea"
+     ],
+     "a": "peas",
+     "why": "peas = arvejas."
+    },
+    {
+     "id": "u7-ew025",
+     "k": "drop",
+     "q": "Miguel: What about dessert? Is there any ___ in the freezer?",
+     "o": [
+      "cake",
+      "cereal",
+      "chicken",
+      "cookies",
+      "ice cream",
+      "juice",
+      "mushroom",
+      "peas",
+      "potatoes",
+      "tea"
+     ],
+     "a": "ice cream",
+     "why": "ice cream va en el congelador."
+    },
+    {
+     "id": "u7-ew026",
+     "k": "drop",
+     "q": "Eva: No, but I can bake a chocolate ___.",
+     "o": [
+      "cake",
+      "cereal",
+      "chicken",
+      "cookies",
+      "ice cream",
+      "juice",
+      "mushroom",
+      "peas",
+      "potatoes",
+      "tea"
+     ],
+     "a": "cake",
+     "why": "bake a cake."
+    },
+    {
+     "id": "u7-ew027",
+     "k": "drop",
+     "q": "Miguel: Great! And to drink? Do we have any orange ___?",
+     "o": [
+      "cake",
+      "cereal",
+      "chicken",
+      "cookies",
+      "ice cream",
+      "juice",
+      "mushroom",
+      "peas",
+      "potatoes",
+      "tea"
+     ],
+     "a": "juice",
+     "why": "orange juice."
+    },
+    {
+     "id": "u7-ew028",
+     "k": "drop",
+     "q": "Eva: Yes. And for Grandpa, a cup of ___. He doesn't drink coffee.",
+     "o": [
+      "cake",
+      "cereal",
+      "chicken",
+      "cookies",
+      "ice cream",
+      "juice",
+      "mushroom",
+      "peas",
+      "potatoes",
+      "tea"
+     ],
+     "a": "tea",
+     "why": "a cup of tea."
+    },
+    {
+     "id": "u7-ew029",
+     "k": "drop",
+     "q": "Miguel: And for breakfast tomorrow? Is there any ___?",
+     "o": [
+      "cake",
+      "cereal",
+      "chicken",
+      "cookies",
+      "ice cream",
+      "juice",
+      "mushroom",
+      "peas",
+      "potatoes",
+      "tea"
+     ],
+     "a": "cereal",
+     "why": "cereal para el desayuno."
+    }
+   ]
+  },
+  {
+   "title": "5 · Vocabulary: las definiciones",
+   "note": "Como en la plataforma: escribe la comida. La primera letra ya está.",
+   "items": [
+    {
+     "id": "u7-ew030",
+     "k": "blank",
+     "q": "It's long and green. You eat it in salads. c___",
+     "a": [
+      "ucumber",
+      "cucumber"
+     ],
+     "show": "cucumber",
+     "why": "cucumber = pepino."
+    },
+    {
+     "id": "u7-ew031",
+     "k": "blank",
+     "q": "It's small, red, and sweet. s___",
+     "a": [
+      "trawberry",
+      "strawberry"
+     ],
+     "show": "strawberry",
+     "why": "strawberry = fresa."
+    },
+    {
+     "id": "u7-ew032",
+     "k": "blank",
+     "q": "It's orange, long, and grows under the ground. c___",
+     "a": [
+      "arrot",
+      "carrot"
+     ],
+     "show": "carrot",
+     "why": "carrot = zanahoria."
+    },
+    {
+     "id": "u7-ew033",
+     "k": "blank",
+     "q": "It's a yellow fruit. Monkeys love it. b___",
+     "a": [
+      "anana",
+      "banana"
+     ],
+     "show": "banana",
+     "why": "banana."
+    },
+    {
+     "id": "u7-ew034",
+     "k": "blank",
+     "q": "It's white or brown, and chickens make it. e___",
+     "a": [
+      "gg",
+      "egg"
+     ],
+     "show": "egg",
+     "why": "egg = huevo."
+    },
+    {
+     "id": "u7-ew035",
+     "k": "blank",
+     "q": "It's meat from a cow. b___",
+     "a": [
+      "eef",
+      "beef"
+     ],
+     "show": "beef",
+     "why": "beef = carne de res."
+    },
+    {
+     "id": "u7-ew036",
+     "k": "blank",
+     "q": "They're black or red, and we eat them with tortillas. b___",
+     "a": [
+      "eans",
+      "beans"
+     ],
+     "show": "beans",
+     "why": "beans = frijoles."
+    },
+    {
+     "id": "u7-ew037",
+     "k": "blank",
+     "q": "It's a hot drink. Many people drink it in the morning. c___",
+     "a": [
+      "offee",
+      "coffee"
+     ],
+     "show": "coffee",
+     "why": "coffee = café."
+    }
+   ]
+  }
+ ]
 });
 
-/* ---------- Como en tu eWorkbook: 7C y 7D ---------- */
+/* ---------- Como en tu eWorkbook: 7B ---------- */
 U.pages.push({
-  id: 'u7-wb-7cd', lesson: 'eWorkbook', skill: '7C y 7D · WB p.160–161', title: 'Como en tu eWorkbook: 7C y 7D',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de WB 7C y 7D (p.160–161): cuantificadores, recipientes y responder al mesero.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. Cuantificadores', note: 'Como WB 7C, ejercicio 1.', items: [
-      { id: 'u7-w20', k: 'mc', q: 'How ___ meals do you eat a day?', o: ['many', 'much', 'a little'], a: 'many', why: 'meals se cuenta: How many.' },
-      { id: 'u7-w21', k: 'mc', q: "I'm really thirsty. Can I have ___ water?", o: ['a little', 'a few', 'many'], a: 'a little', why: 'water es incontable: a little.' },
-      { id: 'u7-w22', k: 'mc', q: 'There are ___ eggs in the fridge, but not many.', o: ['a few', 'a little', 'much'], a: 'a few', why: 'eggs se cuenta: a few.' },
-      { id: 'u7-w23', k: 'mc', q: "He doesn't eat ___ meat.", o: ['much', 'many', 'a few'], a: 'much', why: 'Negativo con incontable: much.' },
-      { id: 'u7-w24', k: 'mc', q: 'She eats ___ fruit. She loves it!', o: ['a lot of', 'many', 'a few'], a: 'a lot of', why: 'Afirmativo, "mucha": a lot of.' }
-    ]},
-    { title: 'B. Una palabra en cada espacio', note: 'Como WB 7C, ejercicio 2.', items: [
-      { id: 'u7-w25', k: 'blank', q: 'I have ___ lot of ideas for a healthy diet.', a: ['a'], why: 'a lot of.' },
-      { id: 'u7-w26', k: 'blank', q: "I don't eat ___ cookies.", a: ['many'], why: 'cookies se cuentan: not many.' },
-      { id: 'u7-w27', k: 'blank', q: 'How ___ coffee do you drink?', a: ['much'], why: 'coffee no se cuenta: How much.' },
-      { id: 'u7-w28', k: 'blank', q: 'I eat a ___ chocolate sometimes.', a: ['little'], why: 'chocolate no se cuenta: a little.' },
-      { id: 'u7-w29', k: 'blank', q: 'How ___ glasses of water do you drink?', a: ['many'], why: 'glasses se cuentan: How many.' }
-    ]},
-    { title: 'C. Recipientes y porciones', note: 'Como WB 7C, ejercicios 3 y 4.', items: [
-      { id: 'u7-w30', k: 'mc', q: 'a ___ of cereal', o: ['box', 'bar', 'glass'], a: 'box', why: 'a box of cereal.' },
-      { id: 'u7-w31', k: 'mc', q: 'a ___ of chocolate', o: ['bar', 'bowl', 'cup'], a: 'bar', why: 'a bar of chocolate.' },
-      { id: 'u7-w32', k: 'mc', q: 'a ___ of potato chips', o: ['bag', 'slice', 'jar'], a: 'bag', why: 'a bag of potato chips.' },
-      { id: 'u7-w33', k: 'mc', q: 'a ___ of jam', o: ['jar', 'carton', 'bar'], a: 'jar', why: 'a jar of jam.' },
-      { id: 'u7-w34', k: 'mc', q: 'a ___ of cake', o: ['piece', 'can', 'bottle'], a: 'piece', why: 'a piece of cake (o a slice of cake).' }
-    ]},
-    { title: 'D. Responde al mesero', note: 'Como WB 7D, ejercicio 5: usa las palabras entre paréntesis.', items: [
-      { id: 'u7-w35', k: 'write', instr: 'Responde con cortesía:', q: '"Hello, Café Luna. How can I help?" (you / table / four people?)', a: ['Do you have a table for four people', 'Do you have a table for four people please', 'Do you have a table for four', 'Do you have a table for four please'], show: 'Do you have a table for four people, please?', why: 'Do you have a table for…?' },
-      { id: 'u7-w36', k: 'write', instr: 'Responde con cortesía:', q: '"Good evening. Can I help you?" (have / reserved / name / Pérez)', a: ['We have a table reserved in the name of Perez', 'I have a table reserved in the name of Perez'], show: 'We have a table reserved in the name of Pérez.', why: 'We have a table reserved in the name of…' },
-      { id: 'u7-w37', k: 'write', instr: 'Responde con cortesía:', q: '"Would you like a starter?" (like / chicken soup)', a: ["I'd like the chicken soup", "I'd like the chicken soup please", "I'd like chicken soup", "I'd like chicken soup please", 'I would like the chicken soup', 'I would like the chicken soup please', "Yes I'd like the chicken soup", "Yes I'd like the chicken soup please"], show: "I'd like the chicken soup, please.", why: "I'd like + la comida." },
-      { id: 'u7-w38', k: 'write', instr: 'Responde con cortesía:', q: '"Can I get you any drinks?" (could / have / orange juice?)', a: ['Could I have an orange juice', 'Could I have an orange juice please', 'Could I have orange juice', 'Could I have orange juice please', 'Could I have a glass of orange juice', 'Could I have a glass of orange juice please', 'Could I have some orange juice', 'Could I have some orange juice please'], show: 'Could I have a glass of orange juice, please?', why: 'Could I have…? + please.' },
-      { id: 'u7-w39', k: 'write', instr: 'Responde con cortesía:', q: '"Anything else?" (we / have / check?)', a: ['Could we have the check', 'Could we have the check please', 'Can we have the check', 'Can we have the check please', 'No thanks could we have the check please', 'No thank you could we have the check please'], show: 'Could we have the check, please?', why: 'Could / Can we have the check, please?' }
-    ]}
-  ]
+ "id": "u7-ewb-7b",
+ "lesson": "eWorkbook",
+ "skill": "7B · Skills",
+ "title": "Como en tu eWorkbook: 7B",
+ "html": "<p class=\"lead\">Lee rápido el texto (skimming) para entender la idea general.</p>\n<div class=\"reading paras\">\n  <div class=\"rtitle\">School lunch around the world</div>\n  <p><span class=\"en\" data-n=\"1\">Lunch at school is important because it gives students energy for the afternoon. But students eat very different things around the world.</span><span class=\"en\" data-n=\"2\">In Guatemala, many students eat rice, chicken, and tortillas. They often drink a fruit drink, too. Lucía eats lunch with her friends every day. They sit and talk about their classes.</span><span class=\"en\" data-n=\"3\">In Japan, students often have rice, fish, and vegetables. Ken's school cook makes lunch, and her food is delicious.</span><span class=\"en\" data-n=\"4\">In the U.S., some students have a sandwich and an apple. Emma doesn't have time for lunch on Mondays. Her Mondays are too busy!</span></p>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Reading: una palabra",
+   "note": "Como en la plataforma: lee rápido y contesta con una palabra.",
+   "items": [
+    {
+     "id": "u7-ew038",
+     "k": "blank",
+     "q": "School lunch gives students ___ for the afternoon.",
+     "a": [
+      "energy"
+     ],
+     "why": "Párrafo 1."
+    },
+    {
+     "id": "u7-ew039",
+     "k": "blank",
+     "q": "In Guatemala, many students eat rice, chicken, and ___.",
+     "a": [
+      "tortillas"
+     ],
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u7-ew040",
+     "k": "blank",
+     "q": "Lucía eats lunch with her ___.",
+     "a": [
+      "friends"
+     ],
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u7-ew041",
+     "k": "blank",
+     "q": "In Japan, students often eat rice, fish, and ___.",
+     "a": [
+      "vegetables"
+     ],
+     "why": "Párrafo 3."
+    },
+    {
+     "id": "u7-ew042",
+     "k": "blank",
+     "q": "In the U.S., some students have a sandwich and an ___.",
+     "a": [
+      "apple"
+     ],
+     "why": "Párrafo 4."
+    },
+    {
+     "id": "u7-ew043",
+     "k": "blank",
+     "q": "Emma doesn't have ___ for lunch on Mondays.",
+     "a": [
+      "time"
+     ],
+     "why": "Párrafo 4."
+    }
+   ]
+  },
+  {
+   "title": "2 · Reading: elige la opción correcta",
+   "note": "Como en la plataforma: elige la respuesta.",
+   "items": [
+    {
+     "id": "u7-ew044",
+     "k": "mc",
+     "q": "Why is school lunch important?",
+     "o": [
+      "It gives students energy.",
+      "It helps students sleep.",
+      "It's cheap."
+     ],
+     "a": "It gives students energy.",
+     "why": "Párrafo 1."
+    },
+    {
+     "id": "u7-ew045",
+     "k": "mc",
+     "q": "What do Guatemalan students often drink?",
+     "o": [
+      "a fruit drink",
+      "coffee",
+      "milk"
+     ],
+     "a": "a fruit drink",
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u7-ew046",
+     "k": "mc",
+     "q": "What do Lucía and her friends talk about?",
+     "o": [
+      "their classes",
+      "TV",
+      "soccer"
+     ],
+     "a": "their classes",
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u7-ew047",
+     "k": "mc",
+     "q": "Who makes Ken's lunch?",
+     "o": [
+      "the school cook",
+      "his mother",
+      "Ken"
+     ],
+     "a": "the school cook",
+     "why": "Párrafo 3."
+    },
+    {
+     "id": "u7-ew048",
+     "k": "mc",
+     "q": "Is Ken's lunch good?",
+     "o": [
+      "Yes, it's delicious.",
+      "No, it isn't.",
+      "The text doesn't say."
+     ],
+     "a": "Yes, it's delicious.",
+     "why": "\"her food is delicious\"."
+    },
+    {
+     "id": "u7-ew049",
+     "k": "mc",
+     "q": "Why doesn't Emma eat lunch on Mondays?",
+     "o": [
+      "Her Mondays are busy.",
+      "She doesn't like lunch.",
+      "She's on a diet."
+     ],
+     "a": "Her Mondays are busy.",
+     "why": "Párrafo 4."
+    }
+   ]
+  },
+  {
+   "title": "3 · Reading: los pronombres",
+   "note": "Como en la plataforma: elige el pronombre o posesivo correcto.",
+   "items": [
+    {
+     "id": "u7-ew050",
+     "k": "mc",
+     "q": "Lucía eats with her friends. ___ sit and talk.",
+     "o": [
+      "They",
+      "She",
+      "We"
+     ],
+     "a": "They",
+     "why": "Lucía y sus amigos → they."
+    },
+    {
+     "id": "u7-ew051",
+     "k": "mc",
+     "q": "Emma has no time for lunch. ___ Mondays are too busy.",
+     "o": [
+      "Her",
+      "Its",
+      "Their"
+     ],
+     "a": "Her",
+     "why": "Emma → her."
+    },
+    {
+     "id": "u7-ew052",
+     "k": "mc",
+     "q": "The school cook makes lunch. ___ food is delicious.",
+     "o": [
+      "Her",
+      "His",
+      "Their"
+     ],
+     "a": "Her",
+     "why": "the cook (ella) → her."
+    },
+    {
+     "id": "u7-ew053",
+     "k": "mc",
+     "q": "I love tortillas. I eat ___ every day.",
+     "o": [
+      "them",
+      "it",
+      "they"
+     ],
+     "a": "them",
+     "why": "tortillas → them."
+    },
+    {
+     "id": "u7-ew054",
+     "k": "mc",
+     "q": "Rice? Yes, I eat ___ every day.",
+     "o": [
+      "it",
+      "them",
+      "its"
+     ],
+     "a": "it",
+     "why": "rice → it."
+    },
+    {
+     "id": "u7-ew055",
+     "k": "mc",
+     "q": "My brother and I make lunch. ___ make sandwiches.",
+     "o": [
+      "We",
+      "They",
+      "Us"
+     ],
+     "a": "We",
+     "why": "my brother and I → we."
+    },
+    {
+     "id": "u7-ew056",
+     "k": "mc",
+     "q": "The café is small, but ___ food is great.",
+     "o": [
+      "its",
+      "it's",
+      "their"
+     ],
+     "a": "its",
+     "why": "Posesivo de la cosa: its."
+    },
+    {
+     "id": "u7-ew057",
+     "k": "mc",
+     "q": "Ask Pedro. ___ knows a good restaurant.",
+     "o": [
+      "He",
+      "Him",
+      "His"
+     ],
+     "a": "He",
+     "why": "Sujeto: he."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: 7C ---------- */
+U.pages.push({
+ "id": "u7-ewb-7c",
+ "lesson": "eWorkbook",
+ "skill": "7C · Language",
+ "title": "Como en tu eWorkbook: 7C",
+ "html": "<p class=\"lead\">Las cantidades, la forma débil de <i>of</i> y los recipientes, como en tu plataforma.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: elige la opción correcta",
+   "note": "Como en la plataforma: elige el cuantificador correcto.",
+   "items": [
+    {
+     "id": "u7-ew058",
+     "k": "mc",
+     "q": "I'm drinking ___ water today. I want to be healthy.",
+     "o": [
+      "a lot of",
+      "many",
+      "a few"
+     ],
+     "a": "a lot of",
+     "why": "Incontable afirmativo: a lot of."
+    },
+    {
+     "id": "u7-ew059",
+     "k": "mc",
+     "q": "Can I have ___ sugar in my coffee, please?",
+     "o": [
+      "a little",
+      "a few",
+      "many"
+     ],
+     "a": "a little",
+     "why": "Incontable, poco: a little."
+    },
+    {
+     "id": "u7-ew060",
+     "k": "mc",
+     "q": "How ___ eggs do we need?",
+     "o": [
+      "many",
+      "much",
+      "little"
+     ],
+     "a": "many",
+     "why": "Contable: How many."
+    },
+    {
+     "id": "u7-ew061",
+     "k": "mc",
+     "q": "There isn't ___ milk.",
+     "o": [
+      "much",
+      "many",
+      "a few"
+     ],
+     "a": "much",
+     "why": "Incontable negativo: much."
+    },
+    {
+     "id": "u7-ew062",
+     "k": "mc",
+     "q": "I have ___ friends in Xela, maybe three or four.",
+     "o": [
+      "a few",
+      "a little",
+      "much"
+     ],
+     "a": "a few",
+     "why": "Contable, pocos: a few."
+    },
+    {
+     "id": "u7-ew063",
+     "k": "mc",
+     "q": "How ___ coffee do you drink?",
+     "o": [
+      "much",
+      "many",
+      "few"
+     ],
+     "a": "much",
+     "why": "Incontable: How much."
+    },
+    {
+     "id": "u7-ew064",
+     "k": "mc",
+     "q": "We don't have ___ tomatoes. Only two.",
+     "o": [
+      "many",
+      "much",
+      "a little"
+     ],
+     "a": "many",
+     "why": "Contable negativo: many."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: completa el texto",
+   "note": "Como en la plataforma: escribe una palabra en cada espacio.",
+   "items": [
+    {
+     "id": "u7-ew065",
+     "k": "blank",
+     "q": "People often ask me how to stay healthy. I have a ___ good ideas.",
+     "a": [
+      "few"
+     ],
+     "why": "a few + contable."
+    },
+    {
+     "id": "u7-ew066",
+     "k": "blank",
+     "q": "First, I don't eat ___ cookies. Maybe one a week.",
+     "a": [
+      "many"
+     ],
+     "why": "many + contable, negativo."
+    },
+    {
+     "id": "u7-ew067",
+     "k": "blank",
+     "q": "I don't drink ___ coffee, just one cup in the morning.",
+     "a": [
+      "much"
+     ],
+     "why": "much + incontable, negativo."
+    },
+    {
+     "id": "u7-ew068",
+     "k": "blank",
+     "q": "I eat a ___ of vegetables every day.",
+     "a": [
+      "lot"
+     ],
+     "why": "a lot of."
+    },
+    {
+     "id": "u7-ew069",
+     "k": "blank",
+     "q": "I put a ___ salt on my food, not much.",
+     "a": [
+      "little"
+     ],
+     "why": "a little + incontable."
+    },
+    {
+     "id": "u7-ew070",
+     "k": "blank",
+     "q": "How ___ water do you drink? I drink two liters a day.",
+     "a": [
+      "much"
+     ],
+     "why": "How much + incontable."
+    },
+    {
+     "id": "u7-ew071",
+     "k": "blank",
+     "q": "How ___ hours do you sleep? I sleep eight hours.",
+     "a": [
+      "many"
+     ],
+     "why": "How many + contable."
+    },
+    {
+     "id": "u7-ew072",
+     "k": "blank",
+     "q": "I eat a lot ___ fruit, too.",
+     "a": [
+      "of"
+     ],
+     "why": "a lot of."
+    },
+    {
+     "id": "u7-ew073",
+     "k": "blank",
+     "q": "And I walk a ___ every day!",
+     "a": [
+      "lot"
+     ],
+     "why": "a lot (sin of al final)."
+    }
+   ]
+  },
+  {
+   "title": "3 · Pronunciation: of",
+   "note": "En la plataforma grabas tu voz. Aquí escucha: of suena débil, /əv/. Elige lo que oyes y repite.",
+   "items": [
+    {
+     "id": "u7-ew074",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "a cup of tea",
+     "q": "a cup ___ tea",
+     "o": [
+      "of",
+      "off"
+     ],
+     "a": "of",
+     "why": "\"a cup-əv tea\"."
+    },
+    {
+     "id": "u7-ew075",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "a bottle of water",
+     "q": "a bottle ___ water",
+     "o": [
+      "of",
+      "off"
+     ],
+     "a": "of",
+     "why": "\"a bottle-əv water\"."
+    },
+    {
+     "id": "u7-ew076",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "a lot of rice",
+     "q": "a lot ___ rice",
+     "o": [
+      "of",
+      "off"
+     ],
+     "a": "of",
+     "why": "\"a lot-əv rice\"."
+    }
+   ]
+  },
+  {
+   "title": "4 · Vocabulary: los recipientes",
+   "note": "Como en la plataforma: une las dos partes de la oración.",
+   "items": [
+    {
+     "id": "u7-ew077",
+     "k": "match",
+     "pairs": [
+      [
+       "Could we have a can",
+       "of beans, please?"
+      ],
+      [
+       "I need a bottle",
+       "of water. I'm thirsty!"
+      ],
+      [
+       "Can you buy a box",
+       "of cereal for breakfast?"
+      ]
+     ],
+     "why": "can, bottle, box."
+    },
+    {
+     "id": "u7-ew078",
+     "k": "match",
+     "pairs": [
+      [
+       "There is a carton",
+       "of milk in the refrigerator."
+      ],
+      [
+       "Would you like a cup",
+       "of coffee?"
+      ]
+     ],
+     "why": "carton, cup."
+    },
+    {
+     "id": "u7-ew079",
+     "k": "match",
+     "pairs": [
+      [
+       "I eat a piece",
+       "of fruit after lunch."
+      ],
+      [
+       "Pass me the bag",
+       "of tortillas, please."
+      ]
+     ],
+     "why": "piece, bag."
+    }
+   ]
+  },
+  {
+   "title": "5 · Vocabulary: completa las palabras",
+   "note": "Como en la plataforma: completa. La primera letra ya está.",
+   "items": [
+    {
+     "id": "u7-ew080",
+     "k": "blank",
+     "q": "I'm going to the store for a c___ of milk.",
+     "a": [
+      "arton",
+      "carton"
+     ],
+     "show": "carton",
+     "why": "carton = cartón."
+    },
+    {
+     "id": "u7-ew081",
+     "k": "blank",
+     "q": "There are no fresh tomatoes. Buy some in a c___.",
+     "a": [
+      "an",
+      "can"
+     ],
+     "show": "can",
+     "why": "can = lata."
+    },
+    {
+     "id": "u7-ew082",
+     "k": "blank",
+     "q": "Can I have a g___ of water, please?",
+     "a": [
+      "lass",
+      "glass"
+     ],
+     "show": "glass",
+     "why": "glass = vaso."
+    },
+    {
+     "id": "u7-ew083",
+     "k": "blank",
+     "q": "I want a s___ of cake.",
+     "a": [
+      "lice",
+      "slice"
+     ],
+     "show": "slice",
+     "why": "slice = rebanada."
+    },
+    {
+     "id": "u7-ew084",
+     "k": "blank",
+     "q": "My grandma makes strawberry jam. It's in that j___.",
+     "a": [
+      "ar",
+      "jar"
+     ],
+     "show": "jar",
+     "why": "jar = frasco."
+    },
+    {
+     "id": "u7-ew085",
+     "k": "blank",
+     "q": "A b___ of soup is perfect on a cold day.",
+     "a": [
+      "owl",
+      "bowl"
+     ],
+     "show": "bowl",
+     "why": "bowl = tazón."
+    },
+    {
+     "id": "u7-ew086",
+     "k": "blank",
+     "q": "Buy a b___ of chocolates for Mom.",
+     "a": [
+      "ox",
+      "box"
+     ],
+     "show": "box",
+     "why": "box = caja."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: 7D ---------- */
+U.pages.push({
+ "id": "u7-ewb-7d",
+ "lesson": "eWorkbook",
+ "skill": "7D · Skills",
+ "title": "Como en tu eWorkbook: 7D",
+ "html": "<p class=\"lead\">En un restaurante: reservar, pedir y hablar con cortesía.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Speaking: ¿qué piden?",
+   "note": "Como en la plataforma: escucha y elige lo que piden los clientes.",
+   "audio": {
+    "label": "At the restaurant",
+    "say": [
+     "Good evening. Are you ready to order?",
+     "Yes. I'd like the chicken with rice, please.",
+     "And for you?",
+     "I'd like the vegetable soup, please.",
+     "Anything to drink?",
+     "Could we have two glasses of orange juice, please?",
+     "Of course."
+    ]
+   },
+   "items": [
+    {
+     "id": "u7-ew087",
+     "k": "mc",
+     "q": "What do the customers order?",
+     "o": [
+      "chicken with rice and vegetable soup",
+      "fish and vegetable soup",
+      "chicken with French fries and salad"
+     ],
+     "a": "chicken with rice and vegetable soup",
+     "why": "Pollo con arroz y sopa de verduras."
+    },
+    {
+     "id": "u7-ew088",
+     "k": "mc",
+     "q": "What do they drink?",
+     "o": [
+      "orange juice",
+      "water",
+      "coffee"
+     ],
+     "a": "orange juice",
+     "why": "\"two glasses of orange juice\"."
+    }
+   ]
+  },
+  {
+   "title": "2 · Speaking: ordena la conversación",
+   "note": "Como en la plataforma: ordena las frases de la llamada. Está en dos partes.",
+   "items": [
+    {
+     "id": "u7-ew089",
+     "k": "order",
+     "lines": true,
+     "q": "Parte 1",
+     "w": [
+      "Hello, La Fonda Restaurant. How can I help you?",
+      "Hello. Do you have a table for eight o'clock tonight, please?",
+      "For how many people?",
+      "For four people."
+     ],
+     "why": "Saludo → pregunta → cuántos → respuesta."
+    },
+    {
+     "id": "u7-ew090",
+     "k": "order",
+     "lines": true,
+     "q": "Parte 2",
+     "w": [
+      "Yes, we have a table at eight. What's your name, please?",
+      "It's Rubén López.",
+      "Thank you, Mr. López. See you tonight.",
+      "Thank you. Bye."
+     ],
+     "why": "Mesa → nombre → gracias → adiós."
+    }
+   ]
+  },
+  {
+   "title": "3 · Speaking: pedir con cortesía",
+   "note": "Como en la plataforma: completa las frases para pedir con cortesía.",
+   "items": [
+    {
+     "id": "u7-ew091",
+     "k": "blank",
+     "q": "We'___ both like the fish, please.",
+     "a": [
+      "d"
+     ],
+     "show": "'d",
+     "why": "We'd = We would."
+    },
+    {
+     "id": "u7-ew092",
+     "k": "blank",
+     "q": "I'd ___ the chicken and rice, please.",
+     "a": [
+      "like"
+     ],
+     "why": "I'd like…"
+    },
+    {
+     "id": "u7-ew093",
+     "k": "blank",
+     "q": "___ we have some water, please?",
+     "a": [
+      "Could",
+      "Can"
+     ],
+     "show": "Could",
+     "why": "Could we have…?"
+    },
+    {
+     "id": "u7-ew094",
+     "k": "blank",
+     "q": "Can I ___ the check, please?",
+     "a": [
+      "have"
+     ],
+     "why": "Can I have the check?"
+    }
+   ]
+  },
+  {
+   "title": "4 · Speaking: contesta al mesero",
+   "note": "En la plataforma practicas tu entonación y contestas al mesero. Aquí elige la respuesta más cortés; después dila en voz alta.",
+   "items": [
+    {
+     "id": "u7-ew095",
+     "k": "mc",
+     "q": "Waiter: Are you ready to order?",
+     "o": [
+      "Yes, I'd like the soup, please.",
+      "Soup.",
+      "Give me soup."
+     ],
+     "a": "Yes, I'd like the soup, please.",
+     "why": "I'd like… please."
+    },
+    {
+     "id": "u7-ew096",
+     "k": "mc",
+     "q": "Waiter: Anything to drink?",
+     "o": [
+      "Could I have a lemonade, please?",
+      "Lemonade now.",
+      "I want lemonade."
+     ],
+     "a": "Could I have a lemonade, please?",
+     "why": "Could I have…?"
+    },
+    {
+     "id": "u7-ew097",
+     "k": "mc",
+     "q": "Waiter: Would you like dessert?",
+     "o": [
+      "No, thank you. Just the check, please.",
+      "No.",
+      "Check!"
+     ],
+     "a": "No, thank you. Just the check, please.",
+     "why": "No, thank you…"
+    },
+    {
+     "id": "u7-ew098",
+     "k": "mc",
+     "q": "Waiter: How was your meal?",
+     "o": [
+      "It was delicious, thank you.",
+      "OK.",
+      "Bad."
+     ],
+     "a": "It was delicious, thank you.",
+     "why": "Amable."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 7 ---------- */
+U.pages.push({
+ "id": "u7-ewb-rev",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 7",
+ "title": "Como en tu eWorkbook: Review 7",
+ "html": "<p class=\"lead\">Un podcast visita un café internacional. Las tres actividades usan el mismo audio.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Listening: ¿en qué orden?",
+   "note": "Como en la plataforma: toca las palabras en el orden en que las oyes.",
+   "audio": {
+    "label": "Podcast: An international café",
+    "say": [
+     "Today we're at the World Café. The manager is Sofía Ramos. She's from Colombia, but she lives in Miami now.",
+     "People from ten countries cook in the café.",
+     "On the menu today, there's fish with beans from Brazil, carrot soup from France, and bread from Germany.",
+     "For dessert, there is a chocolate cake from Spain, and of course there is coffee from Colombia.",
+     "Sofía's favorite food is her mother's chicken soup."
+    ]
+   },
+   "items": [
+    {
+     "id": "u7-ew099",
+     "k": "order",
+     "w": [
+      "fish",
+      "beans",
+      "carrot",
+      "bread",
+      "cake",
+      "coffee"
+     ],
+     "why": "Así aparecen en el podcast."
+    }
+   ]
+  },
+  {
+   "title": "2 · Listening: ¿verdadero o falso?",
+   "note": "Como en la plataforma: escucha otra vez y elige.",
+   "items": [
+    {
+     "id": "u7-ew100",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Sofía is the manager of the café.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "\"The manager is Sofía Ramos.\""
+    },
+    {
+     "id": "u7-ew101",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Only American people cook in the café.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "Personas de diez países."
+    },
+    {
+     "id": "u7-ew102",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The bread is from Germany.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "Lo dice el menú."
+    },
+    {
+     "id": "u7-ew103",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Sofía's favorite food is carrot soup.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "Es la sopa de pollo de su mamá."
+    }
+   ]
+  },
+  {
+   "title": "3 · Listening: una o dos palabras",
+   "note": "Como en la plataforma: escucha otra vez y completa.",
+   "items": [
+    {
+     "id": "u7-ew104",
+     "k": "blank",
+     "q": "Sofía is from ___.",
+     "a": [
+      "Colombia"
+     ],
+     "why": "\"She's from Colombia\"."
+    },
+    {
+     "id": "u7-ew105",
+     "k": "blank",
+     "q": "Sofía lives in ___ now.",
+     "a": [
+      "Miami"
+     ],
+     "why": "\"she lives in Miami\"."
+    },
+    {
+     "id": "u7-ew106",
+     "k": "blank",
+     "q": "People from ___ countries cook in the café.",
+     "a": [
+      "ten",
+      "10"
+     ],
+     "show": "ten",
+     "why": "\"ten countries\"."
+    },
+    {
+     "id": "u7-ew107",
+     "k": "blank",
+     "q": "The fish with beans is from ___.",
+     "a": [
+      "Brazil"
+     ],
+     "why": "\"fish with beans from Brazil\"."
+    },
+    {
+     "id": "u7-ew108",
+     "k": "blank",
+     "q": "The chocolate cake is from ___.",
+     "a": [
+      "Spain"
+     ],
+     "why": "\"a chocolate cake from Spain\"."
+    },
+    {
+     "id": "u7-ew109",
+     "k": "blank",
+     "q": "Sofía's favorite food is her mother's chicken ___.",
+     "a": [
+      "soup"
+     ],
+     "why": "\"chicken soup\"."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 7 (lectura) ---------- */
+U.pages.push({
+ "id": "u7-ewb-rev-r",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 7",
+ "title": "Como en tu eWorkbook: Review 7 (lectura)",
+ "html": "<p class=\"lead\">Andrés no come azúcar durante una semana.</p>\n<div class=\"reading paras\">\n  <div class=\"rtitle\">A week without sugar</div>\n  <p><span class=\"en\" data-n=\"1\">This week, I'm not eating any sugar. I'm not very excited – I love cookies and ice cream!</span><span class=\"en\" data-n=\"2\">Day 1: For breakfast, I have eggs and black beans. For lunch, chicken, rice, and carrots. Not bad!</span><span class=\"en\" data-n=\"3\">Day 2: I can't drink cola, so I drink a lot of water. I have fish and potatoes for dinner.</span><span class=\"en\" data-n=\"4\">Day 3–5: More eggs and beans. I eat a lot of fruit, too: bananas and oranges are sweet, but they're healthy.</span><span class=\"en\" data-n=\"5\">At the end of the week, I feel great. Maybe I can eat less sugar every week!</span></p>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Reading: ¿qué come?",
+   "note": "Como en la plataforma: marca lo que come Andrés durante la semana.",
+   "items": [
+    {
+     "id": "u7-ew110",
+     "k": "check",
+     "q": "What does Andrés eat? (1)",
+     "o": [
+      "eggs",
+      "beans",
+      "cookies",
+      "chicken",
+      "ice cream"
+     ],
+     "a": [
+      "eggs",
+      "beans",
+      "chicken"
+     ],
+     "why": "Esta semana no come galletas ni helado."
+    },
+    {
+     "id": "u7-ew111",
+     "k": "check",
+     "q": "What does Andrés eat or drink? (2)",
+     "o": [
+      "cola",
+      "water",
+      "fish",
+      "bananas",
+      "cake"
+     ],
+     "a": [
+      "water",
+      "fish",
+      "bananas"
+     ],
+     "why": "No toma cola ni come pastel."
+    }
+   ]
+  },
+  {
+   "title": "2 · Reading: elige la respuesta",
+   "note": "Como en la plataforma: elige.",
+   "items": [
+    {
+     "id": "u7-ew112",
+     "k": "mc",
+     "q": "How does Andrés feel at the start of the week?",
+     "o": [
+      "He isn't very excited.",
+      "He's very excited.",
+      "He's sick."
+     ],
+     "a": "He isn't very excited.",
+     "why": "\"I'm not very excited\"."
+    },
+    {
+     "id": "u7-ew113",
+     "k": "mc",
+     "q": "What does he love?",
+     "o": [
+      "cookies and ice cream",
+      "fish and potatoes",
+      "eggs"
+     ],
+     "a": "cookies and ice cream",
+     "why": "Párrafo 1."
+    },
+    {
+     "id": "u7-ew114",
+     "k": "mc",
+     "q": "Why doesn't he drink cola?",
+     "o": [
+      "It has sugar.",
+      "He doesn't like it.",
+      "It's expensive."
+     ],
+     "a": "It has sugar.",
+     "why": "No come azúcar esta semana."
+    },
+    {
+     "id": "u7-ew115",
+     "k": "mc",
+     "q": "What does he have for dinner on Day 2?",
+     "o": [
+      "fish and potatoes",
+      "chicken and rice",
+      "eggs and beans"
+     ],
+     "a": "fish and potatoes",
+     "why": "Párrafo 3."
+    },
+    {
+     "id": "u7-ew116",
+     "k": "mc",
+     "q": "What fruit does he eat?",
+     "o": [
+      "bananas and oranges",
+      "apples",
+      "strawberries"
+     ],
+     "a": "bananas and oranges",
+     "why": "Párrafo 4."
+    },
+    {
+     "id": "u7-ew117",
+     "k": "mc",
+     "q": "How does he feel at the end?",
+     "o": [
+      "great",
+      "tired",
+      "hungry"
+     ],
+     "a": "great",
+     "why": "\"I feel great.\""
+    }
+   ]
+  }
+ ]
 });
 
 /* ---------- Ejercicios del libro ---------- */

@@ -1,0 +1,45 @@
+/* =========================================================
+   Pantallas pequeñas y movimiento reducido
+   (va al final para que estas reglas ganen a las anteriores)
+   ========================================================= */
+@media (max-width:560px){
+  .navbtn span, .btn span{ display:none; }
+  .navbtn{ padding:10px 14px; }
+  .brand-name{ font-size:1.05rem; }
+  .reader-title span{ display:none; }
+  .reader-title b{ font-size:.98rem; }
+  .topbar{ gap:8px; }
+  .top-actions{ gap:6px; }
+  .pill{ padding:6px 9px; }
+  .shelf-arrow{ width:40px; height:40px; }
+}
+@media (prefers-reduced-motion: reduce){
+  .leaf, .leaf *, .slot, .screen, .b3d, .b3d-body, .b3d-cover{ animation-duration:1ms !important; transition-duration:1ms !important; }
+}
+
+/* ---------- pantallas angostas: la barra va abajo, en una fila ---------- */
+@media (max-width:760px){
+  #reader{ grid-template-rows:auto 1fr auto auto; }
+  .dock{
+    position:relative; left:auto; top:auto; transform:none;
+    flex-direction:row; align-self:center; justify-self:center;
+    max-width:calc(100% - 16px); margin:2px 8px 0; padding:4px; gap:2px;
+    overflow-x:auto; border-radius:18px; scrollbar-width:none;
+  }
+  .dock::-webkit-scrollbar{ display:none; }
+  .dk{ width:40px; height:40px; border-radius:12px; }
+  .dk-sep{ width:1.5px; height:auto; margin:7px 3px; }
+  .dk[data-tip]:hover::after{ display:none; }
+  .fly{ position:fixed; left:10px; right:10px; top:auto; width:auto; max-width:420px; margin:0 auto; animation:none; }
+}
+@media (max-width:420px){
+  .dk{ width:34px; height:36px; border-radius:10px; }
+  .dk svg{ width:20px; height:20px; }
+  .dk-dot{ right:3px; bottom:4px; width:8px; height:8px; }
+  .dk-sep{ margin:6px 1px; }
+}
+@media (max-width:560px){
+  .goto label{ display:none; }
+  .goto{ padding-left:4px; }
+  .goto input{ width:3em; }
+}

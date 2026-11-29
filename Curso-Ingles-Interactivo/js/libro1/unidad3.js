@@ -86,7 +86,7 @@ U.pages.push({
 U.pages.push({
   id: 'u3-frecuencia', lesson: '3A', skill: 'Gramática', title: 'Adverbios y expresiones de frecuencia',
   html: `
-<p class="lead">Para decir <b>con qué frecuencia</b> haces algo usas adverbios (<i>always, never…</i>) o expresiones (<i>once a week, every day</i>). Se usan con el presente simple que viste en la Unidad 2.</p>
+<p class="lead">Para decir <b>con qué frecuencia</b> haces algo usas adverbios (<i>always, never…</i>) o expresiones (<i>once a week, every day</i>). Se usan con el presente simple que viste en la Unidad 2. Está en SB p.23 (cuadro Grammar) y en Grammar practice p.80.</p>
 
 <h3>Los adverbios: de 100% a 0%</h3>
 <div class="tbl-wrap"><table class="tbl">
@@ -595,107 +595,1885 @@ U.pages.push({
 
 /* ---------- Como en tu eWorkbook: 3A ---------- */
 U.pages.push({
-  id: 'u3-wb-3a', lesson: 'eWorkbook', skill: '3A · WB p.134', title: 'Como en tu eWorkbook: 3A',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de tu eWorkbook (Workbook p.134). Al lado de cada parte va tu nota en la plataforma. En 3A bajaste mucho: 0% al ordenar oraciones y 17% en la conversación con frecuencia.</p>
-<div class="note rev"><div class="nt">Recuerda (3A)</div><p>Los adverbios (<i>always, usually, often, sometimes, never</i>) van <b>antes del verbo</b> o <b>después de be</b>. Las expresiones (<i>once a week, twice a month, every day</i>) van <b>al final</b>.</p></div>
-<div data-sets></div>`,
-  sets: [
-    { title: 'A. Ordena las palabras', note: 'Como WB 3A, ejercicio 1. En la plataforma: 0%.', items: [
-      { id: 'u3-w01', k: 'write', instr: 'Ordena las palabras para formar la oración:', q: 'always / late / is / my brother', a: ['My brother is always late'], show: 'My brother is always late.', why: 'Con be, el adverbio va después: is always.' },
-      { id: 'u3-w02', k: 'write', instr: 'Ordena las palabras para formar la oración:', q: 'twice a week / the gym / goes to / she', a: ['She goes to the gym twice a week'], show: 'She goes to the gym twice a week.', why: 'La expresión de frecuencia va al final.' },
-      { id: 'u3-w03', k: 'write', instr: 'Ordena las palabras para formar la oración:', q: 'never / meat / eat / I', a: ['I never eat meat'], show: 'I never eat meat.', why: 'never va antes del verbo principal.' },
-      { id: 'u3-w04', k: 'write', instr: 'Ordena las palabras para formar la oración:', q: 'usually / we / dinner / have / at seven', a: ['We usually have dinner at seven'], show: 'We usually have dinner at seven.', why: 'usually antes del verbo: usually have.' },
-      { id: 'u3-w05', k: 'write', instr: 'Ordena las palabras para formar la oración:', q: 'my grandparents / once a month / visit / I', a: ['I visit my grandparents once a month', 'Once a month I visit my grandparents', 'Once a month, I visit my grandparents'], show: 'I visit my grandparents once a month.', why: 'once a month va al final (o al inicio).' }
-    ]},
-    { title: 'B. Completa con frecuencia', note: 'Como WB 3A, ejercicio 2. En la plataforma: 17%.', items: [
-      { id: 'u3-w06', k: 'blank', q: '"How ___ do you see your cousins?" "Every weekend."', a: ['often'], why: 'How often…? pregunta la frecuencia.' },
-      { id: 'u3-w07', k: 'blank', q: 'I go to the movies ___ a month. (dos veces)', a: ['twice'], why: 'dos veces = twice.' },
-      { id: 'u3-w08', k: 'blank', q: 'We eat out ___ a week. (una vez)', a: ['once'], why: 'una vez = once.' },
-      { id: 'u3-w09', k: 'blank', q: 'I play soccer three ___ a week.', a: ['times'], why: 'Desde tres: three times, four times…' },
-      { id: 'u3-w10', k: 'blank', q: 'I ___ watch TV in the morning. I hate it! (nunca)', a: ['never'], why: 'nunca = never.' },
-      { id: 'u3-w11', k: 'blank', q: 'She ___ gets up at six. (normalmente)', a: ['usually'], why: 'normalmente = usually.' },
-      { id: 'u3-w12', k: 'blank', q: 'I see my best friend ___ day. (cada)', a: ['every'], why: 'every day = todos los días.' }
-    ]},
-    { title: 'C. La familia', note: 'Como WB 3A, ejercicios 3 y 4. En la plataforma: 33% en completar las palabras.', items: [
-      { id: 'u3-w13', k: 'mc', q: "My mother's sister is my ___.", o: ['aunt', 'niece', 'cousin'], a: 'aunt', why: 'La hermana de tu mamá es tu tía: aunt.' },
-      { id: 'u3-w14', k: 'mc', q: "My brother's son is my ___.", o: ['nephew', 'uncle', 'cousin'], a: 'nephew', why: 'El hijo de tu hermano es tu sobrino: nephew.' },
-      { id: 'u3-w15', k: 'mc', q: "My wife's mother is my ___.", o: ['mother-in-law', 'grandmother', 'aunt'], a: 'mother-in-law', why: 'La mamá de tu esposa es tu suegra: mother-in-law.' },
-      { id: 'u3-w16', k: 'mc', q: "My sister's daughter is my ___.", o: ['niece', 'nephew', 'aunt'], a: 'niece', why: 'La hija de tu hermana es tu sobrina: niece.' },
-      { id: 'u3-w17', k: 'mc', q: "My husband's brother is my ___.", o: ['brother-in-law', 'cousin', 'uncle'], a: 'brother-in-law', why: 'El hermano de tu esposo es tu cuñado: brother-in-law.' },
-      { id: 'u3-w18', k: 'blank', q: "My aunt's children are my ___.", a: ['cousins'], why: 'Los hijos de tu tía son tus primos: cousins.' },
-      { id: 'u3-w19', k: 'blank', q: "My father's father is my ___.", a: ['grandfather', 'grandpa'], why: 'El papá de tu papá es tu abuelo: grandfather.' }
-    ]}
-  ]
+ "id": "u3-ewb-3a",
+ "lesson": "eWorkbook",
+ "skill": "3A · Language",
+ "title": "Como en tu eWorkbook: 3A",
+ "html": "<p class=\"lead\">Las mismas actividades de tu plataforma (<i>Level 1 eWorkbook</i>, Unit 3), en el mismo orden y con el mismo tipo de respuesta, pero con oraciones nuevas. Cada actividad dice tu nota en la plataforma (primer intento / último).</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: ordena las palabras",
+   "note": "Como en la plataforma: toca las palabras en orden para formar la oración. Tu nota en la plataforma: 0% / -.",
+   "items": [
+    {
+     "id": "u3-ew001",
+     "k": "order",
+     "w": [
+      "My",
+      "brother",
+      "is",
+      "always",
+      "late",
+      "for work",
+      "."
+     ],
+     "why": "be + always."
+    },
+    {
+     "id": "u3-ew002",
+     "k": "order",
+     "w": [
+      "We",
+      "visit",
+      "our grandparents",
+      "once a month",
+      "."
+     ],
+     "why": "La expresión va al final."
+    },
+    {
+     "id": "u3-ew003",
+     "k": "order",
+     "w": [
+      "I",
+      "never",
+      "drink",
+      "coffee",
+      "at night",
+      "."
+     ],
+     "why": "never antes del verbo."
+    },
+    {
+     "id": "u3-ew004",
+     "k": "order",
+     "w": [
+      "My aunt",
+      "often",
+      "cooks",
+      "for the family",
+      "."
+     ],
+     "why": "often antes del verbo."
+    },
+    {
+     "id": "u3-ew005",
+     "k": "order",
+     "w": [
+      "They",
+      "are",
+      "hardly ever",
+      "at home",
+      "."
+     ],
+     "why": "be + hardly ever."
+    },
+    {
+     "id": "u3-ew006",
+     "k": "order",
+     "w": [
+      "Do",
+      "you",
+      "usually",
+      "get up",
+      "early",
+      "?"
+     ],
+     "why": "Do + you + usually + verbo."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: completa la conversación",
+   "note": "Como en la plataforma: completa los adverbios y expresiones de frecuencia. La primera letra ya está. Tu nota en la plataforma: 17% / -.",
+   "items": [
+    {
+     "id": "u3-ew007",
+     "k": "blank",
+     "q": "A: What do you u___ do on Sundays?",
+     "a": [
+      "sually",
+      "usually"
+     ],
+     "show": "usually",
+     "why": "usually = normalmente."
+    },
+    {
+     "id": "u3-ew008",
+     "k": "blank",
+     "q": "B: I visit my grandmother o___ a week, on Sunday.",
+     "a": [
+      "nce",
+      "once"
+     ],
+     "show": "once",
+     "why": "once a week."
+    },
+    {
+     "id": "u3-ew009",
+     "k": "blank",
+     "q": "B: We s___ go to the park, but not every week.",
+     "a": [
+      "ometimes",
+      "sometimes"
+     ],
+     "show": "sometimes",
+     "why": "sometimes = a veces."
+    },
+    {
+     "id": "u3-ew010",
+     "k": "blank",
+     "q": "A: Do you watch soccer on TV? B: Yes, e___ Saturday!",
+     "a": [
+      "very",
+      "every"
+     ],
+     "show": "every",
+     "why": "every Saturday."
+    },
+    {
+     "id": "u3-ew011",
+     "k": "blank",
+     "q": "A: Does your brother come, too? B: No, h___ ever. He's very busy.",
+     "a": [
+      "ardly",
+      "hardly"
+     ],
+     "show": "hardly",
+     "why": "hardly ever = casi nunca."
+    },
+    {
+     "id": "u3-ew012",
+     "k": "blank",
+     "q": "B: My dad n___ comes. He works on Sundays.",
+     "a": [
+      "ever",
+      "never"
+     ],
+     "show": "never",
+     "why": "never = nunca."
+    }
+   ]
+  },
+  {
+   "title": "3 · Pronunciation: el acento en la frecuencia",
+   "note": "En la plataforma grabas tu voz. Aquí escucha: ¿qué palabra lleva más acento? Después repite. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u3-ew013",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "I always walk to work.",
+     "q": "I always walk to work.",
+     "o": [
+      "always",
+      "I",
+      "to"
+     ],
+     "a": "always",
+     "why": "Los adverbios de frecuencia llevan acento."
+    },
+    {
+     "id": "u3-ew014",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "She never eats meat.",
+     "q": "She never eats meat.",
+     "o": [
+      "she",
+      "never",
+      "eats"
+     ],
+     "a": "never",
+     "why": "never lleva acento."
+    },
+    {
+     "id": "u3-ew015",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "We go out twice a month.",
+     "q": "We go out twice a month.",
+     "o": [
+      "we",
+      "out",
+      "twice"
+     ],
+     "a": "twice",
+     "why": "twice a month."
+    },
+    {
+     "id": "u3-ew016",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "They hardly ever call.",
+     "q": "They hardly ever call.",
+     "o": [
+      "they",
+      "hardly",
+      "call"
+     ],
+     "a": "hardly",
+     "why": "HARD-ly ever."
+    }
+   ]
+  },
+  {
+   "title": "4 · Vocabulary: une las partes",
+   "note": "Como en la plataforma: une las dos partes de la oración. Tu nota en la plataforma: 33% / -.",
+   "items": [
+    {
+     "id": "u3-ew017",
+     "k": "match",
+     "pairs": [
+      [
+       "My uncle",
+       "is my mother's brother."
+      ],
+      [
+       "My niece",
+       "is my sister's daughter."
+      ],
+      [
+       "My grandparents",
+       "are my father's parents."
+      ]
+     ],
+     "why": "uncle, niece, grandparents."
+    },
+    {
+     "id": "u3-ew018",
+     "k": "match",
+     "pairs": [
+      [
+       "My father-in-law",
+       "is my wife's father."
+      ],
+      [
+       "My cousin",
+       "is my aunt's son."
+      ],
+      [
+       "My granddaughter",
+       "is my son's daughter."
+      ]
+     ],
+     "why": "in-laws, cousin, granddaughter."
+    }
+   ]
+  },
+  {
+   "title": "5 · Vocabulary: la familia de Andrea",
+   "note": "Como en la plataforma: completa las palabras de la familia. La primera letra ya está. Tu nota en la plataforma: 78% / -.",
+   "items": [
+    {
+     "id": "u3-ew019",
+     "k": "blank",
+     "q": "This is me with my b___. His name is Luis.",
+     "a": [
+      "rother",
+      "brother"
+     ],
+     "show": "brother",
+     "why": "brother = hermano."
+    },
+    {
+     "id": "u3-ew020",
+     "k": "blank",
+     "q": "And this is Luis's w___, Carla.",
+     "a": [
+      "ife",
+      "wife"
+     ],
+     "show": "wife",
+     "why": "wife = esposa."
+    },
+    {
+     "id": "u3-ew021",
+     "k": "blank",
+     "q": "They have two children, so I have a n___ and a niece.",
+     "a": [
+      "ephew",
+      "nephew"
+     ],
+     "show": "nephew",
+     "why": "nephew = sobrino."
+    },
+    {
+     "id": "u3-ew022",
+     "k": "blank",
+     "q": "This is my m___. She makes the best tamales!",
+     "a": [
+      "other",
+      "mother"
+     ],
+     "show": "mother",
+     "why": "mother = mamá."
+    },
+    {
+     "id": "u3-ew023",
+     "k": "blank",
+     "q": "My mom's sister is my a___, Rosa.",
+     "a": [
+      "unt",
+      "aunt"
+     ],
+     "show": "aunt",
+     "why": "aunt = tía."
+    },
+    {
+     "id": "u3-ew024",
+     "k": "blank",
+     "q": "Rosa's son is my c___.",
+     "a": [
+      "ousin",
+      "cousin"
+     ],
+     "show": "cousin",
+     "why": "cousin = primo."
+    },
+    {
+     "id": "u3-ew025",
+     "k": "blank",
+     "q": "My mom and dad are my p___.",
+     "a": [
+      "arents",
+      "parents"
+     ],
+     "show": "parents",
+     "why": "parents = padres."
+    },
+    {
+     "id": "u3-ew026",
+     "k": "blank",
+     "q": "My dad's mother is my g___.",
+     "a": [
+      "randmother",
+      "grandmother"
+     ],
+     "show": "grandmother",
+     "why": "grandmother = abuela."
+    },
+    {
+     "id": "u3-ew027",
+     "k": "blank",
+     "q": "Carla's mother is Luis's mother-in-l___.",
+     "a": [
+      "aw",
+      "law"
+     ],
+     "show": "law",
+     "why": "mother-in-law = suegra."
+    }
+   ]
+  }
+ ]
 });
 
-/* ---------- Como en tu eWorkbook: 3B y 3C ---------- */
+/* ---------- Como en tu eWorkbook: 3B ---------- */
 U.pages.push({
-  id: 'u3-wb-3bc', lesson: 'eWorkbook', skill: '3B y 3C · WB p.135–136', title: 'Como en tu eWorkbook: 3B y 3C',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de WB 3B y 3C (p.135–136). En la lectura te fue muy bien (83–100%). En 3C, tu primer intento fue 70–80%, pero el último quedó en 0%: vale la pena repetirlos.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. also o too', note: 'Como WB 3B, ejercicio 3. En la plataforma: 83%.', items: [
-      { id: 'u3-w20', k: 'blank', q: 'I like swimming, and I ___ like running.', a: ['also'], why: 'Antes del verbo: also.' },
-      { id: 'u3-w21', k: 'blank', q: 'My sister plays the violin. She plays the guitar, ___.', a: ['too'], why: 'Al final con coma: too.' },
-      { id: 'u3-w22', k: 'blank', q: "He's a doctor, and he's ___ a teacher.", a: ['also'], why: 'Después de be: also.' },
-      { id: 'u3-w23', k: 'blank', q: 'We visit museums, and we go to galleries, ___.', a: ['too'], why: 'Al final con coma: too.' }
-    ]},
-    { title: 'B. La forma -ing', note: 'Como WB 3C, ejercicio 1. En la plataforma: 80% y luego 0%.', items: [
-      { id: 'u3-w24', k: 'blank', q: 'I love ___ (live) in Antigua.', a: ['living'], why: 'Termina en e: se quita la e. live → living.' },
-      { id: 'u3-w25', k: 'blank', q: 'My dad enjoys ___ (drive) his car.', a: ['driving'], why: 'drive → driving.' },
-      { id: 'u3-w26', k: 'blank', q: "I don't mind ___ (make) breakfast.", a: ['making'], why: 'make → making.' },
-      { id: 'u3-w27', k: 'blank', q: 'My brother loves ___ (swim) in the lake.', a: ['swimming'], why: 'swim duplica la m: swimming.' },
-      { id: 'u3-w28', k: 'blank', q: 'She hates ___ (run) in the rain.', a: ['running'], why: 'run duplica la n: running.' },
-      { id: 'u3-w29', k: 'blank', q: 'We enjoy ___ (sit) in the park on Sundays.', a: ['sitting'], why: 'sit duplica la t: sitting.' }
-    ]},
-    { title: 'C. love, like, hate, enjoy, don\'t mind', note: 'Como WB 3C, ejercicio 2. En la plataforma: 70% y luego 0%.', items: [
-      { id: 'u3-w30', k: 'mc', q: '"Do you like cooking?" "No, I ___ it. It\'s terrible!"', o: ['hate', 'love', 'enjoy'], a: 'hate', why: 'It\'s terrible: hate.' },
-      { id: 'u3-w31', k: 'mc', q: '"Is it OK to wash the dishes?" "Sure, I don\'t ___ doing it."', o: ['mind', 'hate', 'enjoy'], a: 'mind', why: 'I don\'t mind = no me molesta.' },
-      { id: 'u3-w32', k: 'mc', q: 'My sister ___ math. She never does her math homework.', o: ["doesn't like", 'loves', 'enjoys'], a: "doesn't like", why: 'Si nunca hace la tarea, no le gusta.' },
-      { id: 'u3-w33', k: 'blank', q: 'He ___ (enjoy / play) golf every Sunday.', a: ['enjoys playing'], why: 'He → enjoys + playing.' },
-      { id: 'u3-w34', k: 'blank', q: 'I ___ (not like / get up) early.', a: ["don't like getting up", 'do not like getting up'], why: "don't like + getting up." }
-    ]},
-    { title: 'D. ¿do, go, play, have o visit?', note: 'Como WB 3C, ejercicios 3 y 4. En la plataforma: 88–100%.', items: [
-      { id: 'u3-w35', k: 'mc', q: '___ yoga', o: ['do', 'go', 'play'], a: 'do', why: 'do yoga, do karate.' },
-      { id: 'u3-w36', k: 'mc', q: '___ bowling', o: ['go', 'do', 'have'], a: 'go', why: 'go + -ing: go bowling.' },
-      { id: 'u3-w37', k: 'mc', q: '___ a picnic', o: ['have', 'play', 'go'], a: 'have', why: 'have a picnic, have a barbecue.' },
-      { id: 'u3-w38', k: 'mc', q: '___ relatives', o: ['visit', 'do', 'play'], a: 'visit', why: 'visit relatives, visit a museum.' },
-      { id: 'u3-w39', k: 'mc', q: '___ volleyball', o: ['play', 'go', 'do'], a: 'play', why: 'Deportes con pelota: play.' }
-    ]}
-  ]
+ "id": "u3-ewb-3b",
+ "lesson": "eWorkbook",
+ "skill": "3B · Skills",
+ "title": "Como en tu eWorkbook: 3B",
+ "html": "<p class=\"lead\">Lee rápido los anuncios (scanning): busca solo la información que necesitas.</p>\n<div class=\"reading paras\">\n  <div class=\"rtitle\">Four weekends to try</div>\n  <p><span class=\"en\" data-n=\"A\">Cooking weekend in Antigua: learn to make traditional food with a local chef. You eat everything you cook! Saturday and Sunday, from 10 a.m. to 3 p.m.</span><span class=\"en\" data-n=\"B\">Dance weekend in Xela: classes in the morning and dancing in the evenings. You don't need a partner. All levels are welcome.</span><span class=\"en\" data-n=\"C\">Kayak weekend at Lake Atitlán: two days on the water with a guide. You sleep in a small hotel next to the lake. Children over 12 can come, too.</span><span class=\"en\" data-n=\"D\">Photography weekend in Cobán: walk in the forest with a photographer and take pictures of birds and flowers. Bring your own camera.</span></p>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Reading: ¿en qué fin de semana?",
+   "note": "Como en la plataforma: busca rápido. ¿En qué anuncio puedes…? Tu nota en la plataforma: 100% / -.",
+   "items": [
+    {
+     "id": "u3-ew028",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "…eat the food you make?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": "A",
+     "why": "\"You eat everything you cook!\""
+    },
+    {
+     "id": "u3-ew029",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "…dance in the evenings?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": "B",
+     "why": "\"dancing in the evenings\"."
+    },
+    {
+     "id": "u3-ew030",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "…take pictures?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": "D",
+     "why": "Photography weekend."
+    },
+    {
+     "id": "u3-ew031",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "…sleep next to a lake?",
+     "o": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": "C",
+     "why": "\"a small hotel next to the lake\"."
+    }
+   ]
+  },
+  {
+   "title": "2 · Reading: ¿verdadero, falso o no lo dice?",
+   "note": "Como en la plataforma: lee otra vez y elige. Tu nota en la plataforma: 100% / -.",
+   "items": [
+    {
+     "id": "u3-ew032",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "On the cooking weekend, the classes are in the afternoon only.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "False",
+     "why": "De 10 a.m. a 3 p.m."
+    },
+    {
+     "id": "u3-ew033",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The cooking weekend is expensive.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "Doesn't say",
+     "why": "No dice el precio."
+    },
+    {
+     "id": "u3-ew034",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "You need a partner for the dance weekend.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "False",
+     "why": "\"You don't need a partner.\""
+    },
+    {
+     "id": "u3-ew035",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The dance weekend is good for beginners.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "True",
+     "why": "\"All levels are welcome.\""
+    },
+    {
+     "id": "u3-ew036",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "There is a guide on the kayak weekend.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "True",
+     "why": "\"with a guide\"."
+    },
+    {
+     "id": "u3-ew037",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Children of eight can go kayaking.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "False",
+     "why": "Solo mayores de 12."
+    },
+    {
+     "id": "u3-ew038",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "On the photography weekend, you get a free camera.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "False",
+     "why": "\"Bring your own camera.\""
+    },
+    {
+     "id": "u3-ew039",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The photographer is from Cobán.",
+     "o": [
+      "True",
+      "False",
+      "Doesn't say"
+     ],
+     "a": "Doesn't say",
+     "why": "No lo dice."
+    }
+   ]
+  },
+  {
+   "title": "3 · Reading: also o too",
+   "note": "Como en la plataforma: completa con also o too. Tu nota en la plataforma: 83% / -.",
+   "items": [
+    {
+     "id": "u3-ew040",
+     "k": "blank",
+     "q": "I like the cooking weekend, and I like the dance weekend, ___.",
+     "a": [
+      "too"
+     ],
+     "why": "too va al final."
+    },
+    {
+     "id": "u3-ew041",
+     "k": "blank",
+     "q": "I want to go kayaking, and I ___ want to take photos.",
+     "a": [
+      "also"
+     ],
+     "why": "also va antes del verbo."
+    },
+    {
+     "id": "u3-ew042",
+     "k": "blank",
+     "q": "My sister loves dancing. She ___ loves cooking.",
+     "a": [
+      "also"
+     ],
+     "why": "also antes del verbo."
+    },
+    {
+     "id": "u3-ew043",
+     "k": "blank",
+     "q": "Kayaking is fun. It's good exercise, ___.",
+     "a": [
+      "too"
+     ],
+     "why": "too al final."
+    },
+    {
+     "id": "u3-ew044",
+     "k": "blank",
+     "q": "The hotel is next to the lake. It's ___ very cheap.",
+     "a": [
+      "also"
+     ],
+     "why": "Con be: also va después."
+    },
+    {
+     "id": "u3-ew045",
+     "k": "blank",
+     "q": "My brother wants to come, ___.",
+     "a": [
+      "too"
+     ],
+     "why": "too al final."
+    }
+   ]
+  }
+ ]
 });
 
-/* ---------- Como en tu eWorkbook: 3D y repaso ---------- */
+/* ---------- Como en tu eWorkbook: 3C ---------- */
 U.pages.push({
-  id: 'u3-wb-3d', lesson: 'eWorkbook', skill: '3D y Review · WB p.137–139', title: 'Como en tu eWorkbook: 3D y repaso',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de WB 3D (p.137) y el repaso de la unidad (WB p.138–139). En la plataforma sacaste 13% en la hora y casi todo 3D está sin hacer.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. Escribe la hora', note: 'Como WB 3D, ejercicio 1. En la plataforma: 13%. Repasa la tabla de 3D si dudas.', items: [
-      { id: 'u3-w40', k: 'write', instr: 'Escribe la hora en inglés:', q: '9:30', a: ["It's nine thirty", 'nine thirty', 'It is nine thirty'], show: "It's nine thirty.", why: 'A las y media: la hora + thirty.' },
-      { id: 'u3-w41', k: 'write', instr: 'Escribe la hora en inglés:', q: '4:15', a: ["It's a quarter after four", 'a quarter after four', "It's four fifteen", 'four fifteen'], show: "It's a quarter after four.", why: '15 minutos = a quarter, + after.' },
-      { id: 'u3-w42', k: 'write', instr: 'Escribe la hora en inglés:', q: '6:45', a: ["It's a quarter to seven", 'a quarter to seven', "It's six forty-five", 'six forty-five'], show: "It's a quarter to seven.", why: 'Faltan 15 para las 7: a quarter to seven.' },
-      { id: 'u3-w43', k: 'write', instr: 'Escribe la hora en inglés:', q: '11:00', a: ["It's eleven o'clock", "eleven o'clock", 'It is eleven o\'clock'], show: "It's eleven o'clock.", why: "En punto: o'clock." },
-      { id: 'u3-w44', k: 'write', instr: 'Escribe la hora en inglés:', q: '2:10', a: ["It's ten after two", 'ten after two', "It's two ten", 'two ten'], show: "It's ten after two.", why: 'Del minuto 1 al 30: minutos + after + la hora.' },
-      { id: 'u3-w45', k: 'write', instr: 'Escribe la hora en inglés:', q: '8:50', a: ["It's ten to nine", 'ten to nine', "It's eight fifty", 'eight fifty'], show: "It's ten to nine.", why: 'Faltan 10 para las 9: ten to nine.' }
-    ]},
-    { title: 'B. Hacer planes', note: 'Como WB 3D, ejercicio 3. En la plataforma: sin hacer.', items: [
-      { id: 'u3-w46', k: 'blank', q: 'Do you have ___ for Saturday?', a: ['plans'], why: 'Do you have plans…? = ¿Tienes planes…?' },
-      { id: 'u3-w47', k: 'blank', q: 'Do you ___ to go to the movies?', a: ['want'], why: 'Do you want to…?' },
-      { id: 'u3-w48', k: 'blank', q: '___ about having lunch together?', a: ['How'], why: 'How about + -ing?' },
-      { id: 'u3-w49', k: 'blank', q: 'What time is good ___ you?', a: ['for'], why: 'What time is good for you?' },
-      { id: 'u3-w50', k: 'blank', q: "Let's ___ seven o'clock.", a: ['say'], why: "Let's say… = digamos…" }
-    ]},
-    { title: 'C. ¿Acepta o rechaza?', note: 'Como WB 3D, ejercicios 4 y 5. En la plataforma: sin hacer.', items: [
-      { id: 'u3-w51', k: 'mc', keepOrder: true, q: '"Yes, I\'d love to!"', o: ['Acepta', 'Rechaza'], a: 'Acepta', why: "I'd love to = me encantaría." },
-      { id: 'u3-w52', k: 'mc', keepOrder: true, q: '"Tonight? I\'m sorry, I can\'t."', o: ['Acepta', 'Rechaza'], a: 'Rechaza', why: "I'm sorry, I can't = lo siento, no puedo." },
-      { id: 'u3-w53', k: 'mc', keepOrder: true, q: '"I\'d love to, but I\'m busy."', o: ['Acepta', 'Rechaza'], a: 'Rechaza', why: "Empieza amable, pero but dice que no puede." },
-      { id: 'u3-w54', k: 'mc', q: '"Would you like to come to my party?"', o: ["Yes, I'd love to!", 'Yes, I like.', 'Yes, I do.'], a: "Yes, I'd love to!", why: "Para aceptar una invitación: Yes, I'd love to!" }
-    ]},
-    { title: 'D. Escucha (como el repaso)', note: 'Como la escucha del repaso, WB p.138. En la plataforma: 50%.', items: [
-      { id: 'u3-w55', k: 'listen', instr: '¿Cuántos primos trabajan en el café? Escribe el número.', say: 'My aunt has a café, and my two cousins work there with her.', a: ['2', 'two'], why: '"my two cousins".' },
-      { id: 'u3-w56', k: 'listen', instr: '¿Cuántas veces por semana nada la abuela? Escribe el número.', say: 'My grandmother goes swimming three times a week.', a: ['3', 'three'], why: '"three times a week".' },
-      { id: 'u3-w57', k: 'listen', instr: '¿Qué le encanta hacer al hermano? Escríbelo en inglés.', say: 'My brother hates shopping, but he loves playing golf.', a: ['playing golf', 'golf', 'play golf'], show: 'playing golf', why: '"he loves playing golf".' }
-    ]}
-  ]
+ "id": "u3-ewb-3c",
+ "lesson": "eWorkbook",
+ "skill": "3C · Language",
+ "title": "Como en tu eWorkbook: 3C",
+ "html": "<p class=\"lead\">Los verbos de gustos + <i>-ing</i>, su pronunciación y las actividades, como en tu plataforma.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: la forma -ing",
+   "note": "Como en la plataforma: escribe la forma -ing del verbo entre paréntesis. Tu nota en la plataforma: 80% / 0%.",
+   "items": [
+    {
+     "id": "u3-ew046",
+     "k": "blank",
+     "q": "I love ___ (play) soccer with my friends.",
+     "a": [
+      "playing"
+     ],
+     "why": "play → playing."
+    },
+    {
+     "id": "u3-ew047",
+     "k": "blank",
+     "q": "My mom enjoys ___ (cook) for the family.",
+     "a": [
+      "cooking"
+     ],
+     "why": "cook → cooking."
+    },
+    {
+     "id": "u3-ew048",
+     "k": "blank",
+     "q": "My dad doesn't mind ___ (drive) to work.",
+     "a": [
+      "driving"
+     ],
+     "why": "drive → driving (sin e)."
+    },
+    {
+     "id": "u3-ew049",
+     "k": "blank",
+     "q": "We like ___ (swim) in the lake.",
+     "a": [
+      "swimming"
+     ],
+     "why": "swim → swimming (doble m)."
+    },
+    {
+     "id": "u3-ew050",
+     "k": "blank",
+     "q": "My sister hates ___ (get) up early.",
+     "a": [
+      "getting"
+     ],
+     "why": "get → getting (doble t)."
+    },
+    {
+     "id": "u3-ew051",
+     "k": "blank",
+     "q": "Do you like ___ (dance)?",
+     "a": [
+      "dancing"
+     ],
+     "why": "dance → dancing."
+    },
+    {
+     "id": "u3-ew052",
+     "k": "blank",
+     "q": "I enjoy ___ (read) in bed.",
+     "a": [
+      "reading"
+     ],
+     "why": "read → reading."
+    },
+    {
+     "id": "u3-ew053",
+     "k": "blank",
+     "q": "They don't like ___ (shop) on weekends.",
+     "a": [
+      "shopping"
+     ],
+     "why": "shop → shopping (doble p)."
+    },
+    {
+     "id": "u3-ew054",
+     "k": "blank",
+     "q": "My grandpa loves ___ (ride) his bike.",
+     "a": [
+      "riding"
+     ],
+     "why": "ride → riding."
+    },
+    {
+     "id": "u3-ew055",
+     "k": "blank",
+     "q": "I hate ___ (sit) in traffic.",
+     "a": [
+      "sitting"
+     ],
+     "why": "sit → sitting (doble t)."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: gustos",
+   "note": "Como en la plataforma: completa con el verbo de gusto que indica la carita y la forma -ing del verbo. :) love/enjoy · :| don't mind · :( don't like/hate Tu nota en la plataforma: 70% / 0%.",
+   "items": [
+    {
+     "id": "u3-ew056",
+     "k": "blank",
+     "q": "I ___ (:) / go) to the beach.",
+     "a": [
+      "love going",
+      "enjoy going",
+      "like going"
+     ],
+     "show": "love going",
+     "why": "love / enjoy + -ing."
+    },
+    {
+     "id": "u3-ew057",
+     "k": "blank",
+     "q": "My brother ___ (:( / do) homework.",
+     "a": [
+      "hates doing",
+      "doesn't like doing",
+      "does not like doing"
+     ],
+     "show": "hates doing",
+     "why": "hates / doesn't like + -ing."
+    },
+    {
+     "id": "u3-ew058",
+     "k": "blank",
+     "q": "I ___ (:| / wash) the dishes.",
+     "a": [
+      "don't mind washing",
+      "do not mind washing"
+     ],
+     "show": "don't mind washing",
+     "why": "don't mind + -ing."
+    },
+    {
+     "id": "u3-ew059",
+     "k": "blank",
+     "q": "We ___ (:) / have) picnics in the park.",
+     "a": [
+      "love having",
+      "enjoy having",
+      "like having"
+     ],
+     "show": "love having",
+     "why": "love / enjoy + -ing."
+    },
+    {
+     "id": "u3-ew060",
+     "k": "blank",
+     "q": "My mom ___ (:( / watch) horror movies.",
+     "a": [
+      "hates watching",
+      "doesn't like watching",
+      "does not like watching"
+     ],
+     "show": "hates watching",
+     "why": "hates / doesn't like + -ing."
+    },
+    {
+     "id": "u3-ew061",
+     "k": "blank",
+     "q": "Ana ___ (:| / walk) to school.",
+     "a": [
+      "doesn't mind walking",
+      "does not mind walking"
+     ],
+     "show": "doesn't mind walking",
+     "why": "she → doesn't mind."
+    },
+    {
+     "id": "u3-ew062",
+     "k": "blank",
+     "q": "I ___ (:( / clean) my room.",
+     "a": [
+      "don't like cleaning",
+      "do not like cleaning",
+      "hate cleaning"
+     ],
+     "show": "don't like cleaning",
+     "why": "don't like / hate + -ing."
+    },
+    {
+     "id": "u3-ew063",
+     "k": "blank",
+     "q": "My friends ___ (:) / play) video games.",
+     "a": [
+      "love playing",
+      "enjoy playing",
+      "like playing"
+     ],
+     "show": "love playing",
+     "why": "love / enjoy + -ing."
+    },
+    {
+     "id": "u3-ew064",
+     "k": "blank",
+     "q": "Pedro ___ (:) / swim).",
+     "a": [
+      "loves swimming",
+      "enjoys swimming",
+      "likes swimming"
+     ],
+     "show": "loves swimming",
+     "why": "he → loves + -ing."
+    },
+    {
+     "id": "u3-ew065",
+     "k": "blank",
+     "q": "I ___ (:| / get up) early.",
+     "a": [
+      "don't mind getting up",
+      "do not mind getting up"
+     ],
+     "show": "don't mind getting up",
+     "why": "don't mind + -ing."
+    }
+   ]
+  },
+  {
+   "title": "3 · Pronunciation: la terminación -ing",
+   "note": "En la plataforma grabas tu voz. Aquí escucha: la terminación -ing suena /ɪŋ/, sin \"g\" fuerte al final. Elige la palabra que oyes y repite. Tu nota en la plataforma: 100% / 100%.",
+   "items": [
+    {
+     "id": "u3-ew066",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "I love dancing.",
+     "q": "I love ___.",
+     "o": [
+      "dancing",
+      "dance"
+     ],
+     "a": "dancing",
+     "why": "Se oye /ɪŋ/ al final."
+    },
+    {
+     "id": "u3-ew067",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "We enjoy swimming.",
+     "q": "We enjoy ___.",
+     "o": [
+      "swim",
+      "swimming"
+     ],
+     "a": "swimming",
+     "why": "Se oye /ɪŋ/ al final."
+    },
+    {
+     "id": "u3-ew068",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "She doesn't mind cooking.",
+     "q": "She doesn't mind ___.",
+     "o": [
+      "cooking",
+      "cook"
+     ],
+     "a": "cooking",
+     "why": "Se oye /ɪŋ/ al final."
+    }
+   ]
+  },
+  {
+   "title": "4 · Vocabulary: ordena las letras",
+   "note": "Como en la plataforma: ordena las letras para escribir la actividad. Tu nota en la plataforma: 88% / -.",
+   "items": [
+    {
+     "id": "u3-ew069",
+     "k": "blank",
+     "q": "OG GIDNANC → ___",
+     "a": [
+      "go dancing"
+     ],
+     "why": "go dancing."
+    },
+    {
+     "id": "u3-ew070",
+     "k": "blank",
+     "q": "OD GOYA → ___",
+     "a": [
+      "do yoga"
+     ],
+     "why": "do yoga."
+    },
+    {
+     "id": "u3-ew071",
+     "k": "blank",
+     "q": "YALP FOLG → ___",
+     "a": [
+      "play golf"
+     ],
+     "why": "play golf."
+    },
+    {
+     "id": "u3-ew072",
+     "k": "blank",
+     "q": "OG GINLOWB → ___",
+     "a": [
+      "go bowling"
+     ],
+     "why": "go bowling."
+    },
+    {
+     "id": "u3-ew073",
+     "k": "blank",
+     "q": "AVHE A CINPIC → ___",
+     "a": [
+      "have a picnic"
+     ],
+     "why": "have a picnic."
+    },
+    {
+     "id": "u3-ew074",
+     "k": "blank",
+     "q": "IVTIS A SUMMEU → ___",
+     "a": [
+      "visit a museum"
+     ],
+     "why": "visit a museum."
+    },
+    {
+     "id": "u3-ew075",
+     "k": "blank",
+     "q": "OD TRAEKA → ___",
+     "a": [
+      "do karate"
+     ],
+     "why": "do karate."
+    },
+    {
+     "id": "u3-ew076",
+     "k": "blank",
+     "q": "OG GNIMMIWS → ___",
+     "a": [
+      "go swimming"
+     ],
+     "why": "go swimming."
+    }
+   ]
+  },
+  {
+   "title": "5 · Vocabulary: el verbo correcto",
+   "note": "Como en la plataforma: completa con el verbo correcto (do, play, go, have, visit). Tu nota en la plataforma: 100% / -.",
+   "items": [
+    {
+     "id": "u3-ew077",
+     "k": "blank",
+     "q": "It's a beautiful day! Let's ___ a barbecue.",
+     "a": [
+      "have"
+     ],
+     "why": "have a barbecue."
+    },
+    {
+     "id": "u3-ew078",
+     "k": "blank",
+     "q": "When it rains, I like to ___ a museum.",
+     "a": [
+      "visit"
+     ],
+     "why": "visit a museum."
+    },
+    {
+     "id": "u3-ew079",
+     "k": "blank",
+     "q": "My dad and I ___ golf on Sundays.",
+     "a": [
+      "play"
+     ],
+     "why": "play golf."
+    },
+    {
+     "id": "u3-ew080",
+     "k": "blank",
+     "q": "My sister ___ karate after school.",
+     "a": [
+      "does"
+     ],
+     "why": "she → does karate."
+    },
+    {
+     "id": "u3-ew081",
+     "k": "blank",
+     "q": "Do you want to ___ bike riding with me?",
+     "a": [
+      "go"
+     ],
+     "why": "go bike riding."
+    },
+    {
+     "id": "u3-ew082",
+     "k": "blank",
+     "q": "We ___ a picnic next to the lake every summer.",
+     "a": [
+      "have"
+     ],
+     "why": "have a picnic."
+    },
+    {
+     "id": "u3-ew083",
+     "k": "blank",
+     "q": "I ___ yoga in the morning. It helps me relax.",
+     "a": [
+      "do"
+     ],
+     "why": "do yoga."
+    },
+    {
+     "id": "u3-ew084",
+     "k": "blank",
+     "q": "Let's ___ shopping on Saturday!",
+     "a": [
+      "go"
+     ],
+     "why": "go shopping."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: 3D ---------- */
+U.pages.push({
+ "id": "u3-ewb-3d",
+ "lesson": "eWorkbook",
+ "skill": "3D · Skills",
+ "title": "Como en tu eWorkbook: 3D",
+ "html": "<p class=\"lead\">La hora, hacer planes y aceptar o rechazar invitaciones.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Speaking: ¿qué hora es?",
+   "note": "En la plataforma ves relojes. Aquí escribe la hora en palabras. Tu nota en la plataforma: 13% / -.",
+   "items": [
+    {
+     "id": "u3-ew085",
+     "k": "write",
+     "instr": "Escribe la hora:",
+     "q": "8:00",
+     "a": [
+      "It's eight o'clock",
+      "eight o'clock",
+      "eight"
+     ],
+     "show": "It's eight o'clock.",
+     "why": "o'clock en punto."
+    },
+    {
+     "id": "u3-ew086",
+     "k": "write",
+     "instr": "Escribe la hora:",
+     "q": "3:30",
+     "a": [
+      "It's three thirty",
+      "three thirty",
+      "It's half past three"
+     ],
+     "show": "It's three thirty.",
+     "why": "three thirty."
+    },
+    {
+     "id": "u3-ew087",
+     "k": "write",
+     "instr": "Escribe la hora:",
+     "q": "6:15",
+     "a": [
+      "It's a quarter after six",
+      "a quarter after six",
+      "It's six fifteen",
+      "six fifteen"
+     ],
+     "show": "It's a quarter after six.",
+     "why": "a quarter after six."
+    },
+    {
+     "id": "u3-ew088",
+     "k": "write",
+     "instr": "Escribe la hora:",
+     "q": "10:45",
+     "a": [
+      "It's a quarter to eleven",
+      "a quarter to eleven",
+      "It's ten forty-five",
+      "ten forty-five",
+      "ten forty five"
+     ],
+     "show": "It's a quarter to eleven.",
+     "why": "a quarter to eleven."
+    },
+    {
+     "id": "u3-ew089",
+     "k": "write",
+     "instr": "Escribe la hora:",
+     "q": "1:05",
+     "a": [
+      "It's five after one",
+      "five after one",
+      "It's one oh five",
+      "one oh five"
+     ],
+     "show": "It's five after one.",
+     "why": "five after one."
+    },
+    {
+     "id": "u3-ew090",
+     "k": "write",
+     "instr": "Escribe la hora:",
+     "q": "9:20",
+     "a": [
+      "It's twenty after nine",
+      "twenty after nine",
+      "It's nine twenty",
+      "nine twenty"
+     ],
+     "show": "It's twenty after nine.",
+     "why": "twenty after nine."
+    },
+    {
+     "id": "u3-ew091",
+     "k": "write",
+     "instr": "Escribe la hora:",
+     "q": "4:50",
+     "a": [
+      "It's ten to five",
+      "ten to five",
+      "It's four fifty",
+      "four fifty"
+     ],
+     "show": "It's ten to five.",
+     "why": "ten to five."
+    },
+    {
+     "id": "u3-ew092",
+     "k": "write",
+     "instr": "Escribe la hora:",
+     "q": "12:00",
+     "a": [
+      "It's twelve o'clock",
+      "twelve o'clock",
+      "It's noon",
+      "noon",
+      "It's midnight",
+      "midnight"
+     ],
+     "show": "It's twelve o'clock.",
+     "why": "twelve o'clock."
+    }
+   ]
+  },
+  {
+   "title": "2 · Speaking: ¿verdadero o falso?",
+   "note": "Como en la plataforma: escucha la conversación y elige. Tu nota en la plataforma: - / -.",
+   "audio": {
+    "label": "Luis y Carmen",
+    "say": [
+     "Hi, Carmen! Do you have plans after work today?",
+     "Not really. Why?",
+     "Do you want to go to the movies with me?",
+     "Oh, sorry, I can't tonight. I'm really tired.",
+     "OK. How about tomorrow? Are you free tomorrow evening?",
+     "Yes, tomorrow is good!",
+     "Great! Let's meet at the movie theater. What time is good for you?",
+     "Let's say seven o'clock.",
+     "Perfect. See you tomorrow!"
+    ]
+   },
+   "items": [
+    {
+     "id": "u3-ew093",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Luis invites Carmen to the movies.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "\"Do you want to go to the movies with me?\""
+    },
+    {
+     "id": "u3-ew094",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Carmen accepts the invitation for tonight.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "\"Sorry, I can't tonight.\""
+    },
+    {
+     "id": "u3-ew095",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Carmen is tired.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "\"I'm really tired.\""
+    },
+    {
+     "id": "u3-ew096",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "They plan to meet tomorrow.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "\"How about tomorrow?\""
+    },
+    {
+     "id": "u3-ew097",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "They meet at eight o'clock.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "A las siete."
+    }
+   ]
+  },
+  {
+   "title": "3 · Speaking: completa las frases",
+   "note": "Como en la plataforma: completa con las palabras del cuadro. Después escucha otra vez. Tu nota en la plataforma: - / -.",
+   "bank": [
+    "about",
+    "can't",
+    "How",
+    "Let's",
+    "plans",
+    "say",
+    "time",
+    "want"
+   ],
+   "items": [
+    {
+     "id": "u3-ew098",
+     "k": "drop",
+     "q": "Do you have ___ after work today?",
+     "o": [
+      "about",
+      "can't",
+      "How",
+      "Let's",
+      "plans",
+      "say",
+      "time",
+      "want"
+     ],
+     "a": "plans",
+     "why": "plans = planes."
+    },
+    {
+     "id": "u3-ew099",
+     "k": "drop",
+     "q": "Do you ___ to go to the movies with me?",
+     "o": [
+      "about",
+      "can't",
+      "How",
+      "Let's",
+      "plans",
+      "say",
+      "time",
+      "want"
+     ],
+     "a": "want",
+     "why": "Do you want to…?"
+    },
+    {
+     "id": "u3-ew100",
+     "k": "drop",
+     "q": "Oh, sorry, I ___ tonight.",
+     "o": [
+      "about",
+      "can't",
+      "How",
+      "Let's",
+      "plans",
+      "say",
+      "time",
+      "want"
+     ],
+     "a": "can't",
+     "why": "I can't = no puedo."
+    },
+    {
+     "id": "u3-ew101",
+     "k": "drop",
+     "q": "OK. How ___ tomorrow?",
+     "o": [
+      "about",
+      "can't",
+      "How",
+      "Let's",
+      "plans",
+      "say",
+      "time",
+      "want"
+     ],
+     "a": "about",
+     "why": "How about…? = ¿Qué tal…?"
+    },
+    {
+     "id": "u3-ew102",
+     "k": "drop",
+     "q": "Great! ___ meet at the movie theater.",
+     "o": [
+      "about",
+      "can't",
+      "How",
+      "Let's",
+      "plans",
+      "say",
+      "time",
+      "want"
+     ],
+     "a": "Let's",
+     "why": "Let's + verbo."
+    },
+    {
+     "id": "u3-ew103",
+     "k": "drop",
+     "q": "What ___ is good for you?",
+     "o": [
+      "about",
+      "can't",
+      "How",
+      "Let's",
+      "plans",
+      "say",
+      "time",
+      "want"
+     ],
+     "a": "time",
+     "why": "What time…?"
+    },
+    {
+     "id": "u3-ew104",
+     "k": "drop",
+     "q": "Let's ___ seven o'clock.",
+     "o": [
+      "about",
+      "can't",
+      "How",
+      "Let's",
+      "plans",
+      "say",
+      "time",
+      "want"
+     ],
+     "a": "say",
+     "why": "Let's say… = digamos."
+    },
+    {
+     "id": "u3-ew105",
+     "k": "drop",
+     "q": "___ about Saturday?",
+     "o": [
+      "about",
+      "can't",
+      "How",
+      "Let's",
+      "plans",
+      "say",
+      "time",
+      "want"
+     ],
+     "a": "How",
+     "why": "How about…?"
+    }
+   ]
+  },
+  {
+   "title": "4 · Speaking: une pregunta y respuesta",
+   "note": "Como en la plataforma: une cada invitación con su respuesta. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u3-ew106",
+     "k": "match",
+     "pairs": [
+      [
+       "Do you want to come to my party on Friday?",
+       "Friday? Sorry, I can't. I'm busy."
+      ],
+      [
+       "Would you like to go for a coffee?",
+       "Yes, I'd love to!"
+      ],
+      [
+       "How about a picnic on Sunday?",
+       "Great idea!"
+      ]
+     ],
+     "why": "Acepta o rechaza."
+    },
+    {
+     "id": "u3-ew107",
+     "k": "match",
+     "pairs": [
+      [
+       "Do you want to play tennis tomorrow?",
+       "Sorry, I can't. I work tomorrow."
+      ],
+      [
+       "Are you free tonight?",
+       "Yes, I am. Why?"
+      ]
+     ],
+     "why": "Respuestas lógicas."
+    }
+   ]
+  },
+  {
+   "title": "5 · Speaking: ¿acepta o rechaza?",
+   "note": "Como en la plataforma: escucha y elige si la persona acepta o rechaza. Después repite con entonación de entusiasmo o de disculpa. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u3-ew108",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Do you want to go dancing tonight? I'm sorry, I can't. I have an exam tomorrow.",
+     "q": "Conversación 1",
+     "o": [
+      "Accept",
+      "Decline"
+     ],
+     "a": "Decline",
+     "why": "\"I'm sorry, I can't.\""
+    },
+    {
+     "id": "u3-ew109",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Would you like to come to my barbecue? Yes, I'd love to!",
+     "q": "Conversación 2",
+     "o": [
+      "Accept",
+      "Decline"
+     ],
+     "a": "Accept",
+     "why": "\"I'd love to!\""
+    },
+    {
+     "id": "u3-ew110",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "How about a picnic on Saturday? Great idea!",
+     "q": "Conversación 3",
+     "o": [
+      "Accept",
+      "Decline"
+     ],
+     "a": "Accept",
+     "why": "\"Great idea!\""
+    },
+    {
+     "id": "u3-ew111",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Do you want to see a movie on Friday? Friday? Sorry, I'm busy.",
+     "q": "Conversación 4",
+     "o": [
+      "Accept",
+      "Decline"
+     ],
+     "a": "Decline",
+     "why": "\"I'm busy.\""
+    },
+    {
+     "id": "u3-ew112",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Are you free for lunch tomorrow? Sure! What time?",
+     "q": "Conversación 5",
+     "o": [
+      "Accept",
+      "Decline"
+     ],
+     "a": "Accept",
+     "why": "\"Sure!\""
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 3 ---------- */
+U.pages.push({
+ "id": "u3-ewb-rev",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 3",
+ "title": "Como en tu eWorkbook: Review 3",
+ "html": "<p class=\"lead\">Un podcast visita un restaurante familiar. Las dos actividades usan el mismo audio.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Listening: ¿en qué orden?",
+   "note": "Como en la plataforma: escucha y toca las palabras en el orden en que las oyes. Tu nota en la plataforma: 50% / -.",
+   "audio": {
+    "label": "Podcast: A family restaurant",
+    "say": [
+     "Today we're at El Fogón, a family restaurant in Xela. Many people from one family work here.",
+     "Her grandfather started the restaurant fifty years ago. Today, Mónica is the manager.",
+     "Her mother makes the desserts, and her cousins play music on Saturday nights.",
+     "Her brother serves the food, and her aunts work in the kitchen on weekends.",
+     "And her grandmother? She sits at the door and says hello to everyone!",
+     "People love El Fogón because it feels like home. Twelve members of the family work here."
+    ]
+   },
+   "items": [
+    {
+     "id": "u3-ew113",
+     "k": "order",
+     "w": [
+      "grandfather",
+      "mother",
+      "cousins",
+      "brother",
+      "aunts",
+      "grandmother"
+     ],
+     "why": "Así aparecen en el podcast."
+    }
+   ]
+  },
+  {
+   "title": "2 · Listening: elige la respuesta",
+   "note": "Como en la plataforma: escucha otra vez y elige. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u3-ew114",
+     "k": "mc",
+     "q": "Who is the manager?",
+     "o": [
+      "Mónica",
+      "Mónica's mother",
+      "Mónica's grandfather"
+     ],
+     "a": "Mónica",
+     "why": "\"Mónica is the manager.\""
+    },
+    {
+     "id": "u3-ew115",
+     "k": "mc",
+     "q": "Who makes the desserts?",
+     "o": [
+      "Mónica's mother",
+      "Mónica's sisters",
+      "Mónica's aunts"
+     ],
+     "a": "Mónica's mother",
+     "why": "\"her mother makes the desserts\"."
+    },
+    {
+     "id": "u3-ew116",
+     "k": "mc",
+     "q": "When do her aunts work?",
+     "o": [
+      "on weekends",
+      "every day",
+      "in the mornings"
+     ],
+     "a": "on weekends",
+     "why": "\"on weekends\"."
+    },
+    {
+     "id": "u3-ew117",
+     "k": "mc",
+     "q": "Who started the restaurant?",
+     "o": [
+      "her grandfather",
+      "her grandmother",
+      "her mother"
+     ],
+     "a": "her grandfather",
+     "why": "\"Her grandfather started the restaurant\"."
+    },
+    {
+     "id": "u3-ew118",
+     "k": "mc",
+     "q": "Why do people love El Fogón?",
+     "o": [
+      "It feels like home.",
+      "It's very cheap.",
+      "The music is great."
+     ],
+     "a": "It feels like home.",
+     "why": "\"it feels like home\"."
+    },
+    {
+     "id": "u3-ew119",
+     "k": "mc",
+     "q": "How many family members work there?",
+     "o": [
+      "twelve",
+      "ten",
+      "twenty"
+     ],
+     "a": "twelve",
+     "why": "\"Twelve members of the family\"."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 3 (lectura) ---------- */
+U.pages.push({
+ "id": "u3-ewb-rev-r",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 3",
+ "title": "Como en tu eWorkbook: Review 3 (lectura)",
+ "html": "<p class=\"lead\">Javier y Paola cuentan cuándo pasan tiempo con su familia.</p>\n<div class=\"reading paras\">\n  <div class=\"rtitle\">Time with my family</div>\n  <p><span class=\"en\" data-n=\"1\">Javier: I'm very busy at work, so I hardly ever see my parents during the week. But we always have lunch together on Sundays. Sometimes we play cards after lunch. My dad loves music, so we often listen to old songs together.</span><span class=\"en\" data-n=\"2\">Paola: My family and I go to the park twice a month. My brother plays soccer, and I go running. I never play soccer – I'm terrible at it! Every summer, we go to the beach for a week. My mom and I talk a lot on the phone, usually every day.</span></p>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Reading: ¿quién?",
+   "note": "Como en la plataforma: elige Javier, Paola o los dos (Both). Tu nota en la plataforma: 100% / -.",
+   "items": [
+    {
+     "id": "u3-ew120",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Who is busy at work?",
+     "o": [
+      "Javier",
+      "Paola",
+      "Both"
+     ],
+     "a": "Javier",
+     "why": "\"I'm very busy at work\"."
+    },
+    {
+     "id": "u3-ew121",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Who doesn't play soccer?",
+     "o": [
+      "Javier",
+      "Paola",
+      "Both"
+     ],
+     "a": "Paola",
+     "why": "\"I never play soccer\"."
+    },
+    {
+     "id": "u3-ew122",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Who spends time with family on weekends?",
+     "o": [
+      "Javier",
+      "Paola",
+      "Both"
+     ],
+     "a": "Both",
+     "why": "Domingos y el parque."
+    },
+    {
+     "id": "u3-ew123",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Who goes to the beach every summer?",
+     "o": [
+      "Javier",
+      "Paola",
+      "Both"
+     ],
+     "a": "Paola",
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u3-ew124",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Who plays cards?",
+     "o": [
+      "Javier",
+      "Paola",
+      "Both"
+     ],
+     "a": "Javier",
+     "why": "\"we play cards\"."
+    },
+    {
+     "id": "u3-ew125",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Who talks to their mom every day?",
+     "o": [
+      "Javier",
+      "Paola",
+      "Both"
+     ],
+     "a": "Paola",
+     "why": "\"usually every day\"."
+    }
+   ]
+  },
+  {
+   "title": "2 · Reading: ¿verdadero o falso?",
+   "note": "Como en la plataforma: elige True o False. Tu nota en la plataforma: 100% / -.",
+   "items": [
+    {
+     "id": "u3-ew126",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Javier's dad doesn't like music.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "\"My dad loves music\"."
+    },
+    {
+     "id": "u3-ew127",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Javier sees his parents every day.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "\"I hardly ever see my parents during the week\"."
+    },
+    {
+     "id": "u3-ew128",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Javier always has lunch with his parents on Sundays.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "Párrafo 1."
+    },
+    {
+     "id": "u3-ew129",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Javier and his family sometimes play cards.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "\"Sometimes we play cards\"."
+    },
+    {
+     "id": "u3-ew130",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Paola's family goes to the park once a month.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "twice a month."
+    },
+    {
+     "id": "u3-ew131",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Paola's brother plays soccer.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "True",
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u3-ew132",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Paola is very good at soccer.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "\"I'm terrible at it!\""
+    },
+    {
+     "id": "u3-ew133",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Paola goes to the beach for two weeks.",
+     "o": [
+      "True",
+      "False"
+     ],
+     "a": "False",
+     "why": "For a week."
+    }
+   ]
+  },
+  {
+   "title": "3 · Reading: la frecuencia",
+   "note": "En la plataforma marcas los adverbios y expresiones de frecuencia. Aquí elige los que están en cada párrafo. Tu nota en la plataforma: 50% / -.",
+   "items": [
+    {
+     "id": "u3-ew134",
+     "k": "check",
+     "q": "Which are in paragraph 1 (Javier)?",
+     "o": [
+      "hardly ever",
+      "always",
+      "never",
+      "sometimes",
+      "often"
+     ],
+     "a": [
+      "hardly ever",
+      "always",
+      "sometimes",
+      "often"
+     ],
+     "why": "never no está en el párrafo 1."
+    },
+    {
+     "id": "u3-ew135",
+     "k": "check",
+     "q": "Which are in paragraph 2 (Paola)?",
+     "o": [
+      "twice a month",
+      "never",
+      "once a week",
+      "every summer",
+      "usually"
+     ],
+     "a": [
+      "twice a month",
+      "never",
+      "every summer",
+      "usually"
+     ],
+     "why": "once a week no está."
+    }
+   ]
+  }
+ ]
 });
 
 /* ---------- Ejercicios del libro ---------- */

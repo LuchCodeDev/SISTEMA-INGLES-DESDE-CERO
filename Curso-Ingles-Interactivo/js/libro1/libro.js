@@ -68,6 +68,9 @@ window.BIBLIOTECA.libro('1').intro.push({
   </tbody>
 </table></div>
 
+<h3>Como en tu eWorkbook</h3>
+<p>Antes de la guía del libro, cada unidad tiene secciones <b>"Como en tu eWorkbook"</b> (A, B, C, D y Review) que siguen las actividades de tu plataforma (<i>Personal Best Level 1 eWorkbook</i>) en el mismo orden y con el mismo tipo de respuesta: elegir de una lista, escribir, ordenar fichas, unir parejas, marcar varias o escuchar un audio. Las oraciones son nuevas. Cada actividad dice tu nota en la plataforma (primer intento / último) para que sepas dónde reforzar. Hazlas aquí primero y después haz las de la plataforma.</p>
+
 <h3>Tu libro físico</h3>
 <p><b>SB</b> = Student's Book (el libro de clase). <b>WB</b> = Workbook (el cuaderno de ejercicios que viene al final del mismo PDF). Las páginas se indican así: <b>SB p.4</b>, <b>WB p.122</b>.</p>
 <div class="note tip"><div class="nt">Audio del libro</div><p>Los ejercicios con número de pista (1.1, 1.3, 2.8…) necesitan el audio del libro. Si usas la plataforma digital de Personal Best, ahí lo tienes. Si no, sáltalos por ahora: aquí cada ejemplo tiene audio.</p></div>

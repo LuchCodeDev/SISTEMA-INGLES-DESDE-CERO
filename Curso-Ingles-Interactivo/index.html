@@ -7,7 +7,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=Caveat:wght@500..700&family=Figtree:ital,wght@0,400..800;1,400&display=swap">
-<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/barra-superior.css">
+<link rel="stylesheet" href="assets/css/biblioteca.css">
+<link rel="stylesheet" href="assets/css/lector.css">
+<link rel="stylesheet" href="assets/css/paginas.css">
+<link rel="stylesheet" href="assets/css/ejercicios.css">
+<link rel="stylesheet" href="assets/css/paginas-especiales.css">
+<link rel="stylesheet" href="assets/css/indice.css">
+<link rel="stylesheet" href="assets/css/aviso.css">
+<link rel="stylesheet" href="assets/css/escenario.css">
+<link rel="stylesheet" href="assets/css/marcas.css">
+<link rel="stylesheet" href="assets/css/herramientas.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
 <script>
   /* aplica el tema guardado antes de pintar, para que no parpadee */
   try{ var s = JSON.parse(localStorage.getItem('inglesDesdeCero.v2') || '{}'); if(s.theme === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); }catch(e){}
@@ -163,35 +175,63 @@
 <div class="sr-only" id="live" aria-live="polite"></div>
 <noscript><p class="noscript">Este libro necesita JavaScript. Ábrelo con Microsoft Edge, Google Chrome o Firefox.</p></noscript>
 
-<script src="js/biblioteca.js"></script>
-<script src="js/libro1/libro.js"></script>
-<script src="js/libro1/unidad1.js"></script>
-<script src="js/libro1/unidad2.js"></script>
-<script src="js/libro1/unidad3.js"></script>
-<script src="js/libro1/unidad4.js"></script>
-<script src="js/libro1/unidad5.js"></script>
-<script src="js/libro1/unidad6.js"></script>
-<script src="js/libro1/unidad7.js"></script>
-<script src="js/libro1/unidad8.js"></script>
-<script src="js/libro2/libro.js"></script>
-<script src="js/libro2/unidad1.js"></script>
-<script src="js/libro2/unidad2.js"></script>
-<script src="js/libro2/unidad3.js"></script>
-<script src="js/libro2/unidad4.js"></script>
-<script src="js/libro2/unidad5.js"></script>
-<script src="js/libro2/unidad6.js"></script>
-<script src="js/libro2/unidad7.js"></script>
-<script src="js/libro2/unidad8.js"></script>
-<script src="js/libro3/libro.js"></script>
-<script src="js/libro3/unidad1.js"></script>
-<script src="js/libro3/unidad2.js"></script>
-<script src="js/libro3/unidad3.js"></script>
-<script src="js/libro3/unidad4.js"></script>
-<script src="js/libro3/unidad5.js"></script>
-<script src="js/libro3/unidad6.js"></script>
-<script src="js/libro3/unidad7.js"></script>
-<script src="js/libro3/unidad8.js"></script>
-<script src="js/marcas.js"></script>
-<script src="js/app.js"></script>
+<!-- datos: catálogo y contenido de los 4 libros -->
+<script src="src/data/biblioteca.js"></script>
+<script src="src/data/libro1/libro.js"></script>
+<script src="src/data/libro1/unidad1.js"></script>
+<script src="src/data/libro1/unidad2.js"></script>
+<script src="src/data/libro1/unidad3.js"></script>
+<script src="src/data/libro1/unidad4.js"></script>
+<script src="src/data/libro1/unidad5.js"></script>
+<script src="src/data/libro1/unidad6.js"></script>
+<script src="src/data/libro1/unidad7.js"></script>
+<script src="src/data/libro1/unidad8.js"></script>
+<script src="src/data/libro2/libro.js"></script>
+<script src="src/data/libro2/unidad1.js"></script>
+<script src="src/data/libro2/unidad2.js"></script>
+<script src="src/data/libro2/unidad3.js"></script>
+<script src="src/data/libro2/unidad4.js"></script>
+<script src="src/data/libro2/unidad5.js"></script>
+<script src="src/data/libro2/unidad6.js"></script>
+<script src="src/data/libro2/unidad7.js"></script>
+<script src="src/data/libro2/unidad8.js"></script>
+<script src="src/data/libro3/libro.js"></script>
+<script src="src/data/libro3/unidad1.js"></script>
+<script src="src/data/libro3/unidad2.js"></script>
+<script src="src/data/libro3/unidad3.js"></script>
+<script src="src/data/libro3/unidad4.js"></script>
+<script src="src/data/libro3/unidad5.js"></script>
+<script src="src/data/libro3/unidad6.js"></script>
+<script src="src/data/libro3/unidad7.js"></script>
+<script src="src/data/libro3/unidad8.js"></script>
+<script src="src/data/libro4/libro.js"></script>
+<script src="src/data/libro4/unidad1.js"></script>
+<script src="src/data/libro4/unidad2.js"></script>
+<script src="src/data/libro4/unidad3.js"></script>
+<script src="src/data/libro4/unidad4.js"></script>
+<script src="src/data/libro4/unidad5.js"></script>
+<script src="src/data/libro4/unidad6.js"></script>
+<script src="src/data/libro4/unidad7.js"></script>
+<script src="src/data/libro4/unidad8.js"></script>
+<!-- núcleo: estado guardado, utilidades, tema, voz y sonidos -->
+<script src="src/core/namespace.js"></script>
+<script src="src/core/estado.js"></script>
+<script src="src/core/util.js"></script>
+<script src="src/core/tema.js"></script>
+<script src="src/core/voz.js"></script>
+<script src="src/core/sonidos.js"></script>
+<!-- componentes: ejercicios, páginas, lector, índice, estante y marcas -->
+<script src="src/components/ejercicios.js"></script>
+<script src="src/components/bloques.js"></script>
+<script src="src/components/paginacion.js"></script>
+<script src="src/components/lector.js"></script>
+<script src="src/components/indice.js"></script>
+<script src="src/components/puntaje.js"></script>
+<script src="src/components/abrir-libro.js"></script>
+<script src="src/components/estante.js"></script>
+<script src="src/components/marcas.js"></script>
+<script src="src/components/ir-a-pagina.js"></script>
+<!-- arranque -->
+<script src="src/main.js"></script>
 </body>
 </html>

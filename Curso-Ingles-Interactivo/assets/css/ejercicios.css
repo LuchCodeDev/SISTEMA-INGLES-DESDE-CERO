@@ -1,0 +1,109 @@
+/* =========================================================
+   Ejercicios
+   ========================================================= */
+.set-title{ font-family:var(--font-display); font-weight:800; font-size:1.12em; color:var(--u-ink); margin-top:.3em !important; }
+.snote{ font-size:.9em; color:var(--muted); margin-top:-.4em !important; }
+.qi{
+  padding:.75em .9em; border-radius:14px;
+  background:var(--paper); border:1.5px solid var(--line);
+  transition:border-color .2s, background-color .2s;
+}
+.qi.is-ok{ border-color:color-mix(in srgb, var(--ok) 55%, var(--line)); background:color-mix(in srgb, var(--ok) 6%, var(--paper)); }
+.qi.is-bad{ border-color:color-mix(in srgb, var(--bad) 55%, var(--line)); }
+.qhead{ display:flex; gap:.6em; align-items:flex-start; }
+.qn{
+  flex:none; width:1.75em; height:1.75em; margin-top:.05em;
+  display:inline-flex; align-items:center; justify-content:center;
+  border-radius:.55em; background:var(--u); color:#fff;
+  font-family:var(--font-display); font-weight:800; font-size:.86em;
+}
+.qi.is-ok .qn{ background:var(--ok); }
+.qi.is-bad .qn{ background:var(--bad); }
+.qtext{ flex:1; min-width:0; }
+.qinstr{ font-size:.86em; color:var(--muted); margin-bottom:.15em; }
+.qq{ font-size:1.02em; line-height:1.55; font-weight:600; }
+.blank{ display:inline-block; min-width:4.2em; margin:0 .2em; border-bottom:2.5px solid var(--u); color:var(--u-ink); font-weight:800; text-align:center; }
+.qopts, .qrow{ display:flex; flex-wrap:wrap; gap:.45em; margin:.6em 0 0 2.3em; }
+.opt{
+  padding:.5em .95em; border-radius:12px; cursor:pointer;
+  background:var(--u-tint); color:var(--ink); border:2px solid transparent;
+  font-weight:700; font-size:.94em;
+  transition:border-color .15s, background-color .15s;
+}
+.opt:hover:not(:disabled){ border-color:var(--u); }
+.opt:disabled{ cursor:default; }
+.opt.ok{ border-color:var(--ok); background:var(--ok-tint); color:color-mix(in srgb, var(--ok) 80%, var(--mixer)); }
+.opt.bad{ border-color:var(--bad); background:var(--bad-tint); color:var(--bad); }
+.qin{
+  flex:1; min-width:9em;
+  padding:.55em .8em; border-radius:12px;
+  background:var(--paper-2); color:var(--ink); border:2px solid var(--u-soft);
+  font-family:var(--font-body); font-weight:600; font-size:.98em;
+}
+.qin::placeholder{ color:var(--muted); font-weight:500; }
+.qin:focus{ outline:none; border-color:var(--u); }
+.qin.inline{ flex:none; width:8.5em; min-width:0; margin:0 .25em; padding:.15em .5em; border-radius:9px; font-weight:700; }
+.qi.is-ok .qin{ background:var(--ok-tint); border-color:transparent; }
+.qbtn{
+  display:inline-flex; align-items:center; gap:.4em;
+  padding:.55em .95em; border-radius:12px; border:none; cursor:pointer;
+  background:var(--u-deep); color:#fff; font-weight:800; font-size:.9em;
+}
+.qbtn.soft{ background:var(--u-tint); color:var(--u-ink); }
+/* Tipos de ejercicio como en el eWorkbook: lista, fichas, parejas, varias respuestas */
+.qsel{
+  max-width:100%; margin:0 .25em; padding:.15em .45em; border-radius:9px;
+  background:var(--paper-2); color:var(--ink); border:2px solid var(--u-soft);
+  font-family:var(--font-body); font-weight:700; font-size:.95em; cursor:pointer;
+}
+.qsel:focus{ outline:none; border-color:var(--u); }
+.qsel:disabled{ cursor:default; opacity:1; }
+.qi.is-ok .qsel{ background:var(--ok-tint); border-color:transparent; }
+.oline{
+  display:flex; flex-wrap:wrap; gap:.4em; min-height:2.6em; margin:.6em 0 0 2.3em; padding:.35em .45em;
+  border-radius:12px; border:2px dashed var(--u-soft); background:var(--paper-2);
+}
+.otiles{ display:flex; flex-wrap:wrap; gap:.4em; margin:.5em 0 0 2.3em; }
+.oline.lines, .otiles.lines{ flex-direction:column; align-items:stretch; gap:.28em; }
+.oline.lines{ min-height:2.1em; padding:.25em .35em; }
+.otile{
+  padding:.38em .7em; border-radius:10px; cursor:pointer; border:2px solid transparent;
+  background:var(--u-tint); color:var(--ink); font-weight:700; font-size:.94em; font-family:var(--font-body);
+}
+.otile.line{ text-align:left; font-weight:600; line-height:1.3; padding:.28em .6em; font-size:.92em; }
+.otile:hover:not(:disabled){ border-color:var(--u); }
+.oline .otile{ background:var(--paper); border-color:var(--u-soft); }
+.otile:disabled{ cursor:default; }
+.qi.is-ok .oline{ border-style:solid; border-color:var(--ok); background:var(--ok-tint); }
+.mlist{ margin:.5em 0 0 2.3em; display:flex; flex-direction:column; gap:.25em; }
+.mrow{ display:flex; flex-wrap:wrap; align-items:center; gap:.25em .6em; padding:.2em .5em; border-radius:10px; background:var(--paper-2); }
+.mleft{ line-height:1.3; }
+.mleft{ flex:1 1 9em; font-weight:600; line-height:1.4; }
+.msel{ flex:0 1 auto; margin:0; }
+.mrow.ok{ background:var(--ok-tint); }
+.mrow.bad{ background:var(--bad-tint); }
+.opt.tog.sel{ border-color:var(--u); background:var(--u-soft); }
+.aclip{ padding:.6em .8em; border-radius:14px; background:var(--u-tint); margin:.3em 0; }
+.aclip .qrow{ margin:.35em 0 0 0; }
+.aclip .qbtn.soft{ background:var(--paper); }
+.aclip-t{ font-weight:800; font-size:.9em; color:var(--u-ink); }
+.qq .emo{ font-size:2.4em; line-height:1.1; }
+.wbank{ display:flex; flex-wrap:wrap; gap:.35em; align-items:center; padding:.55em .7em; border-radius:14px; border:2px solid var(--u-soft); margin:.3em 0; }
+.wbt{ font-weight:800; font-size:.8em; text-transform:uppercase; letter-spacing:.06em; color:var(--u-ink); margin-right:.3em; }
+.wbw{ padding:.18em .55em; border-radius:8px; background:var(--u-tint); font-weight:700; font-size:.92em; }
+.qfb{ display:none; margin:.55em 0 0 2.3em; padding:.55em .8em; border-radius:12px; font-size:.9em; line-height:1.45; }
+.qfb.show{ display:block; }
+.qfb.ok{ background:var(--ok-tint); color:color-mix(in srgb, var(--ok) 80%, var(--mixer)); }
+.qfb.bad{ background:var(--bad-tint); color:var(--ink); }
+.qfb .fbt{ display:block; font-weight:800; }
+.qfb.bad .fbt{ color:var(--bad); }
+.qfb .why{ display:block; margin-top:.15em; }
+.qfb .retry{ margin-top:.3em; padding:0; border:none; background:none; cursor:pointer; font-weight:800; font-size:.92em; color:var(--u-ink); text-decoration:underline; }
+
+/* autoevaluación */
+.check-item{
+  display:flex; gap:.7em; align-items:flex-start; cursor:pointer;
+  padding:.6em .8em; border-radius:12px; background:var(--paper-2); line-height:1.45;
+}
+.check-item input{ flex:none; width:1.2em; height:1.2em; margin-top:.15em; accent-color:var(--u-deep); }
+.check-item:has(input:checked){ background:var(--u-tint); }

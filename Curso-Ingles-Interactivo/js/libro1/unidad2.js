@@ -37,7 +37,7 @@ U.pages.push({
 U.pages.push({
   id: 'u2-presente', lesson: '2A', skill: 'Gramática', title: 'Presente simple: afirmativo',
   html: `
-<p class="lead">El presente simple sirve para hablar de <b>hechos</b> y de <b>rutinas</b>: lo que haces normalmente. Es el tiempo verbal más usado después de <i>be</i>.</p>
+<p class="lead">El presente simple sirve para hablar de <b>hechos</b> y de <b>rutinas</b>: lo que haces normalmente. Es el tiempo verbal más usado después de <i>be</i>. Está en SB p.13 (cuadro Grammar) y en Grammar practice p.78.</p>
 
 <h3>¿Cuándo se usa?</h3>
 <ul class="ex-list">
@@ -79,7 +79,7 @@ U.pages.push({
 U.pages.push({
   id: 'u2-negativo', lesson: '2A', skill: 'Gramática', title: 'Presente simple: negativo y ortografía',
   html: `
-<p class="lead">Para el negativo se usa un ayudante: <b>don't</b> o <b>doesn't</b>. Después, el verbo vuelve a su forma base, sin -s.</p>
+<p class="lead">Para el negativo se usa un ayudante: <b>don't</b> o <b>doesn't</b>. Después, el verbo vuelve a su forma base, sin -s. Está en SB p.13 (cuadro Grammar) y en Grammar practice p.78.</p>
 <div class="formula"><span class="lbl">Estructura</span><span class="f">Sujeto</span><span class="op">+</span><span class="f k">don't / doesn't</span><span class="op">+</span><span class="f">verbo base</span><span class="op">+</span><span class="f">complemento</span></div>
 <div class="tbl-wrap"><table class="tbl">
   <thead><tr><th>Sujeto</th><th>Negativo</th><th>Ejemplo</th></tr></thead>
@@ -120,7 +120,7 @@ U.pages.push({
 U.pages.push({
   id: 'u2-pron-s', lesson: '2A', skill: 'Pronunciación', title: 'Terminaciones -s y -es',
   html: `
-<p class="lead">La -s de he / she / it suena de tres maneras. Es la misma regla que aprendiste con los plurales.</p>
+<p class="lead">La -s de he / she / it suena de tres maneras. Es la misma regla que aprendiste con los plurales. Es el ejercicio 7 de SB p.13 (<i>Pronunciation: -s and -es endings</i>).</p>
 <div class="note rev"><div class="nt">Repaso · Unidad 1, lección 1C</div><p>Plurales: keys suena /z/, stamps suena /s/, watches suena /ɪz/. Con los verbos pasa exactamente lo mismo.</p></div>
 <div class="tbl-wrap"><table class="tbl">
   <thead><tr><th>Sonido</th><th>Cuándo</th><th>Verbos</th></tr></thead>
@@ -146,7 +146,7 @@ U.pages.push({
 U.pages.push({
   id: 'u2-trabajos', lesson: '2A', skill: 'Vocabulario', title: 'Trabajos',
   html: `
-<p class="lead">Las profesiones de la lección 2A. Para decir tu trabajo usas <b>be + a / an + trabajo</b>.</p>
+<p class="lead">Las profesiones de la lección 2A. Para decir tu trabajo usas <b>be + a / an + trabajo</b>. Están en SB p.12 y en Vocabulary practice p.94.</p>
 <div class="vgrid">
   <div class="vcard"><span class="en">doctor</span><span class="es">doctor/a</span></div>
   <div class="vcard"><span class="en">nurse</span><span class="es">enfermero/a</span></div>
@@ -207,7 +207,7 @@ U.pages.push({
 U.pages.push({
   id: 'u2-verbos-trabajo', lesson: '2A', skill: 'Vocabulario', title: 'Verbos de trabajo',
   html: `
-<p class="lead">Estos verbos van con palabras fijas. Apréndelos en pareja (verbo + complemento), no sueltos.</p>
+<p class="lead">Estos verbos van con palabras fijas. Apréndelos en pareja (verbo + complemento), no sueltos. Están en Vocabulary practice p.94.</p>
 <div class="tbl-wrap"><table class="tbl">
   <thead><tr><th>Verbo + complemento</th><th>he / she</th><th>Español</th></tr></thead>
   <tbody>
@@ -246,7 +246,7 @@ U.pages.push({
 U.pages.push({
   id: 'u2-actividades', lesson: '2B', skill: 'Vocabulario', title: 'Actividades de tiempo libre',
   html: `
-<p class="lead">Cada actividad va con un verbo fijo. Apréndelas como frases completas.</p>
+<p class="lead">Cada actividad va con un verbo fijo. Apréndelas como frases completas. Están en SB p.14 y en Vocabulary practice p.95.</p>
 
 <h3>Con go</h3>
 <div class="vgrid">
@@ -347,7 +347,7 @@ U.pages.push({
 U.pages.push({
   id: 'u2-escucha', lesson: '2B', skill: 'Escucha', title: 'Escuchar datos clave y el sonido /ə/',
   html: `
-<p class="lead">Al escuchar no necesitas entender cada palabra. Busca los datos clave: <b>nombres, lugares, días y horas</b>.</p>
+<p class="lead">Al escuchar no necesitas entender cada palabra. Busca los datos clave: <b>nombres, lugares, días y horas</b>. Es el cuadro Skill de SB p.14 y el Listening builder de SB p.15.</p>
 <h3>Destreza: listening for names, places, days, and times</h3>
 <ul>
   <li>Estos datos se dicen con más fuerza. Recuerda el acento de la oración de la Unidad 1 (1C).</li>
@@ -384,7 +384,7 @@ U.pages.push({
 U.pages.push({
   id: 'u2-preguntas', lesson: '2C', skill: 'Gramática', title: 'Presente simple: preguntas',
   html: `
-<p class="lead">Para preguntar en presente simple (con todos los verbos menos <i>be</i>) necesitas el ayudante <b>do</b> o <b>does</b> al principio.</p>
+<p class="lead">Para preguntar en presente simple (con todos los verbos menos <i>be</i>) necesitas el ayudante <b>do</b> o <b>does</b> al principio. Está en SB p.16 (cuadro Grammar) y en Grammar practice p.79.</p>
 <div class="formula"><span class="lbl">Estructura</span><span class="f k">Do / Does</span><span class="op">+</span><span class="f">sujeto</span><span class="op">+</span><span class="f">verbo base</span><span class="op">+</span><span class="f">complemento</span><span class="op">?</span></div>
 <div class="tbl-wrap"><table class="tbl">
   <thead><tr><th>Pregunta</th><th>Sí</th><th>No</th></tr></thead>
@@ -429,7 +429,7 @@ U.pages.push({
 U.pages.push({
   id: 'u2-roommate', lesson: '2C', skill: 'Pronunciación', title: '<i>do / does</i> en preguntas y preguntas para conocer gente',
   html: `
-<p class="lead">En las preguntas, <i>do</i> y <i>does</i> casi no se oyen: se dicen rápido y débil. Las palabras importantes van fuertes.</p>
+<p class="lead">En las preguntas, <i>do</i> y <i>does</i> casi no se oyen: se dicen rápido y débil. Las palabras importantes van fuertes. Es el ejercicio 6 de SB p.17 (<i>Pronunciation: auxiliary verbs do and does in questions</i>).</p>
 <h3>do y does débiles</h3>
 <p><i>do</i> suena /də/ y <i>does</i> suena /dəz/. "Do you" suena casi como "diu". Escucha y repite; las palabras en mayúscula van fuertes:</p>
 <ul class="ex-list stress">
@@ -505,7 +505,7 @@ U.pages.push({
 U.pages.push({
   id: 'u2-conectores', lesson: '2D', skill: 'Escritura', title: 'Conectores <i>and, but, or</i>',
   html: `
-<p class="lead"><i>and, but</i> y <i>or</i> unen ideas. Sin ellos escribes oraciones sueltas; con ellos, un texto.</p>
+<p class="lead"><i>and, but</i> y <i>or</i> unen ideas. Sin ellos escribes oraciones sueltas; con ellos, un texto. Es el Text builder de SB p.19.</p>
 <div class="tbl-wrap"><table class="tbl">
   <thead><tr><th>Conector</th><th>Para qué</th><th>Ejemplo</th></tr></thead>
   <tbody>
@@ -653,133 +653,1989 @@ U.pages.push({
 
 /* ---------- Como en tu eWorkbook: 2A ---------- */
 U.pages.push({
-  id: 'u2-wb-2a', lesson: 'eWorkbook', skill: '2A · WB p.128', title: 'Como en tu eWorkbook: 2A',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de tu eWorkbook (Workbook p.128). Al lado de cada parte va tu nota en la plataforma. Aquí lo más bajo fue completar el correo con el verbo (14%) y escribir los trabajos (38%).</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. Elige la forma correcta', note: 'Como WB 2A, ejercicio 1. En la plataforma: 83%.', items: [
-      { id: 'u2-w01', k: 'mc', q: 'My uncle ___ a bus every day.', o: ['drives', 'drive', "don't drive"], a: 'drives', why: 'He (my uncle) → verbo + s.' },
-      { id: 'u2-w02', k: 'mc', q: 'I ___ Italian, but I speak English.', o: ["don't speak", "doesn't speak", 'speaks'], a: "don't speak", why: 'I → don\'t + verbo base.' },
-      { id: 'u2-w03', k: 'mc', q: 'The restaurant ___ on Mondays. It opens on Tuesday.', o: ["doesn't open", "don't open", 'opens'], a: "doesn't open", why: 'It (the restaurant) → doesn\'t + verbo base.' }
-    ]},
-    { title: 'B. Completa el correo con el verbo', note: 'Como WB 2A, ejercicio 2: son las oraciones de un correo. En la plataforma: 14%.', items: [
-      { id: 'u2-w04', k: 'blank', q: 'Hi Daniel! I ___ (work) in a big hotel now.', a: ['work'], why: 'I → verbo sin -s.' },
-      { id: 'u2-w05', k: 'blank', q: 'My brother ___ (study) in Xela.', a: ['studies'], why: 'Consonante + y: y → ies.' },
-      { id: 'u2-w06', k: 'blank', q: 'He ___ (not / like) the cold weather there.', a: ["doesn't like", 'does not like'], why: 'He → doesn\'t + verbo base, sin -s.' },
-      { id: 'u2-w07', k: 'blank', q: 'My parents ___ (have) a small store.', a: ['have'], why: 'They (my parents) → have.' },
-      { id: 'u2-w08', k: 'blank', q: 'My mom ___ (fix) phones in the store.', a: ['fixes'], why: 'Termina en x: + es.' },
-      { id: 'u2-w09', k: 'blank', q: 'They ___ (not / open) on Sundays.', a: ["don't open", 'do not open'], why: 'They → don\'t + verbo base.' },
-      { id: 'u2-w10', k: 'blank', q: 'My dad ___ (have) a guitar, and he plays every night.', a: ['has'], why: 'have es irregular: he has.' },
-      { id: 'u2-w11', k: 'blank', q: 'My sister ___ (watch) TV every evening.', a: ['watches'], why: 'Termina en ch: + es.' },
-      { id: 'u2-w12', k: 'blank', q: 'Everyone in my family ___ (love) music!', a: ['loves'], why: 'everyone funciona como he / she: loves.' }
-    ]},
-    { title: 'C. Ordena las letras: ¿qué trabajo es?', note: 'Como WB 2A, ejercicio 3. En la plataforma: 38%. Fíjate bien en cómo se escribe cada trabajo.', items: [
-      { id: 'u2-w13', k: 'write', instr: 'Ordena las letras para formar un trabajo:', q: 'S U R N E', a: ['nurse'], why: 'nurse = enfermero/a.' },
-      { id: 'u2-w14', k: 'write', instr: 'Ordena las letras para formar un trabajo:', q: 'W E L R Y A', a: ['lawyer'], why: 'lawyer = abogado/a.' },
-      { id: 'u2-w15', k: 'write', instr: 'Ordena las letras para formar un trabajo:', q: 'T I R A W E', a: ['waiter'], why: 'waiter = mesero.' },
-      { id: 'u2-w16', k: 'write', instr: 'Ordena las letras para formar un trabajo:', q: 'R E C H E T A', a: ['teacher'], why: 'teacher = maestro/a.' },
-      { id: 'u2-w17', k: 'write', instr: 'Ordena las letras para formar un trabajo:', q: 'S E S D R E R A H I R', a: ['hairdresser'], why: 'hairdresser = peluquero/a.' },
-      { id: 'u2-w18', k: 'write', instr: 'Ordena las letras para formar un trabajo:', q: 'K R C S E L A S E L', a: ['salesclerk'], why: 'salesclerk = vendedor/a de tienda.' },
-      { id: 'u2-w19', k: 'write', instr: 'Ordena las letras (son dos palabras):', q: 'L I C O P E · F O R I C E F', a: ['police officer'], why: 'police officer = policía.' }
-    ]},
-    { title: 'D. Verbos de trabajo', note: 'Como WB 2A, ejercicio 4. En la plataforma: 88%.', items: [
-      { id: 'u2-w20', k: 'mc', q: 'A waiter ___ food to customers.', o: ['serves', 'cuts', 'fixes'], a: 'serves', why: 'serve food = servir comida.' },
-      { id: 'u2-w21', k: 'mc', q: 'A hairdresser ___ hair.', o: ['cuts', 'drives', 'teaches'], a: 'cuts', why: 'cut hair = cortar el pelo.' }
-    ]}
-  ]
+ "id": "u2-ewb-2a",
+ "lesson": "eWorkbook",
+ "skill": "2A · Language",
+ "title": "Como en tu eWorkbook: 2A",
+ "html": "<p class=\"lead\">Las mismas actividades de tu plataforma (<i>Level 1 eWorkbook</i>, Unit 2), en el mismo orden y con el mismo tipo de respuesta, pero con oraciones nuevas. Cada actividad dice tu nota en la plataforma (primer intento / último).</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: elige la forma correcta",
+   "note": "Como en la plataforma: elige la forma del presente simple. Tu nota en la plataforma: 83% / 83%.",
+   "items": [
+    {
+     "id": "u2-ew001",
+     "k": "mc",
+     "q": "My dad ___ a taxi in Guatemala City.",
+     "o": [
+      "drives",
+      "drive",
+      "don't drive"
+     ],
+     "a": "drives",
+     "why": "he → drives."
+    },
+    {
+     "id": "u2-ew002",
+     "k": "mc",
+     "q": "Ana is a nurse. She ___ English.",
+     "o": [
+      "doesn't teach",
+      "teach",
+      "teaches not"
+     ],
+     "a": "doesn't teach",
+     "why": "Negativo: doesn't + verbo."
+    },
+    {
+     "id": "u2-ew003",
+     "k": "mc",
+     "q": "We ___ work at eight o'clock.",
+     "o": [
+      "start",
+      "starts",
+      "doesn't start"
+     ],
+     "a": "start",
+     "why": "we → start."
+    },
+    {
+     "id": "u2-ew004",
+     "k": "mc",
+     "q": "My cousins ___ in Mixco.",
+     "o": [
+      "live",
+      "lives",
+      "doesn't live"
+     ],
+     "a": "live",
+     "why": "they → live."
+    },
+    {
+     "id": "u2-ew005",
+     "k": "mc",
+     "q": "Pedro ___ meat. He eats only vegetables.",
+     "o": [
+      "doesn't eat",
+      "don't eat",
+      "eats"
+     ],
+     "a": "doesn't eat",
+     "why": "he → doesn't eat."
+    },
+    {
+     "id": "u2-ew006",
+     "k": "mc",
+     "q": "I ___ a uniform at work.",
+     "o": [
+      "don't wear",
+      "doesn't wear",
+      "wears"
+     ],
+     "a": "don't wear",
+     "why": "I → don't wear."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: el correo de Lucía",
+   "note": "Como en la plataforma: completa con el presente simple del verbo entre paréntesis. Tu nota en la plataforma: 71% / 14%.",
+   "items": [
+    {
+     "id": "u2-ew007",
+     "k": "blank",
+     "q": "I ___ (work) in a hotel in Antigua.",
+     "a": [
+      "work"
+     ],
+     "why": "I → work."
+    },
+    {
+     "id": "u2-ew008",
+     "k": "blank",
+     "q": "My job ___ (start) at seven in the morning.",
+     "a": [
+      "starts"
+     ],
+     "why": "it → starts."
+    },
+    {
+     "id": "u2-ew009",
+     "k": "blank",
+     "q": "I ___ (not have) a car, so I take the bus.",
+     "a": [
+      "don't have",
+      "do not have"
+     ],
+     "show": "don't have",
+     "why": "I → don't have."
+    },
+    {
+     "id": "u2-ew010",
+     "k": "blank",
+     "q": "My manager ___ (speak) three languages.",
+     "a": [
+      "speaks"
+     ],
+     "why": "he → speaks."
+    },
+    {
+     "id": "u2-ew011",
+     "k": "blank",
+     "q": "He ___ (teach) me new words every day.",
+     "a": [
+      "teaches"
+     ],
+     "why": "teach → teaches (+es)."
+    },
+    {
+     "id": "u2-ew012",
+     "k": "blank",
+     "q": "The guests ___ (not go) to bed early.",
+     "a": [
+      "don't go",
+      "do not go"
+     ],
+     "show": "don't go",
+     "why": "they → don't go."
+    },
+    {
+     "id": "u2-ew013",
+     "k": "blank",
+     "q": "My sister ___ (study) English, too.",
+     "a": [
+      "studies"
+     ],
+     "why": "study → studies (y → ies)."
+    }
+   ]
+  },
+  {
+   "title": "3 · Pronunciation: /s/, /z/ o /ɪz/",
+   "note": "Como en la plataforma: escucha y elige el sonido final del verbo. Después repite. Tu nota en la plataforma: 13% / 38%.",
+   "items": [
+    {
+     "id": "u2-ew014",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Mario works in a bank.",
+     "q": "Mario works in a bank.",
+     "o": [
+      "/s/",
+      "/z/",
+      "/ɪz/"
+     ],
+     "a": "/s/",
+     "why": "works: /s/."
+    },
+    {
+     "id": "u2-ew015",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Rosa teaches English.",
+     "q": "Rosa teaches English.",
+     "o": [
+      "/s/",
+      "/z/",
+      "/ɪz/"
+     ],
+     "a": "/ɪz/",
+     "why": "teaches: /ɪz/ (sílaba extra)."
+    },
+    {
+     "id": "u2-ew016",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "He lives in Xela.",
+     "q": "He lives in Xela.",
+     "o": [
+      "/s/",
+      "/z/",
+      "/ɪz/"
+     ],
+     "a": "/z/",
+     "why": "lives: /z/."
+    },
+    {
+     "id": "u2-ew017",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "She fixes computers.",
+     "q": "She fixes computers.",
+     "o": [
+      "/s/",
+      "/z/",
+      "/ɪz/"
+     ],
+     "a": "/ɪz/",
+     "why": "fixes: /ɪz/."
+    },
+    {
+     "id": "u2-ew018",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "My brother drives a bus.",
+     "q": "My brother drives a bus.",
+     "o": [
+      "/s/",
+      "/z/",
+      "/ɪz/"
+     ],
+     "a": "/z/",
+     "why": "drives: /z/."
+    },
+    {
+     "id": "u2-ew019",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Ana cooks dinner.",
+     "q": "Ana cooks dinner.",
+     "o": [
+      "/s/",
+      "/z/",
+      "/ɪz/"
+     ],
+     "a": "/s/",
+     "why": "cooks: /s/."
+    },
+    {
+     "id": "u2-ew020",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "The store closes at nine.",
+     "q": "The store closes at nine.",
+     "o": [
+      "/s/",
+      "/z/",
+      "/ɪz/"
+     ],
+     "a": "/ɪz/",
+     "why": "closes: /ɪz/."
+    },
+    {
+     "id": "u2-ew021",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "He plays the guitar.",
+     "q": "He plays the guitar.",
+     "o": [
+      "/s/",
+      "/z/",
+      "/ɪz/"
+     ],
+     "a": "/z/",
+     "why": "plays: /z/."
+    }
+   ]
+  },
+  {
+   "title": "4 · Vocabulary: ordena las letras",
+   "note": "Como en la plataforma: ordena las letras para escribir el trabajo. Tu nota en la plataforma: 88% / -.",
+   "items": [
+    {
+     "id": "u2-ew022",
+     "k": "blank",
+     "q": "My aunt is a (SERUN) ___. She works in a hospital.",
+     "a": [
+      "nurse"
+     ],
+     "why": "nurse = enfermera."
+    },
+    {
+     "id": "u2-ew023",
+     "k": "blank",
+     "q": "A (CHEMINAC) ___ fixes cars.",
+     "a": [
+      "mechanic"
+     ],
+     "why": "mechanic."
+    },
+    {
+     "id": "u2-ew024",
+     "k": "blank",
+     "q": "My uncle is a (WAYLER) ___. He works in an office in Zone 10.",
+     "a": [
+      "lawyer"
+     ],
+     "why": "lawyer = abogado."
+    },
+    {
+     "id": "u2-ew025",
+     "k": "blank",
+     "q": "The (TIAWRE) ___ brings our food.",
+     "a": [
+      "waiter"
+     ],
+     "why": "waiter = mesero."
+    },
+    {
+     "id": "u2-ew026",
+     "k": "blank",
+     "q": "Our (HECTARE) ___ is very nice. She teaches us math.",
+     "a": [
+      "teacher"
+     ],
+     "why": "teacher."
+    },
+    {
+     "id": "u2-ew027",
+     "k": "blank",
+     "q": "A (SITTEND) ___ looks at your teeth.",
+     "a": [
+      "dentist"
+     ],
+     "why": "dentist."
+    },
+    {
+     "id": "u2-ew028",
+     "k": "blank",
+     "q": "Ask the (TROUGUEDI) ___. He knows Antigua very well.",
+     "a": [
+      "tour guide"
+     ],
+     "why": "tour guide = guía de turistas."
+    },
+    {
+     "id": "u2-ew029",
+     "k": "blank",
+     "q": "My (RESSDRAIHER) ___ cuts my hair every month.",
+     "a": [
+      "hairdresser"
+     ],
+     "why": "hairdresser = estilista."
+    }
+   ]
+  },
+  {
+   "title": "5 · Vocabulary: verbos de trabajo",
+   "note": "Como en la plataforma: completa con el verbo de trabajo correcto. Tu nota en la plataforma: 100% / -.",
+   "items": [
+    {
+     "id": "u2-ew030",
+     "k": "blank",
+     "q": "A chef ___ food in a restaurant.",
+     "a": [
+      "cooks"
+     ],
+     "why": "cook → cooks."
+    },
+    {
+     "id": "u2-ew031",
+     "k": "blank",
+     "q": "A taxi driver ___ a car all day.",
+     "a": [
+      "drives"
+     ],
+     "why": "drive → drives."
+    },
+    {
+     "id": "u2-ew032",
+     "k": "blank",
+     "q": "A salesclerk ___ things in a store.",
+     "a": [
+      "sells"
+     ],
+     "why": "sell → sells."
+    },
+    {
+     "id": "u2-ew033",
+     "k": "blank",
+     "q": "A mechanic ___ cars.",
+     "a": [
+      "fixes",
+      "repairs"
+     ],
+     "show": "fixes",
+     "why": "fix → fixes."
+    },
+    {
+     "id": "u2-ew034",
+     "k": "blank",
+     "q": "A businessperson usually ___ a suit.",
+     "a": [
+      "wears"
+     ],
+     "why": "wear a suit."
+    },
+    {
+     "id": "u2-ew035",
+     "k": "blank",
+     "q": "A police officer ___ people.",
+     "a": [
+      "helps"
+     ],
+     "why": "help → helps."
+    }
+   ]
+  }
+ ]
 });
 
 /* ---------- Como en tu eWorkbook: 2B ---------- */
 U.pages.push({
-  id: 'u2-wb-2b', lesson: 'eWorkbook', skill: '2B · WB p.129', title: 'Como en tu eWorkbook: 2B',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de WB 2B (p.129): escuchar datos, <i>in / on / at</i>, actividades y el sonido /ə/. En la plataforma te falta el ejercicio 4 y sacaste 0% en el de /ə/.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. Escucha nombres, lugares, días y horas', note: 'Como WB 2B, ejercicio 1. En la plataforma: 60%.', items: [
-      { id: 'u2-w22', k: 'listen', instr: 'Escucha y escribe el nombre.', say: "My friend's name is Ricardo. R, I, C, A, R, D, O.", a: ['Ricardo'], why: 'R-I-C-A-R-D-O.' },
-      { id: 'u2-w23', k: 'listen', instr: '¿En qué ciudad juegan fútbol? Escribe el nombre.', say: 'We play soccer in Antigua on Saturdays.', a: ['Antigua'], why: 'in Antigua: después de in suele venir el lugar.' },
-      { id: 'u2-w24', k: 'listen', instr: '¿Qué día es la clase? Escribe el día en inglés.', say: 'The English class is on Thursday evening.', a: ['Thursday', 'on Thursday'], why: 'on + día: on Thursday.' },
-      { id: 'u2-w25', k: 'listen', instr: '¿A qué hora empieza la película? (por ejemplo: 7:15)', say: 'The movie starts at eight fifteen.', a: ['8:15'], why: 'at + hora: eight fifteen = 8:15.' }
-    ]},
-    { title: 'B. in, on o at', note: 'Como WB 2B, ejercicio 2. En la plataforma: 67%.', items: [
-      { id: 'u2-w26', k: 'mc', q: 'I play tennis ___ Saturday mornings.', o: ['on', 'in', 'at'], a: 'on', why: 'Con días: on.' },
-      { id: 'u2-w27', k: 'mc', q: "The class starts ___ seven o'clock.", o: ['at', 'in', 'on'], a: 'at', why: 'Con horas: at.' },
-      { id: 'u2-w28', k: 'mc', q: 'My cousin lives ___ Houston.', o: ['in', 'on', 'at'], a: 'in', why: 'Con ciudades y países: in.' },
-      { id: 'u2-w29', k: 'mc', q: 'We watch movies ___ Friday evenings.', o: ['on', 'at', 'in'], a: 'on', why: 'Día + parte del día: on Friday evenings.' }
-    ]},
-    { title: 'C. Actividades: ¿qué palabra falta?', note: 'Como WB 2B, ejercicio 3. En la plataforma: 63%.', items: [
-      { id: 'u2-w30', k: 'mc', q: 'I listen ___ music on the bus.', o: ['to', 'at', '(nada)'], a: 'to', why: 'listen to music.' },
-      { id: 'u2-w31', k: 'mc', q: 'We go out ___ dinner on Saturdays.', o: ['for', 'to', 'at'], a: 'for', why: 'go out for dinner.' },
-      { id: 'u2-w32', k: 'mc', q: 'I spend time ___ my family on Sundays.', o: ['with', 'to', 'for'], a: 'with', why: 'spend time with.' },
-      { id: 'u2-w33', k: 'mc', q: 'My brother plays ___ guitar.', o: ['the', 'a', '(nada)'], a: 'the', why: 'play the + instrumento.' },
-      { id: 'u2-w34', k: 'mc', q: 'Do you want to see ___ movie tonight?', o: ['a', 'the', '(nada)'], a: 'a', why: 'see a movie.' }
-    ]},
-    { title: 'D. Completa con actividades (afirmativo o negativo)', note: 'Como WB 2B, ejercicio 4. En la plataforma: sin hacer.', items: [
-      { id: 'u2-w35', k: 'blank', q: 'I ___ (not / watch) TV in the morning.', a: ["don't watch", 'do not watch'], why: 'I → don\'t + verbo base.' },
-      { id: 'u2-w36', k: 'blank', q: 'My dad ___ (read) the newspaper every day.', a: ['reads'], why: 'He → reads.' },
-      { id: 'u2-w37', k: 'blank', q: 'My sister ___ (not / go) running. She plays tennis.', a: ["doesn't go", 'does not go'], why: 'She → doesn\'t + verbo base.' }
-    ]},
-    { title: 'E. El sonido /ə/', note: 'Como WB 2B, ejercicio 5. En la plataforma: 0%. Elige la palabra que suena débil, con /ə/.', items: [
-      { id: 'u2-w38', k: 'mc', q: '"I want to play tennis."', o: ['to', 'want', 'tennis'], a: 'to', why: 'to suena /tə/, muy suave.' },
-      { id: 'u2-w39', k: 'mc', q: '"My brother\'s a doctor."', o: ['a', 'brother', 'My'], a: 'a', why: 'a suena /ə/.' },
-      { id: 'u2-w40', k: 'mc', q: '"What do you do?"', o: ['do (la primera)', 'What', 'you'], a: 'do (la primera)', why: 'El primer do es auxiliar y suena /də/. El último do es el verbo y suena fuerte.' },
-      { id: 'u2-w41', k: 'mc', q: '"I work for a bank."', o: ['for', 'work', 'bank'], a: 'for', why: 'for suena /fər/, débil.' }
-    ]}
-  ]
+ "id": "u2-ewb-2b",
+ "lesson": "eWorkbook",
+ "skill": "2B · Skills",
+ "title": "Como en tu eWorkbook: 2B",
+ "html": "<p class=\"lead\">Janet y Daniel hablan por teléfono. Escucha nombres, lugares, días y horas.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Listening: nombres y lugares",
+   "note": "Como en la plataforma: escucha y elige el nombre o lugar que oyes. Tu nota en la plataforma: 60% / -.",
+   "audio": {
+    "label": "Two friends",
+    "say": [
+     "Hi, Janet! It's Daniel. How are you?",
+     "Hi, Daniel! I'm good. I'm in Denver with my sister, Valeria.",
+     "Oh, nice! What does Valeria do there?",
+     "She works in a pharmacy on Oak Street. She plays volleyball at six o'clock every morning.",
+     "Wow! And on the weekend?",
+     "On Saturday, we go out for dinner at a Mexican restaurant. In the evening, we watch a movie.",
+     "Sounds great! Say hi to Valeria from me."
+    ]
+   },
+   "items": [
+    {
+     "id": "u2-ew036",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Name 1",
+     "o": [
+      "Janet",
+      "Jenny",
+      "Jane"
+     ],
+     "a": "Janet",
+     "why": "\"Hi, Janet!\""
+    },
+    {
+     "id": "u2-ew037",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Name 2",
+     "o": [
+      "Danny",
+      "Daniel",
+      "David"
+     ],
+     "a": "Daniel",
+     "why": "\"It's Daniel.\""
+    },
+    {
+     "id": "u2-ew038",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "City",
+     "o": [
+      "Dallas",
+      "Denver",
+      "Detroit"
+     ],
+     "a": "Denver",
+     "why": "\"I'm in Denver\"."
+    },
+    {
+     "id": "u2-ew039",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Janet's sister",
+     "o": [
+      "Victoria",
+      "Valeria",
+      "Vanessa"
+     ],
+     "a": "Valeria",
+     "why": "\"my sister, Valeria\"."
+    },
+    {
+     "id": "u2-ew040",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Street",
+     "o": [
+      "Oak Street",
+      "Park Street",
+      "Main Street"
+     ],
+     "a": "Oak Street",
+     "why": "\"on Oak Street\"."
+    }
+   ]
+  },
+  {
+   "title": "2 · Listening: in, on, at",
+   "note": "Como en la plataforma: completa con in, on o at. Después escucha otra vez. Tu nota en la plataforma: 67% / -.",
+   "items": [
+    {
+     "id": "u2-ew041",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Valeria works ___ a pharmacy.",
+     "o": [
+      "in",
+      "on",
+      "at"
+     ],
+     "a": "in",
+     "why": "in + un lugar."
+    },
+    {
+     "id": "u2-ew042",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The pharmacy is ___ Oak Street.",
+     "o": [
+      "in",
+      "on",
+      "at"
+     ],
+     "a": "on",
+     "why": "on + calle."
+    },
+    {
+     "id": "u2-ew043",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "She plays volleyball ___ six o'clock.",
+     "o": [
+      "in",
+      "on",
+      "at"
+     ],
+     "a": "at",
+     "why": "at + hora."
+    },
+    {
+     "id": "u2-ew044",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "They go out for dinner ___ Saturday.",
+     "o": [
+      "in",
+      "on",
+      "at"
+     ],
+     "a": "on",
+     "why": "on + día."
+    },
+    {
+     "id": "u2-ew045",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "They watch a movie ___ the evening.",
+     "o": [
+      "in",
+      "on",
+      "at"
+     ],
+     "a": "in",
+     "why": "in the evening."
+    },
+    {
+     "id": "u2-ew046",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Janet is ___ Denver.",
+     "o": [
+      "in",
+      "on",
+      "at"
+     ],
+     "a": "in",
+     "why": "in + ciudad."
+    }
+   ]
+  },
+  {
+   "title": "3 · Listening: une las actividades",
+   "note": "Como en la plataforma: une el verbo con el resto de la actividad. Tu nota en la plataforma: 63% / -.",
+   "items": [
+    {
+     "id": "u2-ew047",
+     "k": "match",
+     "pairs": [
+      [
+       "play",
+       "the guitar"
+      ],
+      [
+       "read",
+       "the newspaper"
+      ],
+      [
+       "meet",
+       "friends"
+      ]
+     ],
+     "why": "Actividades del libro."
+    },
+    {
+     "id": "u2-ew048",
+     "k": "match",
+     "pairs": [
+      [
+       "spend time",
+       "with my family"
+      ],
+      [
+       "go out",
+       "for coffee"
+      ],
+      [
+       "watch",
+       "TV"
+      ]
+     ],
+     "why": "Frases fijas."
+    },
+    {
+     "id": "u2-ew049",
+     "k": "match",
+     "pairs": [
+      [
+       "listen",
+       "to the radio"
+      ],
+      [
+       "go",
+       "to the movies"
+      ]
+     ],
+     "why": "listen to; go to."
+    }
+   ]
+  },
+  {
+   "title": "4 · Listening: completa con actividades",
+   "note": "Como en la plataforma: completa con una actividad del ejercicio 3 en la forma correcta. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u2-ew050",
+     "k": "blank",
+     "q": "Rosa is a singer, and she also ___. (la guitarra)",
+     "a": [
+      "plays the guitar"
+     ],
+     "why": "she → plays."
+    },
+    {
+     "id": "u2-ew051",
+     "k": "blank",
+     "q": "My grandfather ___ every morning with his coffee. (el periódico)",
+     "a": [
+      "reads the newspaper"
+     ],
+     "why": "he → reads."
+    },
+    {
+     "id": "u2-ew052",
+     "k": "blank",
+     "q": "On Sundays, I ___. We have lunch at my grandma's house. (familia)",
+     "a": [
+      "spend time with my family"
+     ],
+     "why": "spend time with my family."
+    },
+    {
+     "id": "u2-ew053",
+     "k": "blank",
+     "q": "We don't cook on Fridays. We ___. (salir a cenar)",
+     "a": [
+      "go out for dinner"
+     ],
+     "why": "go out for dinner."
+    },
+    {
+     "id": "u2-ew054",
+     "k": "blank",
+     "q": "My brother ___ in the car. He likes the news. (la radio)",
+     "a": [
+      "listens to the radio"
+     ],
+     "why": "he → listens to."
+    },
+    {
+     "id": "u2-ew055",
+     "k": "blank",
+     "q": "On Saturday night, we ___. We love popcorn! (al cine)",
+     "a": [
+      "go to the movies"
+     ],
+     "why": "go to the movies."
+    }
+   ]
+  },
+  {
+   "title": "5 · Listening: el sonido /ə/",
+   "note": "En la plataforma subrayas las palabras con /ə/. Aquí escucha y elige la palabra que suena débil, con /ə/. Después repite. Tu nota en la plataforma: 0% / -.",
+   "items": [
+    {
+     "id": "u2-ew056",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Do you like music?",
+     "q": "Do you like music?",
+     "o": [
+      "do",
+      "like",
+      "music"
+     ],
+     "a": "do",
+     "why": "do suena débil: /də/."
+    },
+    {
+     "id": "u2-ew057",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "My sister's a teacher.",
+     "q": "My sister's a teacher.",
+     "o": [
+      "sister",
+      "a",
+      "teacher"
+     ],
+     "a": "a",
+     "why": "a suena /ə/."
+    },
+    {
+     "id": "u2-ew058",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "I go to the gym.",
+     "q": "I go to the gym.",
+     "o": [
+      "go",
+      "to",
+      "gym"
+     ],
+     "a": "to",
+     "why": "to suena /tə/."
+    },
+    {
+     "id": "u2-ew059",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Tea or coffee?",
+     "q": "Tea or coffee?",
+     "o": [
+      "tea",
+      "or",
+      "coffee"
+     ],
+     "a": "or",
+     "why": "or suena débil."
+    },
+    {
+     "id": "u2-ew060",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "I have a cat and a dog.",
+     "q": "I have a cat and a dog.",
+     "o": [
+      "have",
+      "and",
+      "dog"
+     ],
+     "a": "and",
+     "why": "and suena /ən/."
+    },
+    {
+     "id": "u2-ew061",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "She works from nine to five.",
+     "q": "She works from nine to five.",
+     "o": [
+      "works",
+      "from",
+      "nine"
+     ],
+     "a": "from",
+     "why": "from suena /frəm/."
+    }
+   ]
+  }
+ ]
 });
 
 /* ---------- Como en tu eWorkbook: 2C ---------- */
 U.pages.push({
-  id: 'u2-wb-2c', lesson: 'eWorkbook', skill: '2C · WB p.130', title: 'Como en tu eWorkbook: 2C',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de WB 2C (p.130): preguntas en presente simple. En la plataforma sacaste 40% al completar preguntas y 0% al escribirlas con pistas. Recuerda el orden: <b>palabra de pregunta + do / does + sujeto + verbo base</b>.</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. Completa la pregunta o la respuesta', note: 'Como WB 2C, ejercicio 1. En la plataforma: 40%.', items: [
-      { id: 'u2-w42', k: 'blank', q: '___ you play the guitar?', a: ['Do'], why: 'you → Do.' },
-      { id: 'u2-w43', k: 'blank', q: '"Does your brother work here?" "Yes, he ___."', a: ['does'], why: 'Respuesta corta: Yes, he does.' },
-      { id: 'u2-w44', k: 'blank', q: '"Do they like cats?" "No, they ___."', a: ["don't", 'do not'], why: 'Respuesta corta: No, they don\'t.' },
-      { id: 'u2-w45', k: 'blank', q: '"___ does she live?" "In Mixco."', a: ['Where'], why: 'Un lugar: Where.' },
-      { id: 'u2-w46', k: 'blank', q: '"___ do you go to the gym?" "On Mondays and Fridays."', a: ['When'], why: 'Un momento: When.' },
-      { id: 'u2-w47', k: 'blank', q: '"___ do you have lunch with?" "With my sister."', a: ['Who'], why: 'Una persona: Who.' },
-      { id: 'u2-w48', k: 'blank', q: '"___ does your mom do?" "She\'s a nurse."', a: ['What'], why: 'What does she do? = ¿A qué se dedica?' },
-      { id: 'u2-w49', k: 'blank', q: '"___ do you spell your name?" "R-U-B-E-N."', a: ['How'], why: 'How do you spell…?' }
-    ]},
-    { title: 'B. Ordena las palabras', note: 'Como WB 2C, ejercicio 2. En la plataforma: 75%.', items: [
-      { id: 'u2-w50', k: 'write', instr: 'Ordena las palabras para formar la pregunta:', q: 'does / where / work / your sister', a: ['Where does your sister work'], show: 'Where does your sister work?', why: 'Where + does + sujeto + verbo.' },
-      { id: 'u2-w51', k: 'write', instr: 'Ordena las palabras para formar la pregunta:', q: 'they / do / Spanish / speak', a: ['Do they speak Spanish'], show: 'Do they speak Spanish?', why: 'Do + sujeto + verbo.' }
-    ]},
-    { title: 'C. Escribe preguntas sobre Carlos', note: 'Como WB 2C, ejercicio 3. En la plataforma: 0%. Puedes usar Carlos o he.', items: [
-      { id: 'u2-w52', k: 'write', instr: 'Escribe la pregunta:', q: 'where / work', a: ['Where does Carlos work', 'Where does he work'], show: 'Where does Carlos work?', why: 'Carlos = he → does, y el verbo sin -s.' },
-      { id: 'u2-w53', k: 'write', instr: 'Escribe la pregunta:', q: 'how / go to work', a: ['How does Carlos go to work', 'How does he go to work'], show: 'How does Carlos go to work?', why: 'How + does + Carlos + go…' },
-      { id: 'u2-w54', k: 'write', instr: 'Escribe la pregunta:', q: 'when / finish work', a: ['When does Carlos finish work', 'When does he finish work'], show: 'When does Carlos finish work?', why: 'finish, sin -es, porque does ya lleva la -es.' },
-      { id: 'u2-w55', k: 'write', instr: 'Escribe la pregunta de sí o no:', q: 'study / English', a: ['Does Carlos study English', 'Does he study English'], show: 'Does Carlos study English?', why: 'Pregunta de sí o no: Does + Carlos + study.' },
-      { id: 'u2-w56', k: 'write', instr: 'Escribe la pregunta:', q: 'what / do / on the weekend', a: ['What does Carlos do on the weekend', 'What does he do on the weekend', 'What does Carlos do on weekends', 'What does he do on weekends'], show: 'What does Carlos do on the weekend?', why: 'What + does + Carlos + do.' },
-      { id: 'u2-w57', k: 'write', instr: 'Escribe la pregunta:', q: 'who / live with', a: ['Who does Carlos live with', 'Who does he live with'], show: 'Who does Carlos live with?', why: 'with va al final: Who does he live with?' }
-    ]}
-  ]
+ "id": "u2-ewb-2c",
+ "lesson": "eWorkbook",
+ "skill": "2C · Language",
+ "title": "Como en tu eWorkbook: 2C",
+ "html": "<p class=\"lead\">Las preguntas en presente simple y la pronunciación de <i>do</i> y <i>does</i>, como en tu plataforma.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Grammar: completa con el cuadro",
+   "note": "Como en la plataforma: completa con las palabras del cuadro. Tu nota en la plataforma: 60% / 40%.",
+   "bank": [
+    "Do",
+    "Does",
+    "does",
+    "don't",
+    "What",
+    "Where",
+    "When",
+    "Who",
+    "How",
+    "doesn't"
+   ],
+   "items": [
+    {
+     "id": "u2-ew062",
+     "k": "drop",
+     "q": "___ you play basketball?",
+     "o": [
+      "Do",
+      "Does",
+      "does",
+      "don't",
+      "What",
+      "Where",
+      "When",
+      "Who",
+      "How",
+      "doesn't"
+     ],
+     "a": "Do",
+     "why": "you → Do."
+    },
+    {
+     "id": "u2-ew063",
+     "k": "drop",
+     "q": "\"Does Marta live here?\" \"Yes, she ___.\"",
+     "o": [
+      "Do",
+      "Does",
+      "does",
+      "don't",
+      "What",
+      "Where",
+      "When",
+      "Who",
+      "How",
+      "doesn't"
+     ],
+     "a": "does",
+     "why": "Respuesta corta: Yes, she does."
+    },
+    {
+     "id": "u2-ew064",
+     "k": "drop",
+     "q": "___ does your brother work? In a bank?",
+     "o": [
+      "Do",
+      "Does",
+      "does",
+      "don't",
+      "What",
+      "Where",
+      "When",
+      "Who",
+      "How",
+      "doesn't"
+     ],
+     "a": "Where",
+     "why": "Where = dónde."
+    },
+    {
+     "id": "u2-ew065",
+     "k": "drop",
+     "q": "\"Do you like fish?\" \"No, I ___.\"",
+     "o": [
+      "Do",
+      "Does",
+      "does",
+      "don't",
+      "What",
+      "Where",
+      "When",
+      "Who",
+      "How",
+      "doesn't"
+     ],
+     "a": "don't",
+     "why": "Respuesta corta: No, I don't."
+    },
+    {
+     "id": "u2-ew066",
+     "k": "drop",
+     "q": "___ do you live with? With my parents.",
+     "o": [
+      "Do",
+      "Does",
+      "does",
+      "don't",
+      "What",
+      "Where",
+      "When",
+      "Who",
+      "How",
+      "doesn't"
+     ],
+     "a": "Who",
+     "why": "Who = quién."
+    },
+    {
+     "id": "u2-ew067",
+     "k": "drop",
+     "q": "___ do you finish work? At six.",
+     "o": [
+      "Do",
+      "Does",
+      "does",
+      "don't",
+      "What",
+      "Where",
+      "When",
+      "Who",
+      "How",
+      "doesn't"
+     ],
+     "a": "When",
+     "why": "When = cuándo."
+    },
+    {
+     "id": "u2-ew068",
+     "k": "drop",
+     "q": "___ your sister speak English?",
+     "o": [
+      "Do",
+      "Does",
+      "does",
+      "don't",
+      "What",
+      "Where",
+      "When",
+      "Who",
+      "How",
+      "doesn't"
+     ],
+     "a": "Does",
+     "why": "she → Does."
+    },
+    {
+     "id": "u2-ew069",
+     "k": "drop",
+     "q": "___ do you do on weekends?",
+     "o": [
+      "Do",
+      "Does",
+      "does",
+      "don't",
+      "What",
+      "Where",
+      "When",
+      "Who",
+      "How",
+      "doesn't"
+     ],
+     "a": "What",
+     "why": "What = qué."
+    },
+    {
+     "id": "u2-ew070",
+     "k": "drop",
+     "q": "___ does he get to work? By bus.",
+     "o": [
+      "Do",
+      "Does",
+      "does",
+      "don't",
+      "What",
+      "Where",
+      "When",
+      "Who",
+      "How",
+      "doesn't"
+     ],
+     "a": "How",
+     "why": "How = cómo."
+    },
+    {
+     "id": "u2-ew071",
+     "k": "drop",
+     "q": "\"Does Luis drive?\" \"No, he ___.\"",
+     "o": [
+      "Do",
+      "Does",
+      "does",
+      "don't",
+      "What",
+      "Where",
+      "When",
+      "Who",
+      "How",
+      "doesn't"
+     ],
+     "a": "doesn't",
+     "why": "Respuesta corta: No, he doesn't."
+    }
+   ]
+  },
+  {
+   "title": "2 · Grammar: ordena las preguntas",
+   "note": "Como en la plataforma: toca las palabras en orden para formar la pregunta. Tu nota en la plataforma: 75% / -.",
+   "items": [
+    {
+     "id": "u2-ew072",
+     "k": "order",
+     "w": [
+      "Where",
+      "does",
+      "she",
+      "work",
+      "?"
+     ],
+     "why": "Where + does + she + verbo."
+    },
+    {
+     "id": "u2-ew073",
+     "k": "order",
+     "w": [
+      "Do",
+      "you",
+      "live",
+      "in",
+      "Mixco",
+      "?"
+     ],
+     "why": "Do + you + verbo."
+    },
+    {
+     "id": "u2-ew074",
+     "k": "order",
+     "w": [
+      "What",
+      "time",
+      "do",
+      "they",
+      "start",
+      "?"
+     ],
+     "why": "What time + do + they."
+    },
+    {
+     "id": "u2-ew075",
+     "k": "order",
+     "w": [
+      "Does",
+      "your",
+      "dad",
+      "cook",
+      "?"
+     ],
+     "why": "Does + sujeto + verbo."
+    },
+    {
+     "id": "u2-ew076",
+     "k": "order",
+     "w": [
+      "How",
+      "do",
+      "you",
+      "get",
+      "to",
+      "school",
+      "?"
+     ],
+     "why": "How + do + you + verbo."
+    },
+    {
+     "id": "u2-ew077",
+     "k": "order",
+     "w": [
+      "When",
+      "does",
+      "the",
+      "store",
+      "open",
+      "?"
+     ],
+     "why": "When + does + sujeto."
+    },
+    {
+     "id": "u2-ew078",
+     "k": "order",
+     "w": [
+      "Who",
+      "do",
+      "you",
+      "live",
+      "with",
+      "?"
+     ],
+     "why": "La preposición va al final."
+    },
+    {
+     "id": "u2-ew079",
+     "k": "order",
+     "w": [
+      "What",
+      "does",
+      "Ana",
+      "do",
+      "?"
+     ],
+     "why": "¿A qué se dedica Ana?"
+    }
+   ]
+  },
+  {
+   "title": "3 · Grammar: preguntas sobre Óscar",
+   "note": "Como en la plataforma: escribe la pregunta con las palabras dadas. Tu nota en la plataforma: 0% / 0%.",
+   "items": [
+    {
+     "id": "u2-ew080",
+     "k": "write",
+     "q": "where / Óscar / live?",
+     "a": [
+      "Where does Óscar live",
+      "Where does he live",
+      "Where does Oscar live"
+     ],
+     "show": "Where does Óscar live?",
+     "why": "Where + does + sujeto + verbo."
+    },
+    {
+     "id": "u2-ew081",
+     "k": "write",
+     "q": "how / he / get to work?",
+     "a": [
+      "How does he get to work",
+      "How does Óscar get to work",
+      "How does Oscar get to work"
+     ],
+     "show": "How does he get to work?",
+     "why": "How + does + he."
+    },
+    {
+     "id": "u2-ew082",
+     "k": "write",
+     "q": "what time / he / start work?",
+     "a": [
+      "What time does he start work",
+      "What time does Óscar start work",
+      "What time does Oscar start work"
+     ],
+     "show": "What time does he start work?",
+     "why": "What time + does."
+    },
+    {
+     "id": "u2-ew083",
+     "k": "write",
+     "q": "he / like / his job?",
+     "a": [
+      "Does he like his job",
+      "Does Óscar like his job",
+      "Does Oscar like his job"
+     ],
+     "show": "Does he like his job?",
+     "why": "Pregunta de sí/no: Does…?"
+    },
+    {
+     "id": "u2-ew084",
+     "k": "write",
+     "q": "what / he / do / on weekends?",
+     "a": [
+      "What does he do on weekends",
+      "What does Óscar do on weekends",
+      "What does Oscar do on weekends"
+     ],
+     "show": "What does he do on weekends?",
+     "why": "What + does + he + do."
+    },
+    {
+     "id": "u2-ew085",
+     "k": "write",
+     "q": "he / have / any children?",
+     "a": [
+      "Does he have any children",
+      "Does Óscar have any children",
+      "Does Oscar have any children"
+     ],
+     "show": "Does he have any children?",
+     "why": "Does + he + have."
+    }
+   ]
+  },
+  {
+   "title": "4 · Pronunciation: do y does",
+   "note": "En la plataforma grabas tu voz. Aquí escucha: en las preguntas, ¿do y does suenan fuertes o débiles? Después repite. Tu nota en la plataforma: 100% / -.",
+   "items": [
+    {
+     "id": "u2-ew086",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Where do you live?",
+     "q": "Where do you live?",
+     "o": [
+      "débil",
+      "fuerte"
+     ],
+     "a": "débil",
+     "why": "En la pregunta: /də/."
+    },
+    {
+     "id": "u2-ew087",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Does she work here?",
+     "q": "Does she work here?",
+     "o": [
+      "débil",
+      "fuerte"
+     ],
+     "a": "débil",
+     "why": "En la pregunta: /dəz/."
+    },
+    {
+     "id": "u2-ew088",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Yes, I do.",
+     "q": "\"Do you like it?\" \"Yes, I do.\"",
+     "o": [
+      "débil",
+      "fuerte"
+     ],
+     "a": "fuerte",
+     "why": "Al final, en la respuesta corta: fuerte."
+    },
+    {
+     "id": "u2-ew089",
+     "k": "mc",
+     "keepOrder": true,
+     "say": "Yes, he does.",
+     "q": "\"Does he drive?\" \"Yes, he does.\"",
+     "o": [
+      "débil",
+      "fuerte"
+     ],
+     "a": "fuerte",
+     "why": "En la respuesta corta: fuerte."
+    }
+   ]
+  }
+ ]
 });
 
-/* ---------- Como en tu eWorkbook: 2D y repaso ---------- */
+/* ---------- Como en tu eWorkbook: 2D ---------- */
 U.pages.push({
-  id: 'u2-wb-2d', lesson: 'eWorkbook', skill: '2D y Review · WB p.131–133', title: 'Como en tu eWorkbook: 2D y repaso',
-  html: `<p class="lead">Ejercicios nuevos del mismo tipo que los de WB 2D (p.131) y el repaso de la unidad (WB p.132–133). En la plataforma bajaste en encontrar los conectores (0%), en la escucha del repaso (0–33%) y en ordenar preguntas (25%).</p><div data-sets></div>`,
-  sets: [
-    { title: 'A. ¿Cuál es el conector?', note: 'Como WB 2D, ejercicio 2. En la plataforma: 0%. Los conectores son and, but y or.', items: [
-      { id: 'u2-w58', k: 'mc', q: '"I like coffee, but I don\'t like tea."', o: ['but', 'like', 'coffee'], a: 'but', why: 'but une dos ideas opuestas.' },
-      { id: 'u2-w59', k: 'mc', q: '"Is she your sister or your cousin?"', o: ['or', 'your', 'is'], a: 'or', why: 'or da dos opciones.' },
-      { id: 'u2-w60', k: 'mc', q: '"I work in a hotel, and I study English at night."', o: ['and', 'in', 'at'], a: 'and', why: 'and suma dos ideas.' }
-    ]},
-    { title: 'B. Elige and, but u or', note: 'Como WB 2D, ejercicios 3 y 4. En la plataforma: 100% y 83%.', items: [
-      { id: 'u2-w61', k: 'blank', q: "I'm from Guatemala, ___ I live in Mexico now.", a: ['but'], why: 'Idea opuesta: but.' },
-      { id: 'u2-w62', k: 'blank', q: 'Do you want tea ___ coffee?', a: ['or'], why: 'Dos opciones: or.' },
-      { id: 'u2-w63', k: 'blank', q: 'I have two brothers: Luis ___ Pedro.', a: ['and'], why: 'Sumar: and.' },
-      { id: 'u2-w64', k: 'mc', instr: '¿Cuál sirve para cerrar un correo informal?', o: ['Take care,', 'Hi Lucy,', 'How are things?'], a: 'Take care,', why: 'Take care, Write soon, See you soon cierran el correo.' }
-    ]},
-    { title: 'C. Escucha y responde', note: 'Como la escucha del repaso, WB p.132. En la plataforma: 33%, 0% y 25%.', items: [
-      { id: 'u2-w65', k: 'listen', instr: '¿Cuál es el trabajo de Pablo? Escribe la palabra en inglés.', say: "Hi, I'm Pablo. I'm a nurse, and I work at night in a hospital.", a: ['nurse', 'a nurse'], why: '"I\'m a nurse."' },
-      { id: 'u2-w66', k: 'listen', instr: '¿A qué hora empieza a trabajar Lucía? (por ejemplo: 9:00)', say: "I'm Lucía. I'm a receptionist in a hotel, and I start work at seven o'clock.", a: ['7:00', '7', 'seven'], show: '7:00', why: "at seven o'clock = 7:00." },
-      { id: 'u2-w67', k: 'listen', instr: '¿Qué instrumento toca Tom? Escribe la palabra en inglés.', say: "On the weekend, Tom plays the guitar and meets friends. He doesn't watch TV.", a: ['guitar', 'the guitar'], why: '"Tom plays the guitar."' },
-      { id: 'u2-w68', k: 'write', instr: 'Ordena las palabras para formar la pregunta:', q: 'do / what / you / do / on the weekend', a: ['What do you do on the weekend'], show: 'What do you do on the weekend?', why: 'What + do + you + do…' },
-      { id: 'u2-w69', k: 'write', instr: 'Ordena las palabras para formar la pregunta:', q: 'every day / do / work / you', a: ['Do you work every day'], show: 'Do you work every day?', why: 'Do + you + work + every day.' }
-    ]}
-  ]
+ "id": "u2-ewb-2d",
+ "lesson": "eWorkbook",
+ "skill": "2D · Skills",
+ "title": "Como en tu eWorkbook: 2D",
+ "html": "<p class=\"lead\">Carla le escribe un correo informal a su amiga Sara.</p>\n<div class=\"email\">\n  <div class=\"ehead\"><b>To:</b> Sara<br><b>Subject:</b> My new job!</div>\n  <div class=\"ebody\"><p>Hi Sara,</p><p>How are you? I have big news: I have a new job, and I love it! I work at a hotel in Panajachel. The people are nice and friendly, so I'm very happy. I work in the mornings or in the afternoons.</p><p>I have a dog now, too. His name is Toby. He's small, but he eats a lot! Do you want to visit in July or August? You can meet him, and we can go to the lake.</p><p>Write soon,<br>Carla</p></div>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Writing: ¿para abrir o para cerrar?",
+   "note": "Como en la plataforma: ¿la frase abre o cierra un correo? Tu nota en la plataforma: 100% / -.",
+   "items": [
+    {
+     "id": "u2-ew090",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Hi Sara,",
+     "o": [
+      "Opening phrase",
+      "Closing phrase"
+     ],
+     "a": "Opening phrase",
+     "why": "Saludo."
+    },
+    {
+     "id": "u2-ew091",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Write soon,",
+     "o": [
+      "Opening phrase",
+      "Closing phrase"
+     ],
+     "a": "Closing phrase",
+     "why": "Despedida."
+    },
+    {
+     "id": "u2-ew092",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "How are you?",
+     "o": [
+      "Opening phrase",
+      "Closing phrase"
+     ],
+     "a": "Opening phrase",
+     "why": "Al principio."
+    },
+    {
+     "id": "u2-ew093",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "See you soon!",
+     "o": [
+      "Opening phrase",
+      "Closing phrase"
+     ],
+     "a": "Closing phrase",
+     "why": "Despedida."
+    },
+    {
+     "id": "u2-ew094",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Dear Tom,",
+     "o": [
+      "Opening phrase",
+      "Closing phrase"
+     ],
+     "a": "Opening phrase",
+     "why": "Saludo."
+    },
+    {
+     "id": "u2-ew095",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Love,",
+     "o": [
+      "Opening phrase",
+      "Closing phrase"
+     ],
+     "a": "Closing phrase",
+     "why": "Antes del nombre, al final."
+    }
+   ]
+  },
+  {
+   "title": "2 · Writing: los conectores del correo",
+   "note": "En la plataforma subrayas los conectores. Aquí marca los conectores que hay en el correo de Carla. Tu nota en la plataforma: 0% / -.",
+   "items": [
+    {
+     "id": "u2-ew096",
+     "k": "check",
+     "q": "Which connectors are in the first paragraph?",
+     "o": [
+      "and",
+      "but",
+      "or",
+      "so"
+     ],
+     "a": [
+      "and",
+      "or",
+      "so"
+     ],
+     "why": "\"and I love it\", \"nice and friendly\", \"so I'm very happy\", \"mornings or afternoons\"."
+    },
+    {
+     "id": "u2-ew097",
+     "k": "check",
+     "q": "Which connectors are in the second paragraph?",
+     "o": [
+      "and",
+      "but",
+      "or",
+      "because"
+     ],
+     "a": [
+      "and",
+      "but",
+      "or"
+     ],
+     "why": "\"but he eats a lot\", \"July or August\", \"and we can go\"."
+    }
+   ]
+  },
+  {
+   "title": "3 · Writing: elige el conector",
+   "note": "Como en la plataforma: elige and, but u or. Tu nota en la plataforma: 100% / -.",
+   "items": [
+    {
+     "id": "u2-ew098",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "I like tea, ___ I don't like coffee.",
+     "o": [
+      "and",
+      "but",
+      "or"
+     ],
+     "a": "but",
+     "why": "Contraste: but."
+    },
+    {
+     "id": "u2-ew099",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Is she your aunt ___ your cousin?",
+     "o": [
+      "and",
+      "but",
+      "or"
+     ],
+     "a": "or",
+     "why": "Opción: or."
+    },
+    {
+     "id": "u2-ew100",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "My brother plays soccer ___ basketball.",
+     "o": [
+      "and",
+      "but",
+      "or"
+     ],
+     "a": "and",
+     "why": "Suma: and."
+    },
+    {
+     "id": "u2-ew101",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The café is small, ___ it's very nice.",
+     "o": [
+      "and",
+      "but",
+      "or"
+     ],
+     "a": "but",
+     "why": "Contraste: but."
+    },
+    {
+     "id": "u2-ew102",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Do you want rice ___ potatoes?",
+     "o": [
+      "and",
+      "but",
+      "or"
+     ],
+     "a": "or",
+     "why": "Opción: or."
+    },
+    {
+     "id": "u2-ew103",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "I get up ___ have breakfast.",
+     "o": [
+      "and",
+      "but",
+      "or"
+     ],
+     "a": "and",
+     "why": "Suma: and."
+    }
+   ]
+  },
+  {
+   "title": "4 · Writing: completa el correo",
+   "note": "Como en la plataforma: completa el correo de Tomás con and, but u or. Tu nota en la plataforma: 33% / 83%.",
+   "items": [
+    {
+     "id": "u2-ew104",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "I'm on vacation in Flores. The lake is beautiful ___ quiet.",
+     "o": [
+      "and",
+      "but",
+      "or"
+     ],
+     "a": "and",
+     "why": "Dos cosas buenas: and."
+    },
+    {
+     "id": "u2-ew105",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "It's very hot, ___ I love it here.",
+     "o": [
+      "and",
+      "but",
+      "or"
+     ],
+     "a": "but",
+     "why": "Contraste: but."
+    },
+    {
+     "id": "u2-ew106",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Every day, I swim ___ go for a walk.",
+     "o": [
+      "and",
+      "but",
+      "or"
+     ],
+     "a": "or",
+     "why": "Una cosa u otra: or."
+    },
+    {
+     "id": "u2-ew107",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "The hotel is small, ___ the food is great.",
+     "o": [
+      "and",
+      "but",
+      "or"
+     ],
+     "a": "but",
+     "why": "Contraste: but."
+    },
+    {
+     "id": "u2-ew108",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "My mom ___ my sister are here, too.",
+     "o": [
+      "and",
+      "but",
+      "or"
+     ],
+     "a": "and",
+     "why": "Suma: and."
+    },
+    {
+     "id": "u2-ew109",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "I'll call you ___ write another e-mail soon.",
+     "o": [
+      "and",
+      "but",
+      "or"
+     ],
+     "a": "or",
+     "why": "Una cosa u otra: or."
+    }
+   ]
+  },
+  {
+   "title": "5 · Writing: tu correo",
+   "note": "En la plataforma escribes un correo a un amigo de otro país. Aquí elige la mejor frase; después escribe tu correo en tu cuaderno con and, but y or. Tu nota en la plataforma: - / -.",
+   "items": [
+    {
+     "id": "u2-ew110",
+     "k": "mc",
+     "q": "Para empezar tu correo:",
+     "o": [
+      "Hi Tom, How are you?",
+      "Bye, Tom.",
+      "Write soon, Tom."
+     ],
+     "a": "Hi Tom, How are you?",
+     "why": "Saludo + pregunta."
+    },
+    {
+     "id": "u2-ew111",
+     "k": "mc",
+     "q": "Para hablar de tu trabajo:",
+     "o": [
+      "I work in a store, and I study at night.",
+      "I work in a store, or I study at night.",
+      "I work in a store, but and I study."
+     ],
+     "a": "I work in a store, and I study at night.",
+     "why": "Suma: and."
+    },
+    {
+     "id": "u2-ew112",
+     "k": "mc",
+     "q": "Para terminar:",
+     "o": [
+      "Write soon, Rubén",
+      "Hi, Rubén",
+      "Dear Rubén"
+     ],
+     "a": "Write soon, Rubén",
+     "why": "Despedida."
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 2 ---------- */
+U.pages.push({
+ "id": "u2-ewb-rev",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 2",
+ "title": "Como en tu eWorkbook: Review 2",
+ "html": "<p class=\"lead\">Un podcast entrevista a Andrea sobre su trabajo. Las tres actividades usan el mismo audio.</p>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Listening: elige la respuesta",
+   "note": "Como en la plataforma: escucha y elige. Tu nota en la plataforma: 67% / 33%.",
+   "audio": {
+    "label": "Podcast: An interesting job",
+    "say": [
+     "Today our guest is Andrea. Andrea, what's your job?",
+     "I test video games. I play new games and find problems. I really love my job.",
+     "Do you play games every day?",
+     "Yes, I play for about six hours a day, from Monday to Friday. I usually start at ten in the morning.",
+     "What kind of games do you like?",
+     "I like sports games, but I don't like scary games.",
+     "And what do you do in your free time?",
+     "I play video games, of course! My hobby is my job."
+    ]
+   },
+   "items": [
+    {
+     "id": "u2-ew113",
+     "k": "mc",
+     "q": "What is Andrea's job?",
+     "o": [
+      "She tests video games.",
+      "She sells video games.",
+      "She makes movies."
+     ],
+     "a": "She tests video games.",
+     "why": "\"I test video games.\""
+    },
+    {
+     "id": "u2-ew114",
+     "k": "mc",
+     "q": "Which sentence is true?",
+     "o": [
+      "Her hobby is also her job.",
+      "She doesn't like her job.",
+      "She works on weekends."
+     ],
+     "a": "Her hobby is also her job.",
+     "why": "\"My hobby is my job.\""
+    },
+    {
+     "id": "u2-ew115",
+     "k": "mc",
+     "q": "What games does she like?",
+     "o": [
+      "sports games",
+      "scary games",
+      "all games"
+     ],
+     "a": "sports games",
+     "why": "\"I like sports games\"."
+    }
+   ]
+  },
+  {
+   "title": "2 · Listening: una o dos palabras",
+   "note": "Como en la plataforma: escucha otra vez y completa con una o dos palabras. Tu nota en la plataforma: 50% / 0%.",
+   "items": [
+    {
+     "id": "u2-ew116",
+     "k": "blank",
+     "q": "Andrea really loves her ___.",
+     "a": [
+      "job"
+     ],
+     "why": "\"I really love my job.\""
+    },
+    {
+     "id": "u2-ew117",
+     "k": "blank",
+     "q": "She plays new games and finds ___.",
+     "a": [
+      "problems"
+     ],
+     "why": "\"find problems\"."
+    },
+    {
+     "id": "u2-ew118",
+     "k": "blank",
+     "q": "She plays for about ___ hours a day.",
+     "a": [
+      "six",
+      "6"
+     ],
+     "show": "six",
+     "why": "\"about six hours a day\"."
+    },
+    {
+     "id": "u2-ew119",
+     "k": "blank",
+     "q": "She works from Monday to ___.",
+     "a": [
+      "Friday"
+     ],
+     "why": "\"from Monday to Friday\"."
+    },
+    {
+     "id": "u2-ew120",
+     "k": "blank",
+     "q": "She doesn't like ___ games.",
+     "a": [
+      "scary"
+     ],
+     "why": "\"I don't like scary games.\""
+    },
+    {
+     "id": "u2-ew121",
+     "k": "blank",
+     "q": "In her free time, she plays video ___.",
+     "a": [
+      "games"
+     ],
+     "why": "\"I play video games\"."
+    }
+   ]
+  },
+  {
+   "title": "3 · Listening: ordena las preguntas",
+   "note": "Como en la plataforma: ordena las palabras para formar las preguntas del podcast. Tu nota en la plataforma: 50% / 25%.",
+   "items": [
+    {
+     "id": "u2-ew122",
+     "k": "order",
+     "w": [
+      "What",
+      "'s",
+      "your",
+      "job",
+      "?"
+     ],
+     "why": "What's your job?"
+    },
+    {
+     "id": "u2-ew123",
+     "k": "order",
+     "w": [
+      "Do",
+      "you",
+      "play",
+      "games",
+      "every day",
+      "?"
+     ],
+     "why": "Do + you + verbo."
+    },
+    {
+     "id": "u2-ew124",
+     "k": "order",
+     "w": [
+      "What",
+      "kind of",
+      "games",
+      "do",
+      "you",
+      "like",
+      "?"
+     ],
+     "why": "What kind of + sustantivo + do you."
+    },
+    {
+     "id": "u2-ew125",
+     "k": "order",
+     "w": [
+      "What",
+      "do",
+      "you",
+      "do",
+      "in your free time",
+      "?"
+     ],
+     "why": "What do you do…?"
+    }
+   ]
+  }
+ ]
+});
+
+/* ---------- Como en tu eWorkbook: Review 2 (lectura) ---------- */
+U.pages.push({
+ "id": "u2-ewb-rev-r",
+ "lesson": "eWorkbook",
+ "skill": "Review and Practice 2",
+ "title": "Como en tu eWorkbook: Review 2 (lectura)",
+ "html": "<p class=\"lead\">Marcos escribe un blog sobre el trabajo y el tiempo libre.</p>\n<div class=\"reading paras\">\n  <div class=\"rtitle\">Work less, live more</div>\n  <p><span class=\"en\" data-n=\"1\">Hi, I'm Marcos. A lot of people tell me about their day: \"I get up at six, I eat lunch at my desk, and I go home at nine at night.\" That isn't good for you!</span><span class=\"en\" data-n=\"2\">In my town, most people start work at eight and finish at five. Then they meet friends, go for a walk, or watch TV. On weekends, they play soccer or spend time with their family.</span><span class=\"en\" data-n=\"3\">I work from nine to four. After work, I go running or read a book. On Saturdays, I go to the movies with my wife. Life is short – make time for the things you love!</span></p>\n</div>\n<div data-sets></div>",
+ "sets": [
+  {
+   "title": "1 · Reading: contesta",
+   "note": "Como en la plataforma: contesta las preguntas sobre el blog. Tu nota en la plataforma: 100% / 100%.",
+   "items": [
+    {
+     "id": "u2-ew126",
+     "k": "blank",
+     "q": "What time do most people in Marcos's town start work? At ___.",
+     "a": [
+      "eight",
+      "8",
+      "8:00"
+     ],
+     "show": "eight",
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u2-ew127",
+     "k": "blank",
+     "q": "What time does Marcos finish work? At ___.",
+     "a": [
+      "four",
+      "4",
+      "4:00"
+     ],
+     "show": "four",
+     "why": "\"from nine to four\"."
+    },
+    {
+     "id": "u2-ew128",
+     "k": "blank",
+     "q": "Who does Marcos go to the movies with? With his ___.",
+     "a": [
+      "wife"
+     ],
+     "why": "Párrafo 3."
+    }
+   ]
+  },
+  {
+   "title": "2 · Reading: ¿Marcos dice esto?",
+   "note": "Como en la plataforma: elige Yes o No. Tu nota en la plataforma: 38% / 63%.",
+   "items": [
+    {
+     "id": "u2-ew129",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Many people eat lunch at their desk.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "Yes",
+     "why": "Lo cuenta en el párrafo 1."
+    },
+    {
+     "id": "u2-ew130",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Most people in his town finish work at five.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "Yes",
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u2-ew131",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "People in his town never watch TV.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "No",
+     "why": "\"or watch TV\"."
+    },
+    {
+     "id": "u2-ew132",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "On weekends, people play soccer.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "Yes",
+     "why": "Párrafo 2."
+    },
+    {
+     "id": "u2-ew133",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Marcos starts work at eight.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "No",
+     "why": "Trabaja de nueve a cuatro."
+    },
+    {
+     "id": "u2-ew134",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Marcos reads a book after work.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "Yes",
+     "why": "\"I go running or read a book.\""
+    },
+    {
+     "id": "u2-ew135",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Marcos goes to the movies on Sundays.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "No",
+     "why": "Los sábados."
+    },
+    {
+     "id": "u2-ew136",
+     "k": "mc",
+     "keepOrder": true,
+     "q": "Marcos thinks work is more important than free time.",
+     "o": [
+      "Yes",
+      "No"
+     ],
+     "a": "No",
+     "why": "\"make time for the things you love!\""
+    }
+   ]
+  },
+  {
+   "title": "3 · Reading: las actividades",
+   "note": "En la plataforma marcas las actividades de tiempo libre. Aquí elige las que están en el blog. Tu nota en la plataforma: 55% / 64%.",
+   "items": [
+    {
+     "id": "u2-ew137",
+     "k": "check",
+     "q": "Which free-time activities are in paragraph 2?",
+     "o": [
+      "meet friends",
+      "go for a walk",
+      "play tennis",
+      "watch TV"
+     ],
+     "a": [
+      "meet friends",
+      "go for a walk",
+      "watch TV"
+     ],
+     "why": "play tennis no aparece."
+    },
+    {
+     "id": "u2-ew138",
+     "k": "check",
+     "q": "Which free-time activities are in paragraphs 2 and 3?",
+     "o": [
+      "play soccer",
+      "go running",
+      "listen to music",
+      "go to the movies"
+     ],
+     "a": [
+      "play soccer",
+      "go running",
+      "go to the movies"
+     ],
+     "why": "listen to music no aparece."
+    }
+   ]
+  }
+ ]
 });
 
 /* ---------- Ejercicios del libro ---------- */
